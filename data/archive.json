@@ -6,7 +6,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-09T00:11:40+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.177.0-alpha.1",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4"
   },
   {
     "id": "ef941f27734bd4e9bad55939",
@@ -15,7 +17,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-09T00:10:35+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.175.0",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4"
   },
   {
     "id": "d6c0e3199f2dfe1b87eb5e72",
@@ -24,7 +28,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-09T00:01:37+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.176.0-alpha.45",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4"
   },
   {
     "id": "22a49e3c73870cf206227fcd",
@@ -33,7 +39,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-08T23:53:09+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.175.0-alpha.28.1",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "f1ebec7dc1c05ced54f7b905",
@@ -42,7 +50,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-12-08T22:05:51+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added lockedEffortLevel to managed settings, so admins can lock the effort level for their organization Added Google sign-in in /login for organizations that use Vertex AI and are managed in Anthropic's Enterprise Admin Console; it's used instead of your own gcloud credentials Added warnings when a plugin that your organization set up can't be installed, and when claude -p can't save its transcript Gateway: Added managed.require_loaded_settings, which refuses requests from people whose Claude Code hasn't loaded your organization's settings Gateway: Added sign-ins, and each…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "1828cd72e7bf38d9ce2044aa",
@@ -52,7 +62,8 @@
     "kind": "project",
     "published_at": "2026-12-08T20:22:37+00:00",
     "stars_at_discovery": 38,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use."
   },
   {
     "id": "4816f202c85eefc0393d95a3",
@@ -61,7 +72,10 @@
     "source": "Hugging Face",
     "kind": "news",
     "published_at": "2026-12-08T20:06:21+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A Blog post by Ai2 on Hugging Face",
+    "image_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png",
+    "page_metadata_checked": true
   },
   {
     "id": "4dffafecfa4601b993dda23a",
@@ -70,7 +84,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-08T19:41:08+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.176.0-alpha.44",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "2989f3702bcda9b3afb66537",
@@ -79,7 +95,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-08T18:24:16+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #20157 Full Changelog: v0.40.21...v0.40.22-rc0",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "ed1489c8631c87b39cf4db22",
@@ -88,7 +106,10 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-08T18:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill",
+    "page_metadata_checked": true
   },
   {
     "id": "dd8cfd0a4d0efedb24b39632",
@@ -97,7 +118,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-12-08T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
   },
   {
     "id": "65949432abcb606cdc9b2665",
@@ -106,7 +129,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-12-08T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
   },
   {
     "id": "7c9b5cd9d49d5e1f34fad673",
@@ -115,7 +140,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-08T16:52:53+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.176.0-alpha.43",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "d8b919d25b6982d045125666",
@@ -124,7 +151,10 @@
     "source": "Google DeepMind",
     "kind": "news",
     "published_at": "2026-12-08T14:20:38+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+    "page_metadata_checked": true
   },
   {
     "id": "70cdd8e6524a5b6797aea8a9",
@@ -133,7 +163,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-08T14:06:13+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.176.0-alpha.42",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "94a71c9d94ad065b59fc6620",
@@ -142,7 +174,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-08T12:18:38+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.176.0-alpha.41",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "63cc90e121952431e31d8c91",
@@ -151,7 +185,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-12-08T11:07:57+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (#68296, #68875, #68839, #70300); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpark) and Inkling 2 Mini across Blackwell, Hopper, Ada, Ampere, and Rubin (#67325, #67880, #69028, #69165,…",
+    "image_url": "https://avatars.githubusercontent.com/u/51931015?s=60&v=4"
   },
   {
     "id": "7c5ebfb95ca27fab6dcec7fb",
@@ -161,7 +197,8 @@
     "kind": "project",
     "published_at": "2026-12-08T11:07:44+00:00",
     "stars_at_discovery": 202,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
   },
   {
     "id": "d412750bf86eb477f6e390ce",
@@ -170,7 +207,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-08T08:12:11+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.176.0-alpha.40",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "6e720a665ec56d087e1ee869",
@@ -179,7 +218,10 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-08T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill",
+    "page_metadata_checked": true
   },
   {
     "id": "f83bf628afc056892d3addd5",
@@ -188,7 +230,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08326v1 Announce Type: new Abstract: Conventional language-model inference treats each request as a single answer-generation task, making it difficult to verify individual requirements, localize failures, or repair only the part that failed. We introduce \\emph{Programmatic Inference} (ProgInf), an inference paradigm in which a model compiles a bounded natural-language request into an executable, request-specific program. The model synthesizes the complete program, including any decomposition, dependencies, control flow, instruction-derived verifiers, and local repair policy. Each…"
   },
   {
     "id": "f7ad3e3388a7f326b5b90067",
@@ -197,7 +240,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08613v1 Announce Type: new Abstract: Inka knotted-cord records (khipus) are studied as accounting devices and as a candidate non-alphabetic notation. Corpus-based work depends on finding parallel passages across separate physical objects and on understanding how material damage turns signs into missing or misleading entries in digital transcriptions. This exploratory study (v1.0.9) uses the Open Khipu Repository (OKR v2.1.0; 619 specimens) and the Khipu Field Guide (KFG; 711 cord-level workbooks). First, an order-invariant, unrestricted-lag Smith-Waterman sweep over 405 eligible…"
   },
   {
     "id": "f54d9df25f565c8c0b502478",
@@ -206,7 +250,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08318v1 Announce Type: new Abstract: Skill optimizers use run feedback to refine the instructions and scripts a coding agent loads before a task. Agentic search over edits is expected to outperform a single rewrite. Yet whether this search helps remains unclear, since evaluations start from a reasonable initial skill that hides the edit's contribution. We compare three agentic optimizers (unguided, teacher-guided OPSD, and learned edit selection) with two simple rewriters and an agent with no skill, all using GPT-5.5. In 375 runs on four SkillsBench tasks, three with held-out…"
   },
   {
     "id": "f501fe64c4c71af6250f4fdb",
@@ -215,7 +260,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08245v1 Announce Type: new Abstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the possibility that human teams seeking to apply optimization to managerial and policy problems may turn to AI for the formulation and solution steps in the overall process. These advances could broaden access and accelerate model building and interpretation. However, a technically correct model formulation of an incomplete or ambiguous verbal…"
   },
   {
     "id": "f051997176f404fae9853809",
@@ -224,7 +270,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08291v1 Announce Type: new Abstract: Experience from a completed task can support later tasks only if an agent stores it in a reusable form, retrieves it when relevant, and revises it when later use exposes mistakes. We present Ouroboros, a framework that stores tools, skills, and memories in one persistent pool and lets three agents manage it: a Worker executes tasks, a Judge assesses execution traces and the contribution of each delivered asset, and a Manager writes, revises, and retires assets without modifying the ones the agent started with. We further build a theoretical…"
   },
   {
     "id": "e7b3bc9079e55cdde494ef3e",
@@ -233,7 +280,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08167v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards (RLVR) improves the reasoning capabilities of large language models through outcome-based supervision and has achieved substantial success on tasks with a single verifiable answer. However, some real-world reasoning tasks call for set-valued generation, which requires a language model to produce a collection whose contents and size depend on the input. Evaluation must account for both element correctness and collective properties such as coverage, redundancy, or diversity. In such settings,…"
   },
   {
     "id": "e49cc05c77ed1ea2ff9e32c5",
@@ -242,7 +290,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a capable inner agent to which the client delegates tasks (Agent-as-a-Tool, AaT)? Existing studies predominantly take the client's perspective: given a fixed tool set registered with the client agent, they measure whether multi-agent orchestration improves the client's performance compared with a single LLM…"
   },
   {
     "id": "e06452e6912c1f580af9cf9f",
@@ -251,7 +300,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08323v1 Announce Type: new Abstract: We analyze speech-to-text translation for Swahili, a low-resource language, translating Swahili speech into English text with cascaded systems in a resource-scarce setting. The pipeline consists of Automatic Speech Recognition (ASR) followed by Machine Translation (MT). We evaluate three ASR models, a pretrained Wav2vec~2.0 model and two models from the Google Cloud Speech-to-Text API, reporting Character Error Rate (CER) and Word Error Rate (WER). Each ASR model is paired with the same MT model \\citep{fan2021beyond}, and the resulting cascaded…"
   },
   {
     "id": "d5c40dd94a562c85b335d93b",
@@ -260,7 +310,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or parametric (a value dial k) - fixed by constructed supervision: the truth condition is experimenter-controlled, not estimated from text. In a toy environment where every hidden quantity is known, we show sparse preference tuning (pairs on the ~20% of games where experts disagree) is unanchored: badly off in level (k*=4.7 where 0.5 was…"
   },
   {
     "id": "c91ccfd7bf2ad24ee82290a5",
@@ -269,7 +320,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08251v1 Announce Type: new Abstract: Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OPD) supplies a dense, per-token signal from a teacher's log-probabilities. However, it requires a teacher trained in a separate run and a second set of student rollouts, roughly doubling training cost. We propose Off-Policy Hindsight Distillation (OPHD), which obtains a dense signal within a single GRPO run. A…"
   },
   {
     "id": "c2944d3763f0882c4c903590",
@@ -278,7 +330,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08630v1 Announce Type: new Abstract: AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and resolutions. FoundationLoc keeps a frozen semantic sentence logit as the output anchor and learns a contextual additive correction from surprisal, entropy, and rank traces produced by a causal language model. The traces stay on the causal model's native token grid until deterministic pooling to sentence units; no token-to-token alignment between foundations is required. Zero-initializing…"
   },
   {
     "id": "c05854bf7d19d64be19e08c0",
@@ -287,7 +340,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08325v1 Announce Type: new Abstract: We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM application already serves. Such tasks are usually done by prompting a small model, which decides well only after reasoning at hundreds of tokens (System 2), or by a general decision model, a second model to serve (System 1). An adapter is System 1.5, answering in a few tokens on the served model, and prompt2adapter supplies its training data without people labeling every row or trusting one…"
   },
   {
     "id": "bfb7c6c586a4faa466d3d49a",
@@ -296,7 +350,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08332v1 Announce Type: new Abstract: AI service providers supply safety and security signals, but enterprise agentic applications must decide how those signals translate into actions consistent with each product's scope, escalation policy, and risk tolerance. We present a Responsible AI policy-decision layer deployed in two financial-services products. The layer separates detection from decisioning, evaluates safety signals against configurable severity thresholds, aggregates prior session violations, and maps them to four product-owned actions: Allow, Safety Escalation, Block,…"
   },
   {
     "id": "bc80ea1d57b07f21fd340d5d",
@@ -305,7 +360,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08513v1 Announce Type: new Abstract: Multiple business scenarios require an automated generation of descriptive human-readable long text from structured input data, where the source is typically a high-resource language and the target is a low or medium resource language. We define the Cross-Lingual Fact to Long Text Generation (XFLT) as a novel natural language generation (NLG) task that involves generating descriptive and human-readable long text in a target language from structured input data (such as fact triples) in a source language. XFLT is challenging because of (a)…"
   },
   {
     "id": "b8431c7b643391f7392993f3",
@@ -314,7 +370,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08258v1 Announce Type: new Abstract: When a language model roleplays a character, it may represent the character's beliefs separately from a role-independent representation of truth. This complicates the interpretation of truth probes. We study truth probe directions using prefilled user-assistant dialogs in which one speaker defends or criticizes a belief system that makes false claims. Each dialog is followed by a forced-choice question about a statement, chosen so that the character's stance is decorrelated from the truth. In Qwen3-32B and Llama-3.3-70B-Instruct, late-layer…"
   },
   {
     "id": "b7f52e4b0c7633415860f89f",
@@ -323,7 +380,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08350v1 Announce Type: new Abstract: Checking whether an autoformalization preserves the meaning of its source usually requires a human, a language-model judge, or a reference formalization plus proof search. We describe an experimental methodology that avoids this for a controlled class of statements. Deterministic renderers turn a formal statement into several matched natural-language versions. Models are asked to recover the formal statement from one of these versions, and their answers are graded against the original. This allows faithfulness to be measured exactly on text…"
   },
   {
     "id": "ae7a547d479a0ba99da3f3d7",
@@ -332,7 +390,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08369v1 Announce Type: new Abstract: Optimization in agent systems now reaches the executable harness that builds context, mediates tools, validates outputs, and retries failures. Suppose a future harness optimizer is given edit access to safety-critical gates. A cheap check is to verify that those gates remain present; we find this buys very little safety. Our testbed is a frozen Qwen2-0.5B-Instruct coding agent, 45 Python tasks, and a GRPO-trained harness editor that selects from a small, hand-authored set of modifications rather than generating code. Under a presence-only floor…"
   },
   {
     "id": "a93ad8ea35129b73449d0bc2",
@@ -341,7 +400,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08388v1 Announce Type: new Abstract: We identify silent failures of the Muon optimizer on small blocks, such as single attention heads or experts; these failures can pose as architectural effects. Muon orthogonalizes each update with a few polynomial steps, often in bfloat16, and on small blocks rounding can exceed the iteration's safety margin and make it diverge. Unguarded, the iteration failed in 6 of 8 pre-registered runs of a hybrid linear-attention model with per-head blocks. Half of the failed runs ended with a normal loss: normalized queries and keys can hide a blown-up…"
   },
   {
     "id": "a3952cc13de263debb20c287",
@@ -350,7 +410,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08322v1 Announce Type: new Abstract: Reinforcement learning (RL) is central to frontier-model post-training, both for eliciting capabilities and for shaping dispositions, but models can strategically alter their exploration to influence training outcomes, a behavior called exploration hacking. We introduce Exploration Hacking Propensity Bench (EHP-Bench), a black-box benchmark for measuring attempted exploration hacking in frontier models. A six-level scaffold progressively supplies the information needed to infer a training or deployment consequence, and matched controls remove…"
   },
   {
     "id": "9d9823e93f22dcd61429d201",
@@ -359,7 +420,10 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5pt7orUcBpvyslllK9o1Wx/0ebb634a9199ac3dc43c8b18035b6aba/millennium-expands-openai-access-social.png?w=1600&h=900&fit=fill",
+    "page_metadata_checked": true
   },
   {
     "id": "9d146018b5f07af1393faaee",
@@ -368,7 +432,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08710v1 Announce Type: new Abstract: Understanding the details of an extended AI answer involves predicting word combinations, integrating syntactic dependencies, and recovering compressed relations and meanings. Linguistic research identifies concrete phenomena associated with these processing demands. Measuring them requires decisions about input representations, construction boundaries, semantic classifications, and counting units. We introduce VERILING, a linguistic measurement framework with a formally verified core. The framework gives executable specifi- cations for six…"
   },
   {
     "id": "9bd9b2a2f01a53cce2e91318",
@@ -377,7 +442,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08413v1 Announce Type: new Abstract: Iatrogenic drug represents a major public health problem and can be caused by dosing errors, self-medication, or interactions between drugs (DDI), between drugs and proteins (DTI), between drugs and diseases (DSA), etc. Although pharmacovigilance has an important role in preventing them, its traditional approaches remain limited. To remedy this, methods based on artificial intelligence particularly deep learning applied to graphs have been proposed. Nevertheless, these methods often focus on a single type of relationship and fail to capture…"
   },
   {
     "id": "98fdca4c3e499c1e7bfedc90",
@@ -386,7 +452,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08376v1 Announce Type: new Abstract: As Large Language Models (LLMs) take part in human co-creation and group decision-making, they must be able to trace where an idea came from and what became of it. However, current evaluations of LLM creativity focus on the creative product, leaving the deliberative process, how ideas spark, drift and resolve, unmeasured. Tracing this process is a problem of credit assignment. In a long deliberation, the turn that first introduces an idea is often a passing remark, and its fate is often never stated. We present CreativeTrace, to our knowledge…"
   },
   {
     "id": "9253213fa1aa08ae72c6aa5d",
@@ -395,7 +462,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08405v1 Announce Type: new Abstract: Engineering simulation requires decisions about what to assess before numerical models can be built. This study presents an agentic artificial intelligence workflow that converts mechanical-assembly context into reviewable simulation-planning records. Its contribution is an integrated architecture combining task-conditioned retrieval, linked scenario and requirement records, and separate decisions about simulation eligibility and available-solver support. Eligible requirements lacking tool support can be passed to an Alternative Analysis…"
   },
   {
     "id": "8ab6a3a3af4861d53c9b8705",
@@ -404,7 +472,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms. Kernel checking does not by itself give mathematicians a human understanding of the argument, or a check that the formal statement says what is…"
   },
   {
     "id": "879d4a2c414018b2bf307c0e",
@@ -413,7 +482,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08363v1 Announce Type: new Abstract: Agentic memory has become a useful tool in many agentic applications. We argue for the particular importance of agentic memory where not recalling a memory if there is no relevant memory available, especially in the cyber security setting. We propose such a system designed with defensive cyber applications in mind, that explicitly allows a combination of structured and unstructured data. In particular, we propose a notion of similarity that causes items that share rare structured data and those that share similar text to be more similar. These…"
   },
   {
     "id": "7749e14275c58bb55aa13594",
@@ -422,7 +492,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08561v1 Announce Type: new Abstract: Telecommunications applications increasingly rely on question answering (QA) for standards interpretation, troubleshooting, and operational support. In these settings, answers must be correct, attributable, and compliant with disclosure policy. We present Provenance-Aware Graph-Oriented Retrieval-Augmented Generation (PAGORAG), a framework for provenance-grounded QA from telecom corpora. PAGORAG constructs a provenance-rich knowledge graph, retrieves policy-valid query subgraphs with aligned evidence spans, and generates answers traceable to…"
   },
   {
     "id": "761ef4b4c9cf6a28ec4c5835",
@@ -431,7 +502,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08372v1 Announce Type: new Abstract: Execution-only changes can alter greedy LLM decisions even when model weights and the logical prefix are fixed. We use margin-displacement geometry as an organizing framework: a competitor can replace the reference winner only when its execution-induced relative shift clears its reference gap; empirically, low reference margin localizes where this happens in our workloads. Across 168 parent prompts, only 37 unique parents exhibit an observed positive-reference-margin flip. A discovery-derived raw screen retains 5.9-11.2% of evaluated pairs…"
   },
   {
     "id": "752b25979533d31536ee280b",
@@ -440,7 +512,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of ASP where users can define their own functions, implement a new system called funasp that extends clingo to support this new language, and show that this more convenient function-based representation does not incur a performance penalty on our benchmarks."
   },
   {
     "id": "7498af8b6cba29764658e906",
@@ -449,7 +522,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08335v1 Announce Type: new Abstract: Large language models (LLMs) increasingly extract structured clinical information from free text using domain expert-authored natural-language specifications, yet repeated application of the same specification to the same text may yield different categorical interpretations. We developed a label-free framework for auditing the repeatability of LLM interpretations of clinician-authored factor specifications. We evaluated 19 radiographic factor specifications relevant to acute respiratory distress syndrome (ARDS) using 276 chest radiograph…"
   },
   {
     "id": "68c1c87730e7f8ec382059e6",
@@ -458,7 +532,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08248v1 Announce Type: new Abstract: Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional geography, fetch web pages published after the survey, or recite memorized training data. To separate these possibilities across 68,603 wealth clusters and 44,137 malaria raster cell-years, we develop a benchmark comparing five predictor families: direct…"
   },
   {
     "id": "5c98d998a73f75cff0965530",
@@ -467,7 +542,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08720v1 Announce Type: new Abstract: Natural Language Autoencoders (NLAs) translate internal activations into fluent English, yet prior audits show that fluency does not guarantee faithfulness. We evaluate an inherited write-back channel as a causal check by encoding contrasting English descriptions through the NLA reconstructor, injecting their difference, and testing refusal against matched controls. On Qwen2.5-7B-Instruct, two human-authored sentences move refusal at layer 20 (median $\\rho = +0.612$) and layer 21 ($+0.412$, zero degenerate outputs), whereas placebos and ActAdd…"
   },
   {
     "id": "5c1d52cbc5362568d07d78ca",
@@ -476,7 +552,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08718v1 Announce Type: new Abstract: A sentence in the prompt can change a language model's output completely. Could a real post-training stage $P \\to T$ also be written as an input to $P$? We measure this in distribution, as the share of the stage's KL divergence that an input $c$ closes on $T$'s own responses to held-out prompts, $R(c) = 1 - \\mathrm{KL}(T \\| P_c) / \\mathrm{KL}(T \\| P)$. On the SFT$\\to$DPO stage of OLMo 2 (1B, 32B) and T\\\"ulu 3 (8B), no text we tried closes more than 0.02 of it on prompts from the DPO training pool: hand-written and model-written descriptions,…"
   },
   {
     "id": "571d6dd988f093cd176c8bf3",
@@ -485,7 +562,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08317v1 Announce Type: new Abstract: Reinforcement learning (RL) is increasingly used as an elicitation technique to assess the upper limits of language-model performance, including potentially hazardous capabilities. We study randomized underperformance, an RL-elicitation resistance strategy in which a model follows a randomized in-context procedure for underperforming. Such strategies can yield intermittent rewards and nonzero within-group advantages, while successful rollouts may arise from randomization rather than from the target capability. We instantiate randomized…"
   },
   {
     "id": "563644f2f9870ee14c89bcfb",
@@ -494,7 +572,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08544v1 Announce Type: new Abstract: LLMs are fluent in high-resource languages but linguistically unreliable in low-resource ones, which limits applications that depend on correct grammar. We present UDGames v1, an open-source framework that uses Universal Dependencies (UD) as a common layer for verifying LLM-generated and player text. Text is parsed to UD and checked by a rule bank over UPOS tags, morphology, dependency relations and a lexicon. Rules are written from a mixture of pattern mining, grammar references and error analysis on minimal pairs. We contribute a modular,…"
   },
   {
     "id": "51ba76d204ae94a60d20bc1f",
@@ -503,7 +582,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08555v1 Announce Type: new Abstract: Continuous diffusion language models (DLMs) generate text by updating continuous states and recovering discrete tokens from them. Representation choice determines the objects being generated and shapes model training, text recovery, generation capabilities, and computational cost. Existing surveys cover representations within broader reviews of diffusion-based language generation, motivating a focused account of these choices and their design implications. We survey token-aligned feature representations, vocabulary-indexed and bitwise…"
   },
   {
     "id": "499882a686713d7d260f4795",
@@ -512,7 +592,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08392v1 Announce Type: new Abstract: Attention keeps a key and a value for every token; fixed-state models work at constant cost per token but recall less. How much of attention's gain from distant context, its far-context gain, is exact recall of repeated text, and where does the rest come from? Here we show that, in the models we measured, far context helps mainly through a few keys per head, not exact repeats. Exact recall recovers a minority of the far-context gain in the five models where we measured it. In Gemma-3-1B, exact recall costs constant work per token but recovers…"
   },
   {
     "id": "43b63afb6abf5e09d24a9f09",
@@ -521,7 +602,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08550v1 Announce Type: new Abstract: LLM-as-a-Judge is widely used for financial report assessment, but it often lacks proactive evidence seeking and traceable decision-making. We introduce FinAuditor, an agentic auditor that reframes financial report assessment as a proactive, tool-augmented process verification, rather than passive text scoring, with structured trails for evidence retrieved or computed during verification. Given an investment report, it employs a reasoning loop over three tool interfaces: semantic search over earnings-call transcripts, a sandboxed code…"
   },
   {
     "id": "3a9aaf2c33badab22b7680e0",
@@ -530,7 +612,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08622v1 Announce Type: new Abstract: Long-context inference with large language models (LLMs) incurs substantial latency and memory costs. Attention-based prompt compression offers a training-free solution by retaining tokens with high attention scores. However, it implicitly assumes that attention scores faithfully reflect token importance. Through controlled experiments, we identify two failure modes that violate this assumption. First, attention scores are strongly biased toward tokens favored by position or local structure. Second, tokens in the same phrase are not treated…"
   },
   {
     "id": "3a65bf22c815cb59378fdc99",
@@ -539,7 +622,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08754v1 Announce Type: new Abstract: Language models now mediate how hundreds of millions of people search, write, and learn, yet they routinely misjudge what a given person, in a given context, would consider appropriate. Making a model behave as people expect is the problem of alignment, and its hardest part is that expectations are not shared: what counts as appropriate in one community, culture, or language may not in another. Alignment research has largely focused on training procedures while leaving their target loosely specified. This thesis takes the target itself as its…"
   },
   {
     "id": "3100b9f8767bb523fbbff6ab",
@@ -548,7 +632,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08272v1 Announce Type: new Abstract: Grammatical Error Correction (GEC) for Urdu remains an under-researched area due to the lack of annotated datasets. This paper addresses the challenge of generating a robust corpus for fine-tuning deep learning models aimed at Urdu GEC. We propose a method for synthesizing a large dataset by collecting errors from the Urdu WikiEdits history, learning from them, and inserting similar errors in grammatically correct sentences to generate incorrect sentences with grammatical errors, hence creating a pair of grammatically correct and incorrect…"
   },
   {
     "id": "30267387100418b83d144c3e",
@@ -557,7 +642,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08285v1 Announce Type: new Abstract: Studies of human behavior in rich, virtual environments, particularly those concerned with emotional and behavioral contagion, are typically analyzed through aggregated measures that discard most of what participants actually did: what they attended to, how they reacted to their surroundings, and why. To recover that detail at scale, we present a three-stage multimodal LLM framework. In the first stage, the model is given an example analysis written by the researcher, a brief guidance text, and keyframes establishing the setting, and from these…"
   },
   {
     "id": "3019eb4ed6c9b81cc3558f45",
@@ -566,7 +652,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08000v1 Announce Type: new Abstract: Many applications in natural language processing require semantic relatedness between words to be quantified. Existing WordNet based approaches fail in case of non-dictionary words, jargons or some proper nouns. Meaning of terms evolve over years which have not been reflected in WordNet. However, WordNet cannot be ignored as it considers the semantics of the language along with its contextual meaning. Hence, we propose a method which uses data from Wikipedia and WordNet's Brown corpus to calculate semantic relatedness using modified form of…"
   },
   {
     "id": "2eb57b1e6804dad79d895670",
@@ -575,7 +662,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to third-party servers introduces significant data protection risks under GDPR and CCPA. Current mobile recruitment tools remain limited to keyword search, lacking the semantic reasoning needed to match candidates by conceptual fit. This study evaluates the feasibility of agentic semantic retrieval and generative candidate analysis entirely on a mobile device, eliminating cloud…"
   },
   {
     "id": "26cec31776da4a0e78278212",
@@ -584,7 +672,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.07999v1 Announce Type: new Abstract: Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such judges, the theoretical status of these estimators has remained opaque: no formal consistency guarantee exists, the empirical advantage of aspect-level decomposition over holistic scoring lacks an explanation, and the stability of generator rankings under judge perturbation is unknown. We propose DECAL,…"
   },
   {
     "id": "234954be239bb2854a38ba39",
@@ -593,7 +682,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08358v1 Announce Type: new Abstract: How do vision-language models (VLMs) use information from images? In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) doing an object recognition task to investigate how information from images becomes verbalizable in models. Our primary empirical approach is patching activations between model runs with real images and model runs with a blank image. We show that earlier layer activations have sufficient visual evidence for object recognition when patched into a model with a blank…"
   },
   {
     "id": "11a110f53e437cabefed99d3",
@@ -602,7 +692,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08502v1 Announce Type: new Abstract: Multiple large language models (LLMs) can now correct the same learner text at little cost. When they agree, how useful is that agreement for building grammatical error correction corpora and the references used to evaluate systems? We argue that agreement should be recorded as evidence, not used as a verdict. Each edit is stored with the models that proposed it. Edits that most models share form the correction target, and edits they dispute stay open. We examine this framework at the two ends of reference availability, with Chinese learner…"
   },
   {
     "id": "0df759eb585486b7a009bc12",
@@ -611,7 +702,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks difficult to reuse. We present TraceGate, a local-first trace substrate and evaluation protocol for heterogeneous agent runtimes. A small bridge normalizes native hook or workspace events, a host persists append-only task traces, and a layered gate moves from task status to flat event checks and then to a typed trace graph. We study a working…"
   },
   {
     "id": "0c921b4091074ded699edfa2",
@@ -620,7 +712,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08353v1 Announce Type: new Abstract: Deploying large language models (LLMs) for reasoning-intensive tasks presents a fundamental cost-accuracy trade-off: frontier models achieve strong performance but incur substantial inference costs, whereas small local models are inexpensive but less reliable. We introduce SRLA, a refinement framework in which a small language model (SLM) performs the primary reasoning and selectively seeks feedback from an LLM when its reasoning is likely to contain an error. SRLA determines when and where external guidance is needed using Chunk-level Guided…"
   },
   {
     "id": "085c280a65c174f413eee4db",
@@ -629,7 +722,8 @@
     "source": "arXiv AI",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08240v1 Announce Type: new Abstract: Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidelity score. We argue that this number aggregates several distinct failure modes that different subcommunities already study separately (persona controllability, population representativeness, behavioral realism, judge reliability, and sample coverage) under different names and with non-comparable metrics. We offer a common decomposition, running from a latent persona to a constructed…"
   },
   {
     "id": "0286a4e85ae4a0cfbbea9967",
@@ -638,7 +732,8 @@
     "source": "arXiv NLP",
     "kind": "paper",
     "published_at": "2026-12-08T05:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "arXiv:2612.08728v1 Announce Type: new Abstract: Recent linear attention models store past context in a fixed-size state, and a decay gate sets the fraction of the state retained at each step. With one gate per head, as in Gated DeltaNet (GDN), each chunk's attention matrix is fast to compute: matrix multiplication (GEMM) gives the query-key dot product, and the decay, which is the same for all channels, is applied separately. Kimi Delta Attention (KDA) raises the resolution of the decay gate to one per key channel and is reported to outperform GDN in the same setup. However, when the decay…"
   },
   {
     "id": "27253249b1789ca7f906ad87",
@@ -647,7 +742,9 @@
     "source": "OpenAI Codex",
     "kind": "release",
     "published_at": "2026-12-08T04:16:16+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release 0.176.0-alpha.39",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "283bd2f5e30919de44d2f683",
@@ -657,7 +754,8 @@
     "kind": "project",
     "published_at": "2026-12-08T01:52:29+00:00",
     "stars_at_discovery": 80,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A Pinokio-centered catalog of local AI tools and projects."
   },
   {
     "id": "21baa3a3dd6fd4ff7e596c62",
@@ -666,7 +764,10 @@
     "source": "Hugging Face",
     "kind": "news",
     "published_at": "2026-12-08T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image_url": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+    "page_metadata_checked": true
   },
   {
     "id": "03ca4b746f60414a380c9c85",
@@ -675,7 +776,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-12-07T21:23:46+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (#113656) Added Remote Control, /background and /fork to Code Mode Added View live output to running commands in Remote Control sessions Added a warning that auto mode's built-in safety check…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "cc0676b033594f75df681dc0",
@@ -684,7 +787,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-12-07T18:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Abstract intersecting boxes",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
   },
   {
     "id": "cfb7b520301d4f664605cca3",
@@ -694,7 +799,8 @@
     "kind": "project",
     "published_at": "2026-12-07T17:26:25+00:00",
     "stars_at_discovery": 96,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Luban · 具身智能体框架 / Composable embodied agents with observable closed-loop execution."
   },
   {
     "id": "d8e657b2dcb0d0d273a37340",
@@ -703,7 +809,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-12-07T17:05:26+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release v5.27.0 New Model additions Cohere ASR v2 Cohere ASR v2 is a Conformer encoder-decoder speech recognition model from Cohere and the successor to Cohere ASR. It comes in two sizes, 2.15B parameters and a 0.45B \"nano\" version. It adds rotary position embeddings, QK normalization, SwiGLU feed-forward layers, RMSNorm, and grouped-query attention in the decoder. It transcribes 14 languages, with optional language detection, verbatim or clean transcript modes, long-audio chunking, and word-level timestamps at 10 ms or 80 ms resolution via CTC and word-boundary alignment heads. Links:…",
+    "image_url": "https://avatars.githubusercontent.com/u/73884904?s=60&v=4"
   },
   {
     "id": "9d96dd51c42218b4f6369755",
@@ -713,7 +821,8 @@
     "kind": "project",
     "published_at": "2026-12-07T09:34:39+00:00",
     "stars_at_discovery": 35,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each task gets precise, traceable context."
   },
   {
     "id": "0a0b264b950a2812263c5795",
@@ -723,7 +832,8 @@
     "kind": "project",
     "published_at": "2026-12-07T02:56:34+00:00",
     "stars_at_discovery": 84,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa"
   },
   {
     "id": "07ad02f323b7b0e0e3813d07",
@@ -733,7 +843,8 @@
     "kind": "project",
     "published_at": "2026-12-07T01:16:07+00:00",
     "stars_at_discovery": 782,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect."
   },
   {
     "id": "d46886757902f8d6781075dd",
@@ -752,7 +863,8 @@
     "kind": "project",
     "published_at": "2026-12-06T22:05:56+00:00",
     "stars_at_discovery": 106,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command."
   },
   {
     "id": "b4e8a581183892657a5ad7bd",
@@ -761,7 +873,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-12-06T19:43:58+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Signed-off-by: zengxian xiangdong.zeng@intel.com Co-authored-by: vllm-agent claw@inferact.ai (cherry picked from commit 1920eae)",
+    "image_url": "https://avatars.githubusercontent.com/u/40376367?s=60&v=4"
   },
   {
     "id": "755c6ff511bf4a9f5f9a4ca8",
@@ -771,7 +885,8 @@
     "kind": "project",
     "published_at": "2026-12-06T11:21:28+00:00",
     "stars_at_discovery": 32,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Model-aware spell router for pi & omo: version-scoped ENI spells, style switching, and per-model request tuning"
   },
   {
     "id": "024d7b5083f872a70b1954bf",
@@ -781,7 +896,8 @@
     "kind": "project",
     "published_at": "2026-12-06T10:39:07+00:00",
     "stars_at_discovery": 330,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark"
   },
   {
     "id": "c37f839d5af710c62cf93678",
@@ -791,7 +907,8 @@
     "kind": "project",
     "published_at": "2026-12-06T09:39:11+00:00",
     "stars_at_discovery": 154,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human."
   },
   {
     "id": "2958d99d1164341a534cde1d",
@@ -801,7 +918,8 @@
     "kind": "project",
     "published_at": "2026-12-06T05:12:35+00:00",
     "stars_at_discovery": 3559,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Game-Anything: Play Games. Learn Anything"
   },
   {
     "id": "d0c5a8a9335a808c65bd792e",
@@ -811,7 +929,8 @@
     "kind": "project",
     "published_at": "2026-12-06T00:02:58+00:00",
     "stars_at_discovery": 34,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Custom Apple Silicon Metal MoE inference engine bringing the best models to the smallest apple machines"
   },
   {
     "id": "e5cb61df691ebbde2a446414",
@@ -821,7 +940,8 @@
     "kind": "project",
     "published_at": "2026-12-05T23:40:51+00:00",
     "stars_at_discovery": 27,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "An autonomous AI agent that works, not just chats. Run commands, edit files, browse the web, and build things inside your own workspace."
   },
   {
     "id": "0a3af027f28030a63a5d66ea",
@@ -831,7 +951,8 @@
     "kind": "project",
     "published_at": "2026-12-05T15:28:40+00:00",
     "stars_at_discovery": 30,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Train small LLMs on your own hardware, with lessons and a live dashboard."
   },
   {
     "id": "4f74d0be62886077cb1d8596",
@@ -840,7 +961,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-05T09:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
   },
   {
     "id": "31dc0ec038feb03b6ad10ca1",
@@ -850,7 +972,8 @@
     "kind": "project",
     "published_at": "2026-12-05T03:13:45+00:00",
     "stars_at_discovery": 52,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "9RouterX VS Code extension - model picker, status bar, dashboard link"
   },
   {
     "id": "8ea3c512a360d4e7d081efe3",
@@ -859,7 +982,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-04T23:15:13+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "llm: give EmbeddingGemma 2 images the reference 280-token budget (#20…",
+    "image_url": "https://avatars.githubusercontent.com/u/84372?s=60&v=4"
   },
   {
     "id": "37bf32e4b4191c9f7e3fd2ef",
@@ -869,7 +994,8 @@
     "kind": "project",
     "published_at": "2026-12-04T22:14:52+00:00",
     "stars_at_discovery": 39,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to Mem0 and claude-mem."
   },
   {
     "id": "638751a4bc9cb0180f0b2b53",
@@ -878,7 +1004,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-12-04T19:25:32+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control Added built_in to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer Added \"Run in background\" for…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "e04eeddcc8f5d952a7eb6664",
@@ -887,7 +1015,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-12-04T17:25:36+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "[Dependency] Bump flashinfer-python to 0.7.6.post1 to restore SM90 AO…",
+    "image_url": "https://avatars.githubusercontent.com/u/51931015?s=60&v=4"
   },
   {
     "id": "a82b824d57a565c281341dcc",
@@ -897,7 +1027,8 @@
     "kind": "project",
     "published_at": "2026-12-04T16:03:58+00:00",
     "stars_at_discovery": 476,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors. Discord: https://discord.com/invite/dfVuTAB4GD"
   },
   {
     "id": "7dd96501f27b5a89d487bc23",
@@ -906,7 +1037,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-04T16:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
   },
   {
     "id": "4d233fcb8e8623e42c81533a",
@@ -924,7 +1056,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-12-04T12:19:57+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "New Model additions Qwen4 Qwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU feed-forward network. In Hugging Face Transformers, Qwen4ForCausalLM handles text generation, and Qwen4ForConditionalGeneration handles image and video inputs. The documentation shows usage with the Qwen/Qwen4-27B checkpoint. Links: Documentation Add qwen4 (#51678) by @vasqu in #51678 Qwen4 MoE Qwen4 MoE uses the mixture-of-experts and per-layer embedding architecture described in Qwen4-Exp. Qwen4MoeForCausalLM handles text generation, and…",
+    "image_url": "https://avatars.githubusercontent.com/u/30755778?s=60&v=4"
   },
   {
     "id": "81eefd47aadd9bbe265070ff",
@@ -934,7 +1068,8 @@
     "kind": "project",
     "published_at": "2026-12-04T12:06:24+00:00",
     "stars_at_discovery": 45,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "👆 Point at a step on paper, ask out loud, get a hint for that step. A nonintrusive multi-modal AI tutor · 会看纸面的无感多模态AI 学习伙伴"
   },
   {
     "id": "a976c1664f369552e011ee22",
@@ -943,7 +1078,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-04T05:22:25+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field in show api by @mintlify[bot] in #20125 New Contributors @mintlify[bot] made their first contribution in #20125 @sarahwu185 made their first contribution in #20138 Full Changelog: v0.40.20...v0.40.21-rc0",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "29f630f8bef9c2c6433eb45f",
@@ -953,7 +1090,8 @@
     "kind": "project",
     "published_at": "2026-12-04T04:57:01+00:00",
     "stars_at_discovery": 700,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）"
   },
   {
     "id": "940ee6f9a672f7748cd3abfd",
@@ -962,7 +1100,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-04T01:22:45+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support for pointing and segmentation. By @pdevine in #20126 and #20131. ollama run molmo3 Note: Molmo 3 is supported on Apple silicon in this release. Support for other platforms is coming. What's Changed Chats on Apple silicon now retain restore points by @jmorganca in #20012 Faster Inkling speculative…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "ad09cd7f979288baed0c4e27",
@@ -971,7 +1111,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-04T00:29:06+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "llama.cpp: version bump b12973 (#20145)",
+    "image_url": "https://avatars.githubusercontent.com/u/4033016?s=60&v=4"
   },
   {
     "id": "d19ae452941b0c424bc45c15",
@@ -981,7 +1123,8 @@
     "kind": "project",
     "published_at": "2026-12-04T00:15:53+00:00",
     "stars_at_discovery": 206,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build."
   },
   {
     "id": "33cb2d256cbcbe549d4951bb",
@@ -991,7 +1134,8 @@
     "kind": "project",
     "published_at": "2026-12-04T00:15:51+00:00",
     "stars_at_discovery": 212,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer."
   },
   {
     "id": "d5586bff1aad9fb6a4c5d0d1",
@@ -1000,7 +1144,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-04T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
   },
   {
     "id": "5eca8860eaebf67e99754b5d",
@@ -1018,7 +1163,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-12-03T20:16:11+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in Anthropic's Enterprise Admin Console Added identity provider sign-in for an Amazon Bedrock proxy in Enterprise Admin Console organizations: run /login, once an admin has registered the /gateway-sign-in/callback address Added rows to /status for…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "4f0bd49222b880763f87c865",
@@ -1028,7 +1175,8 @@
     "kind": "project",
     "published_at": "2026-12-03T20:01:52+00:00",
     "stars_at_discovery": 92,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "An AI-native notebook IDE for Jupyter. Claude, Codex or opencode read your live kernel state, edit and run cells, and try approaches in parallel. Plus a step debugger, variables explorer, Git with diffs, terminal, rich outputs, widgets, find and replace, and export. Local, plain .ipynb."
   },
   {
     "id": "4648aa17205da106552f55d8",
@@ -1038,7 +1186,8 @@
     "kind": "project",
     "published_at": "2026-12-03T19:33:16+00:00",
     "stars_at_discovery": 1009,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Blender MCP, in Rust. 20x faster tool calls."
   },
   {
     "id": "23836a192ea49ad24792ad85",
@@ -1047,7 +1196,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-03T19:31:14+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "server: add molmo3 grounding support (#20131)",
+    "image_url": "https://avatars.githubusercontent.com/u/75239?s=60&v=4"
   },
   {
     "id": "eb87876fd646851aea054f0d",
@@ -1057,7 +1208,8 @@
     "kind": "project",
     "published_at": "2026-12-03T18:49:22+00:00",
     "stars_at_discovery": 16,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale"
   },
   {
     "id": "4346a676d698d15a2edc9f10",
@@ -1066,7 +1218,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-12-03T18:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Mid-conversation instruction and tool changes preview",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
   },
   {
     "id": "b609acd62fea23332e1abb6e",
@@ -1075,7 +1229,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-12-03T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp"
   },
   {
     "id": "77f96247763bceeb7b59fdb5",
@@ -1084,7 +1240,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-03T16:46:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Add molmo3 model to MLX (#20126)",
+    "image_url": "https://avatars.githubusercontent.com/u/75239?s=60&v=4"
   },
   {
     "id": "f72d1d409366001528230d61",
@@ -1093,7 +1251,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-12-03T14:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp"
   },
   {
     "id": "4cb875fa8c036c79f5f03afb",
@@ -1102,7 +1262,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-03T14:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
   },
   {
     "id": "945434b71ed25cba06492454",
@@ -1111,7 +1272,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-03T12:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
   },
   {
     "id": "3e66faa090f5761e701ab1de",
@@ -1120,7 +1282,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-03T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
   },
   {
     "id": "81475aa128b7389132aab61b",
@@ -1130,7 +1293,8 @@
     "kind": "project",
     "published_at": "2026-12-03T07:15:02+00:00",
     "stars_at_discovery": 21,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Where is AI taking us? A fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics. English + Russian, PDF, charts. Quarterly. Free to use with credit (CC BY 4.0)."
   },
   {
     "id": "cbe7fe7c43bf2c4248c737e9",
@@ -1148,7 +1312,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-12-03T00:17:36+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row to see the file beside the chat, at the line named Added support for cloud sessions loading the plugins and mods in a repository's…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "46cc1455857fdbe7d75d7b35",
@@ -1158,7 +1324,8 @@
     "kind": "project",
     "published_at": "2026-12-02T23:57:49+00:00",
     "stars_at_discovery": 36,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Trains in 10 minutes. Runs in 100 ms. Open source, multilingual, European. A new class of tiny language models: single-purpose, output-typed micro experts."
   },
   {
     "id": "cb268dfcb2ffdabc133d69ee",
@@ -1167,7 +1334,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-02T20:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
   },
   {
     "id": "b29cd02dde08de0185ebe863",
@@ -1176,7 +1344,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-02T20:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
   },
   {
     "id": "df4d582138149c8644421363",
@@ -1185,7 +1354,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-12-02T17:30:34+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Patch release v5.25.1 A mix of very different issues, some tokenizers, modeling, and kernels. See the full list below: Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @dacorvo Fix activate_past_recording default value (#51640) by @Cyrilvallez [kernels] Use mamba-ssm v6 and flash-attn4 v2 (#51587) by @kashif [Kernels] Adjust kernels compat (#51621) by @vasqu Full Changelog: v5.25.0...v5.25.1",
+    "image_url": "https://avatars.githubusercontent.com/u/73884904?s=60&v=4"
   },
   {
     "id": "8d911eb36001a8ea18e116ea",
@@ -1204,7 +1375,8 @@
     "kind": "project",
     "published_at": "2026-12-02T13:22:59+00:00",
     "stars_at_discovery": 91,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Event middleware for AI coding agents: hooks, guardrails, deferred triggers, refusal folding"
   },
   {
     "id": "11ff13c510b5b72dcdabf0e6",
@@ -1214,7 +1386,8 @@
     "kind": "project",
     "published_at": "2026-12-02T11:25:21+00:00",
     "stars_at_discovery": 48,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Open-source real-time speech-to-text, live lecture notes, and translucent Liquid-Glass interview copilot desktop app (Free offline SenseVoice ASR + DeepSeek/OpenAI/Ollama). 面向课堂学习与面试备考的开源实时听写总结与透明悬浮桌面助手。"
   },
   {
     "id": "5bd1befd09e03063d77ca0e1",
@@ -1223,7 +1396,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-02T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
   },
   {
     "id": "c9bbe9217795fe2cfde3dede",
@@ -1233,7 +1407,8 @@
     "kind": "project",
     "published_at": "2026-12-02T07:32:31+00:00",
     "stars_at_discovery": 166,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A language model that keeps learning, one fact at a time, with or without an answer key, and forgets nothing it knew. An open project on safe superintelligence from Embedding Space."
   },
   {
     "id": "8ff7f906a360f22fb16abf46",
@@ -1243,7 +1418,8 @@
     "kind": "project",
     "published_at": "2026-12-02T03:52:01+00:00",
     "stars_at_discovery": 46,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "FITQ (Fewest-Instruction Trellis Quantization) — open weight-compression format, GPU quantizer, self-calibration CLI, eval suite, and spec"
   },
   {
     "id": "253bd0d8900d6638dd91e821",
@@ -1253,7 +1429,8 @@
     "kind": "project",
     "published_at": "2026-12-02T03:47:33+00:00",
     "stars_at_discovery": 36,
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Pass the context, not the chat log. Secure, verifiable knowledge handoff between AI agents and teams — MCP server, CLI, team server (SSO/SCIM/RBAC/audit), works with Claude Code, Cursor, Copilot, Codex, Gemini."
   },
   {
     "id": "1516c44e0e85458b71544a73",
@@ -1262,7 +1439,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-12-02T02:51:56+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "MLX: version bump (#20088)",
+    "image_url": "https://avatars.githubusercontent.com/u/4033016?s=60&v=4"
   },
   {
     "id": "1e64b36b869d8d72f4a236f7",
@@ -1271,7 +1450,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-02T01:05:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
   },
   {
     "id": "b0b0d8a03e09294cc39e6c1f",
@@ -1280,7 +1460,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-02T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
   },
   {
     "id": "8fe571ad384ef01f083e9297",
@@ -1298,7 +1479,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-02T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
   },
   {
     "id": "02aec8b53abe4b2322f6e84c",
@@ -1307,7 +1489,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-02T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
   },
   {
     "id": "9a218bb1562c959032e3aea3",
@@ -1316,7 +1499,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-12-01T22:12:28+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys (#99239) (#107237) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --health-host 127.0.0.1 to the orchestrator, for its health and metrics pages Added placement: \"full\" and Client autoFocus so a mod's pane can fill the terminal in fullscreen mode until you press Esc, with its Client taking keys from the start Added…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "6db05721e08a1754ac4bfdb8",
@@ -1325,7 +1510,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-12-01T18:27:20+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "[KV Offload] Support the LHBNC KV cache layout in OffloadingConnector…",
+    "image_url": "https://avatars.githubusercontent.com/u/70065337?s=60&v=4"
   },
   {
     "id": "b3a2cbf3b0d4c5f22c5c6762",
@@ -1334,7 +1521,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-12-01T18:05:19+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release v5.25.0 New Model additions Ergo Amazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is designed to tackle complex, long-running tasks while being fast and cost efficient. Ergo is a 1.1 trillion parameter mixture-of-experts model with 55 billion active parameters and a 1M-token context window. Links: Documentation | Model weights | Official Post Add new model Ergo (#51575) by @jfc4050 in #51575 Kolibri1_1 Kolibri 1.1 is Aleph Alpha's successor to Kolibri 1. It is a causal language model that keeps the mixture-of-experts layers and…",
+    "image_url": "https://avatars.githubusercontent.com/u/73884904?s=60&v=4"
   },
   {
     "id": "a65a484546ff728e74a1be1e",
@@ -1361,7 +1550,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-12-01T16:30:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
   },
   {
     "id": "167cc122864d48b1c744ab35",
@@ -1379,7 +1569,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-11-30T22:30:49+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 429 for a user's reached spend limit Added CLAUDE_CODE_DISABLE_POWERSHELL_PARSER_OVERLAP=1 to stop a slow PowerShell parser before its retry starts, so the two don't run together Added a notice when a held message from another session expires unanswered Self-hosted runner: Added a one-time notice…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "10d2162787d225ebcdd5949b",
@@ -1397,7 +1589,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-30T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
   },
   {
     "id": "d8ce1ccdf4ac4fcbf88f2cde",
@@ -1415,7 +1609,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-30T15:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
   },
   {
     "id": "08fba4038b5b168c11261bf9",
@@ -1442,7 +1638,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-30T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it."
   },
   {
     "id": "ed36a6f663ddfbb00cf66c5e",
@@ -1451,7 +1648,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-30T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable."
   },
   {
     "id": "a435f3dde9cf1dba2e55951e",
@@ -1460,7 +1658,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-30T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav."
   },
   {
     "id": "edaed740a369273314dc42e4",
@@ -1478,7 +1677,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-11-27T21:47:32+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog: v0.40.18...v0.40.19-rc0",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4"
   },
   {
     "id": "0aaac66dce9dd6761b33dcec",
@@ -1487,7 +1688,9 @@
     "source": "Ollama",
     "kind": "release",
     "published_at": "2026-11-27T21:06:59+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "bump llama-server (#19953)",
+    "image_url": "https://avatars.githubusercontent.com/u/75239?s=60&v=4"
   },
   {
     "id": "c2bd7953104652e48b060cb8",
@@ -1523,7 +1726,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-11-25T01:32:14+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added skills from MCP servers (beta). They show as server:skill in the / menu; other skills keep their names Added a PreSkillShellCommand hook event that can refuse a skill or command's inline shell commands as it loads; on 2.1.331 and older, a settings file naming it opens a dialog at start Added \"Always deliver\" to the prompt for held messages from other sessions Added a footer line that stays while a flagged message has your session on a different model, until you pick one with /model Added an OpenTelemetry assistant_response event for text Claude sends through…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "df3be113c8aed13fbadf7f5f",
@@ -1541,7 +1746,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-11-24T16:13:08+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Patch release v5.24.1 A patch to fix a bunch of stuff for vLLM, a few distributed issues, and some model fixes (llama4, dory); see the full list vLLM related Fix backward compatibility of the cache rename for remote code (#51085) by @hmellor Restore modeling_attn_mask_utils for remote code (one-off to unblock vLLM) (#51124) by @hmellor Expose past_key_values in MBartDecoderLayer.forward signature for remote code (#51177) by @hmellor [OmniASR] Support a padding_mask kept on the CPU in the audio encoder (#51100) by @El-euchidali Model fixes Fix Llama4 forward crash on missing image_outputs…",
+    "image_url": "https://avatars.githubusercontent.com/u/73884904?s=60&v=4"
   },
   {
     "id": "a7a0adf7d6c734e350c9ea11",
@@ -1550,7 +1757,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-24T16:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
   },
   {
     "id": "616293296550946fa78f0e19",
@@ -1568,7 +1777,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-24T13:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets."
   },
   {
     "id": "7758c04a629331bf96383fb7",
@@ -1577,7 +1787,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-24T11:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes."
   },
   {
     "id": "ae836c648768a52366a05f22",
@@ -1586,7 +1797,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-11-24T06:01:41+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Signed-off-by: Johnsonms lizhaofu@gmail.com Co-authored-by: vllm-agent claw@inferact.ai",
+    "image_url": "https://avatars.githubusercontent.com/u/8664132?s=60&v=4"
   },
   {
     "id": "a3c9028eefd69cfd15ff27f4",
@@ -1595,7 +1808,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-24T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning."
   },
   {
     "id": "89a905d5eae9fa3ef5a8af6c",
@@ -1613,7 +1827,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-24T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues."
   },
   {
     "id": "a9972b90c90a6092227e4e0f",
@@ -1622,7 +1837,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-11-23T21:34:41+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONPath (RFC 9535) Added an API connectivity section to claude doctor that reports whether the API can be reached, with the HTTP status or the error, or says why it wasn't tested Added a notice when tap-mode voice dictation stops by itself, after 15 seconds without recognized speech or at its 2-minute…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "b0689cf87ab570a441c88635",
@@ -1631,7 +1848,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-23T21:20:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches."
   },
   {
     "id": "4f5fe20de68e9dfdec37bc31",
@@ -1640,7 +1858,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-23T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Google Search bar with the text \"Personal Intelligence\" surrounded by the Google Wallet, Google Drive, GMail, Google Photos, Google Calendar, and Google G logo icons",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
   },
   {
     "id": "895b540db6a8889e694ca9f9",
@@ -1658,7 +1878,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-23T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
   },
   {
     "id": "10878202550bbbf922d1872a",
@@ -1667,7 +1888,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-23T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel."
   },
   {
     "id": "00d52199bef25f9eda98fa79",
@@ -1685,7 +1907,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-22T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
   },
   {
     "id": "4bdb6d39f683fd8715294b62",
@@ -1694,7 +1917,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-11-21T12:43:39+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release v5.24.0 New Model additions Inkling 2 Mini Inkling 2 Mini is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs. It is a smaller sibling of Inkling 2 Small, added in v5.23.0. It has 24 decoder layers instead of 48, and compensates with a looping mechanism in which layers 6 to 17 run three times. A learned message-passing mechanism mixes the residuals of the previous pass into the attention and mixture-of-experts inputs of each loop layer. The decoder has a hidden size of 2304 and routes each token to 8 of 128 experts. The image…",
+    "image_url": "https://avatars.githubusercontent.com/u/71554963?s=60&v=4"
   },
   {
     "id": "fdc4cffb6fa79465efcbc61e",
@@ -1703,7 +1928,9 @@
     "source": "Anthropic Claude Code",
     "kind": "release",
     "published_at": "2026-11-20T22:32:56+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "What's changed Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pro, Max and, where available, Team and Enterprise on macOS and Linux; turn automatic charts off in /config Added CLAUDE_CODE_FULL_SIGN_IN_LINK=1 to print the full sign-in link, if the short one shows an error or a script reads values from it Self-hosted runner: Added --start-dir /…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4"
   },
   {
     "id": "7ad44f990f0c53ef2e2a5377",
@@ -1712,7 +1939,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-20T10:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
   },
   {
     "id": "c1a2af93db54bfcf7c217cb7",
@@ -1721,7 +1949,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-20T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery."
   },
   {
     "id": "824c03b970f1dc58cad67633",
@@ -1739,7 +1968,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-20T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality."
   },
   {
     "id": "701a571706ec6c00de8bbc6a",
@@ -1757,7 +1987,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-19T18:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Gemini spark on a space background",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
   },
   {
     "id": "63610b904de29506452ac1fb",
@@ -1766,7 +1998,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-19T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
   },
   {
     "id": "9342dbf934e428aa00c16520",
@@ -1775,7 +2009,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-19T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast."
   },
   {
     "id": "da30645137037f0052cd70ab",
@@ -1784,7 +2019,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-19T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started."
   },
   {
     "id": "a890a236270cc5e31862345b",
@@ -1793,7 +2029,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-19T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring."
   },
   {
     "id": "82fe289fe466dcc1d4f71a60",
@@ -1802,7 +2039,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-19T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording."
   },
   {
     "id": "17b7a2b39f098895a2208f48",
@@ -1811,7 +2049,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-19T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow."
   },
   {
     "id": "fd9bebbff7e692862dad0cea",
@@ -1838,7 +2077,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-11-18T21:02:33+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "v0.34.0 1,061 commits from 412 contributors (120 new). Thank you! TL;DR 10 new models (Mistral Large 4, MiniMax-M3.1-Flash, Nemotron-3.5-Transcribe, and more!) Extensible KV cache is on by default: vLLM sizes the KV cache from memory actually free after warmup, so most models get a bigger cache and more throughput - in most cases you should now remove gpu_memory_utilization from your configs. Model Runner V1 is gone. Model Runner V2 is now the only GPU runner. Big speedups on Blackwell and MI355X: up to 1.95× decode (Step5 on GB200), 1.6× throughput (GLM-5.3-Flash), 1.24–1.40× faster…",
+    "image_url": "https://avatars.githubusercontent.com/u/51931015?s=60&v=4"
   },
   {
     "id": "f0b81ce3c14612880642c854",
@@ -1874,7 +2115,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-18T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
   },
   {
     "id": "184d931227f2504de1a33beb",
@@ -1883,7 +2126,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-18T10:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions."
   },
   {
     "id": "67952d9a918d2536a7bf3b37",
@@ -1892,7 +2136,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-18T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows."
   },
   {
     "id": "58da586369f33999eb920dc2",
@@ -1901,7 +2146,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-18T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement."
   },
   {
     "id": "53d809d7420a3923e8bad7c3",
@@ -1910,7 +2156,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-18T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption."
   },
   {
     "id": "99be0c0a7e074380d1a5d6cd",
@@ -1919,7 +2166,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-18T06:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring."
   },
   {
     "id": "ec56b5eff9affb1c339e466c",
@@ -1937,7 +2185,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-18T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories."
   },
   {
     "id": "68ddb817fe4001c0fc7b7140",
@@ -1946,7 +2195,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-18T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra."
   },
   {
     "id": "5b89a2db7f60ae9099b72ca7",
@@ -1964,7 +2214,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-17T17:45:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API."
   },
   {
     "id": "830da74434e8505c737e91eb",
@@ -1973,7 +2224,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-17T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A user interface displaying the prompt \"What can I get done for you?\" above an input box containing placeholder text \"Describe a task\".",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Hero_2784_x_1566.max-600x600.format-webp.webp"
   },
   {
     "id": "3047d7657748ea760feb4367",
@@ -1982,7 +2235,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-17T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward."
   },
   {
     "id": "b43ef08ac3ed4f7af6f4fa4f",
@@ -1991,7 +2245,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-17T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access."
   },
   {
     "id": "3b3be741a87f5e2153e62660",
@@ -2000,7 +2255,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-17T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications."
   },
   {
     "id": "0e7f690aa4ff229bd2e8f275",
@@ -2009,7 +2265,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-17T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems."
   },
   {
     "id": "dd659f011024f04f24b0b918",
@@ -2018,7 +2275,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse."
   },
   {
     "id": "2d7a5d6b20fff3cd431e56c6",
@@ -2027,7 +2285,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models."
   },
   {
     "id": "11608d311d0047796796c8a9",
@@ -2036,7 +2295,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-16T14:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "tbd",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Ask_Maps_November_herosocial.max-600x600.format-webp.webp"
   },
   {
     "id": "d91fd06de7b8771ee8ad78bb",
@@ -2045,7 +2306,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T12:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery."
   },
   {
     "id": "b82b64ef90f76e66fb0003e7",
@@ -2054,7 +2316,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T09:30:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security."
   },
   {
     "id": "ff7833693fa2a06713dc923a",
@@ -2063,7 +2326,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T09:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT."
   },
   {
     "id": "9fe6d2ae73e55f52b8078f18",
@@ -2072,7 +2336,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems."
   },
   {
     "id": "21e886491b30cfff0403f0b9",
@@ -2081,7 +2346,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T06:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done."
   },
   {
     "id": "21b4758ab52123ac78ffa3db",
@@ -2108,7 +2374,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "The King’s Trust and OpenAI launch a £1m partnership to help up to 25,000 young people across the UK build practical AI skills for work."
   },
   {
     "id": "3d4aeac88b69acfaa9cd944c",
@@ -2117,7 +2384,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-16T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Dots deliver launch reports unprompted, flag issues people might miss, and talk through upcoming meetings on the commute to work."
   },
   {
     "id": "2e8f421d2ee2a3dfd36bfcc5",
@@ -2126,7 +2394,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-15T22:00:01+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Explore a candidate nonperturbative lattice definition of the Standard Model and how GPT-6 Astra helped turn the idea into a detailed proof."
   },
   {
     "id": "33b95c2112c46efd09554302",
@@ -2135,7 +2404,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-15T22:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "The OpenAI science blog shares new findings, practical methods, and firsthand accounts from researchers using AI to advance scientific discovery."
   },
   {
     "id": "3aea742a475a7fa8c082bb8f",
@@ -2144,7 +2414,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-11-14T10:15:55+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "[Release][Tests] Give the #67296 warmup-gate test runner num_speculat…",
+    "image_url": "https://avatars.githubusercontent.com/u/51931015?s=60&v=4"
   },
   {
     "id": "a9838c3aa51b7e9223faf4bd",
@@ -2153,7 +2425,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-11-13T22:52:29+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "[KVConnector] Allocate the extensible KV cache exportable for EXPORTS…",
+    "image_url": "https://avatars.githubusercontent.com/u/25103655?s=60&v=4"
   },
   {
     "id": "7d4d71d056da02862d0b2ec1",
@@ -2162,7 +2436,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-13T15:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Introducing ChatGPT Wallet, a secure way for agents in ChatGPT Work, Codex, and dots to complete purchases with user approval and existing card protections."
   },
   {
     "id": "a1c4ce12170e4f18f3a7e401",
@@ -2171,7 +2446,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-11-13T14:10:57+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Release v5.23.0 New Model additions Inkling2 Inkling 2 Small is a multimodal model from Thinking Machines Lab that accepts text and image inputs and generates text outputs, and it is intended for use in English and other languages and across multiple coding languages. Its language backbone has 48 mixture-of-experts decoder layers, each routing tokens to 8 of 384 experts, for 594B total and 17B active parameters. It keeps the Inkling decoder (learned relative attention, short causal convolutions, mixture-of-experts layers) and adds block attention residuals, gated attention with a learned…",
+    "image_url": "https://avatars.githubusercontent.com/u/73884904?s=60&v=4"
   },
   {
     "id": "a99dfdd20d85acbbb850aa77",
@@ -2180,7 +2457,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-13T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Shield uses OpenAI to help IT technicians hand off work in legacy portals. Its Forge agents navigate systems so technicians can focus on issues needing their judgment."
   },
   {
     "id": "67672a694e389b29af5588bf",
@@ -2189,7 +2467,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-12T20:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Built primarily on OpenAI models, Amplitude’s proactive product agent, Wave, identifies what to build, helps teams ship changes with coding agents, and measures the impact."
   },
   {
     "id": "84ec87286cb35a64f463f064",
@@ -2216,7 +2495,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-12T18:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Rotating carousel of cards with text \"Gemini 4 Hydrogen\" \"Now in Google Search\" and examples from the Google Search UI",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/HydrogenUI_socialshare.max-600x600.format-webp.webp"
   },
   {
     "id": "b9840fd67063a36a400d5e1d",
@@ -2225,7 +2506,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-12T12:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Gondola helps creatives get credit and get hired, with Codex raising its lead engineer’s output by 50% and ChatGPT simplifying daily work."
   },
   {
     "id": "4922ca6fb0dd92994c349853",
@@ -2234,7 +2516,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-12T09:30:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "With Codex, Holiday Extras is turning customer expertise into better apps, higher booking conversion and new possibilities for growth."
   },
   {
     "id": "e303c0d1aac8c0b88b554d6d",
@@ -2243,7 +2526,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-11-12T06:21:02+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "[Doc][Tests] Stop setting gpu_memory_utilization in most extensible…",
+    "image_url": "https://avatars.githubusercontent.com/u/16958488?s=60&v=4"
   },
   {
     "id": "d7c1da8cb7dc41da688b7a99",
@@ -2252,7 +2537,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-12T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people."
   },
   {
     "id": "cbda9238a3684b28e47a3f03",
@@ -2270,7 +2556,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-12T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A conversation with Sam Nickless, Partner and Chief Executive Officer at Gilbert + Tobin."
   },
   {
     "id": "35bcc4b3dafe10f2abb0524c",
@@ -2279,7 +2566,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-12T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Aleph selected as ChatGPT Ads’ exclusive reseller in 44 countries to offer local invoicing, in-person support and local market expertise to brands and agencies"
   },
   {
     "id": "a96fee1314f5d929f433e575",
@@ -2288,7 +2576,9 @@
     "source": "vLLM",
     "kind": "release",
     "published_at": "2026-11-11T19:37:13+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "[Bugfix][Spec Decode][XPU] greedy_argmax: treat NaN as -inf on the to…",
+    "image_url": "https://avatars.githubusercontent.com/u/1128868?s=60&v=4"
   },
   {
     "id": "02bfed5e7aa817ea9dcb99d6",
@@ -2297,7 +2587,8 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-11T18:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions."
   },
   {
     "id": "3d65ccc2f5cdce6978b37fa7",
@@ -2306,7 +2597,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-11T16:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Tabletop is a new Google Labs experiment for group collaboration. Build interactive itineraries, polls, and brackets with your team. Join the waitlist.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/labs_tabletop_blog_image_2784x1.max-600x600.format-webp.webp"
   },
   {
     "id": "ba0fcf4e325b4115c73c9ef8",
@@ -2324,7 +2617,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-11T09:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A portrait of Dr Nontobeko Ntombela, Senior Lecturer, Department of Curatorial, Public and Visual Cultures, Wits School of Arts, University of the Witwatersrand",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/esther_video_still.max-600x600.format-webp.webp"
   },
   {
     "id": "ac94b61a25ade5edbf713f08",
@@ -2333,7 +2628,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-11T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "More than 20,000 veterans and transitioning service members have claimed a free year of ChatGPT Plus. See how they use it to prepare for civilian careers."
   },
   {
     "id": "19b4fcb1faac9c9bdbccd358",
@@ -2351,7 +2647,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-11T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "JioStar’s Vijay Seshadri explains AI discovery at 500M-user scale. Read his lessons on evals, guardrails, and taking AI into production."
   },
   {
     "id": "11568aa8dfcf9a3c07504fe2",
@@ -2369,7 +2666,9 @@
     "source": "Google AI",
     "kind": "news",
     "published_at": "2026-11-10T19:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Intelligence_Signature27.max-600x600.format-webp.webp"
   },
   {
     "id": "55cb0588b3e8436e78b20ba9",
@@ -2396,7 +2695,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-10T12:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI Academy is bringing free, hands-on ChatGPT workshops to caregivers in five U.S. cities, helping them build practical AI skills for everyday life."
   },
   {
     "id": "1972a6107d7cc016e042577c",
@@ -2414,7 +2714,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-10T10:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Manage your business information, get insights about how your business shows up, and turn interest into action in ChatGPT."
   },
   {
     "id": "69d4d9d74efa01629a6c751d",
@@ -2423,7 +2724,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-10T09:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "New ThinkYoung research and lessons from OpenAI’s EMEA education partnerships on supporting teachers, AI literacy, and independent learning."
   },
   {
     "id": "9092d5eb66f29547408d30e0",
@@ -2432,7 +2734,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-10T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot."
   },
   {
     "id": "f3fc54cd1d78c100d666a9c2",
@@ -2441,7 +2744,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-10T07:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "New research from OpenAI and Upwork finds shifting demand for freelance work, new skill combinations, and larger budgets and more hours for AI-related projects."
   },
   {
     "id": "cb93d68b445c05b0e3dc3bb4",
@@ -2468,7 +2772,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-10T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Cogent combines OpenAI models with enterprise context to help automatically remediate vulnerabilities with agents."
   },
   {
     "id": "6b6709b612e5913e3ffca54a",
@@ -2486,7 +2791,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-09T19:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "ChatGPT Enterprise is now available through AWS Marketplace, helping organizations simplify procurement through existing AWS purchasing and billing relationships."
   },
   {
     "id": "952d2516af2e905436adea3b",
@@ -2495,7 +2801,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-09T13:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Learn how OpenAI’s Control Room tracks model workloads across our research infrastructure and can rapidly stop them when safety or security concerns arise."
   },
   {
     "id": "55d059b88c6c576a2f3d9ab4",
@@ -2513,7 +2820,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-09T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Kuken Industries uses the OpenAI API to search 70 years of cooling tower drawings. Engineers can find the drawing for a repair in 4.5 minutes, down from nearly an hour."
   },
   {
     "id": "02e9abf47eaf3fa01f98fe0d",
@@ -2522,7 +2830,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-09T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "CodeRabbit uses OpenAI models to govern and trust AI-generated code and Codex to ship 20 times more software with the same engineering team."
   },
   {
     "id": "81209450b91a7acb6d820b20",
@@ -2531,7 +2840,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-09T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Small business owners preparing for a launch or an event often know what they want to accomplish before they know what to print. VistaPrint uses ChatGPT Ads to show how products like signs and branded merchandise can help them get the word out."
   },
   {
     "id": "878fd3793321c4bbb74aacf6",
@@ -2540,7 +2850,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-11-06T15:43:27+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Patch release v5.22.2 Some in between patch for security and distributed fixes. See the included commits 🤗 [Distributed] Set device_id only for NCCL (#50281) by @michaelbenayoun and @3outeille Harden our Jinja sandboxing (#50431) by @Rocketknight1 Full Changelog: v5.22.1...v5.22.2",
+    "image_url": "https://avatars.githubusercontent.com/u/73884904?s=60&v=4"
   },
   {
     "id": "a0a44ed09dc9a1089b4e099f",
@@ -2549,7 +2861,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-06T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI is partnering with Hacktron to find vulnerabilities, test connections with third-party services, and strengthen defenses with frontier AI."
   },
   {
     "id": "5f721228af3682c2417b4131",
@@ -2558,7 +2871,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-06T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI introduces BioBasicsBench, a 100-task benchmark measuring how well AI agents interpret raw experimental data and handle everyday wet-lab science."
   },
   {
     "id": "13e4c95dcbaa6d34090ed25c",
@@ -2576,7 +2890,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-05T20:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Cult.fit is using Codex to help teams across functions build tools, move faster, and change how work gets done."
   },
   {
     "id": "1750855042e8ceec185ecc41",
@@ -2594,7 +2909,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-05T17:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Australian universities are expanding access to ChatGPT and bringing AI into teaching and learning to prepare students for an AI-enabled workforce."
   },
   {
     "id": "14e90e72d3401ddf817f6448",
@@ -2603,7 +2919,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-05T09:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Introducing GPT‑6 Cyber, OpenAI’s cybersecurity model for finding exploitable vulnerabilities and developing fixes, trained to stay within authorized scope."
   },
   {
     "id": "db9792e954d447010915e606",
@@ -2612,7 +2929,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-05T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Merge uses GPT-6 Astra, ChatGPT, and Codex to review product code and support marketing. Its teams also use AI to plan executive dinners and prepare sales updates."
   },
   {
     "id": "25fa4dd18ec78a48a9233cc0",
@@ -2621,7 +2939,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-05T02:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI introduces its National Community Compact and Compute Campus Policy Blueprint to protect local resources, create jobs, and guide responsible AI infrastructure development."
   },
   {
     "id": "2d1d326185a62641bed05bf7",
@@ -2630,7 +2949,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-05T00:45:15+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Flipsnack focused its ChatGPT Ads campaigns on getting people to try its product, growing registrations while lowering the cost per signup."
   },
   {
     "id": "c65c7708e93995ca45416c5e",
@@ -2648,7 +2968,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-05T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks."
   },
   {
     "id": "32d4e91d243ef07f0795379b",
@@ -2666,7 +2987,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-04T14:30:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI will acquire Pierre Computer Company, expanding Codex’s tools for building, understanding, and reviewing code."
   },
   {
     "id": "fbaa86a829ad59fd10c58d01",
@@ -2675,7 +2997,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-04T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "OpenAI built an autonomous pipeline that found, validated, and generated patches for 948 local privilege-escalation vulnerabilities in the Linux kernel."
   },
   {
     "id": "a3433e936d2c04bfa7722c64",
@@ -2684,7 +3007,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-04T07:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Daybreak Red brings GPT-5.6 Cyber to approved customers in AWS GovCloud (US-East) through Amazon Bedrock for authorized cybersecurity work."
   },
   {
     "id": "981785a01550309d0739d8f0",
@@ -2693,7 +3017,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-04T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "DevRev uses GPT-6.1 Sol to power Computer and Operator, balancing reasoning, speed, and cost for enterprise service."
   },
   {
     "id": "295354ff422b0d4db922748e",
@@ -2702,7 +3027,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-04T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Images 2.6 brings faster image generation, GIF creation, more precise editing, and new API controls across ChatGPT, Codex, and the API."
   },
   {
     "id": "23c4f130369cb97228de4151",
@@ -2729,7 +3055,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-03T12:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Discover how ChatGPT and Codex are helping engineers accelerate CAD, PCB design, simulation, and other workflows across the physical world."
   },
   {
     "id": "fc87a45dcfbf03d417250555",
@@ -2738,7 +3065,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-03T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Discover how Heimstaden uses OpenAI’s ChatGPT Enterprise and Codex to transform property management, cut costs, and empower employees across Europe."
   },
   {
     "id": "34e7d62615202d0de65fe802",
@@ -2747,7 +3075,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-03T08:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Cisco combines network intelligence with OpenAI models to strengthen enterprise security. Learn how it is building more adaptive defenses."
   },
   {
     "id": "a6f54d325d31634f891659b5",
@@ -2774,7 +3103,8 @@
     "source": "OpenAI",
     "kind": "news",
     "published_at": "2026-11-03T00:00:00+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Jill Hazelbaker will join OpenAI as Chief Corporate Affairs Officer, leading the company’s global communications and corporate positioning."
   },
   {
     "id": "59623d61a7aaaf734c519660",
@@ -2792,7 +3122,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-10-30T09:36:03+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "Patch release v5.22.1 We just had to fix the documentation! ** [Fix] Remove WIP doc for Ml4 (#50124) from @remi-or",
+    "image_url": "https://avatars.githubusercontent.com/u/48595927?s=60&v=4"
   },
   {
     "id": "128755116b8b9c05fe323feb",
@@ -2801,7 +3133,9 @@
     "source": "Hugging Face Transformers",
     "kind": "release",
     "published_at": "2026-10-29T14:16:58+00:00",
-    "first_seen_at": "2026-12-09T00:29:32+00:00"
+    "first_seen_at": "2026-12-09T00:29:32+00:00",
+    "description": "New Models Mistral Large 4 (Le Chonk) Mistral Large 4 is Mistral's largest and most capable model to date: a 1 trillion-parameter natively multimodal Mixture-of-Experts model with 49 billion active parameters per token (52 billion including embeddings and output layers), trained from scratch on 3,800 NVIDIA Grace Blackwell GPUs in Mistral's own datacenters in Europe. Mistral Large 4 unifies instruction following, reasoning, coding, and agentic workflows in a single set of weights. While a generalist model, it shows especially good performance on workloads such as cybersecurity, finance, and…",
+    "image_url": "https://avatars.githubusercontent.com/u/30755778?s=60&v=4"
   },
   {
     "id": "e508e29ae812fe586e8d0493",
