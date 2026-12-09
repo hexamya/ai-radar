@@ -8,7 +8,7 @@ Automated AI intelligence archive tracking lab announcements, software releases,
 
 ## Automation
 
-GitHub Actions runs every three hours, on relevant pushes and on manual dispatch. The standard-library Python collector stores source titles, publication dates, links and discovery timestamps. It deduplicates normalized URLs and commits updates only when data changes.
+GitHub Actions runs every five minutes, on relevant pushes and on manual dispatch. The standard-library Python collector stores source titles, publication dates, links and discovery timestamps. It deduplicates normalized URLs and commits updates only when data changes.
 
 ## Telegram setup
 
