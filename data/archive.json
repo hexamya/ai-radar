@@ -1,1 +1,4102 @@
-[]
+[
+  {
+    "id": "d220b3a9177f156ee72ec1ce",
+    "title": "rust-v0.177.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.1",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-09T00:11:40+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ef941f27734bd4e9bad55939",
+    "title": "rust-v0.175.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-09T00:10:35+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d6c0e3199f2dfe1b87eb5e72",
+    "title": "rust-v0.176.0-alpha.45",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.45",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-09T00:01:37+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "22a49e3c73870cf206227fcd",
+    "title": "0.175.0-alpha.28.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28.1",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-08T23:53:09+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f1ebec7dc1c05ced54f7b905",
+    "title": "v2.1.340",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-08T22:05:51+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1828cd72e7bf38d9ce2044aa",
+    "title": "superstresser/claude-jailbreak",
+    "url": "https://github.com/superstresser/claude-jailbreak",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-08T20:22:37+00:00",
+    "stars_at_discovery": 38,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4816f202c85eefc0393d95a3",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-08T20:06:21+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4dffafecfa4601b993dda23a",
+    "title": "0.176.0-alpha.44",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.44",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-08T19:41:08+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2989f3702bcda9b3afb66537",
+    "title": "v0.40.22",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-08T18:24:16+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ed1489c8631c87b39cf4db22",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-08T18:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "dd8cfd0a4d0efedb24b39632",
+    "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-08T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "65949432abcb606cdc9b2665",
+    "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-08T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7c9b5cd9d49d5e1f34fad673",
+    "title": "0.176.0-alpha.43",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-08T16:52:53+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d8b919d25b6982d045125666",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-08T14:20:38+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "70cdd8e6524a5b6797aea8a9",
+    "title": "0.176.0-alpha.42",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-08T14:06:13+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "94a71c9d94ad065b59fc6620",
+    "title": "0.176.0-alpha.41",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-08T12:18:38+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "63cc90e121952431e31d8c91",
+    "title": "v0.35.0",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-12-08T11:07:57+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7c5ebfb95ca27fab6dcec7fb",
+    "title": "erkamyaman/sleepytoken",
+    "url": "https://github.com/erkamyaman/sleepytoken",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-08T11:07:44+00:00",
+    "stars_at_discovery": 202,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d412750bf86eb477f6e390ce",
+    "title": "0.176.0-alpha.40",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-08T08:12:11+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6e720a665ec56d087e1ee869",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-08T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f83bf628afc056892d3addd5",
+    "title": "Programmatic Inference: Compiling Language-Model Requests into Self-Verifying Programs",
+    "url": "https://arxiv.org/abs/2612.08326",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f7ad3e3388a7f326b5b90067",
+    "title": "Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus: Detecting Inter-Museum Paired Khipus and Dark-Dye Breakage Bias Across 711 Records",
+    "url": "https://arxiv.org/abs/2612.08613",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f54d9df25f565c8c0b502478",
+    "title": "Do Agents Need Optimized Skills? Simple Rewriting Beats Agentic Optimizers for Coding Agents",
+    "url": "https://arxiv.org/abs/2612.08318",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f501fe64c4c71af6250f4fdb",
+    "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+    "url": "https://arxiv.org/abs/2612.08245",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f051997176f404fae9853809",
+    "title": "When to Write, Revise, and Retire: Asset Lifecycle Management for LLM Agents",
+    "url": "https://arxiv.org/abs/2612.08291",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e7b3bc9079e55cdde494ef3e",
+    "title": "Learning Set-Valued Generation for Language Models through Structured Deliberation and Attribution",
+    "url": "https://arxiv.org/abs/2612.08167",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e49cc05c77ed1ea2ff9e32c5",
+    "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+    "url": "https://arxiv.org/abs/2612.08227",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e06452e6912c1f580af9cf9f",
+    "title": "Speech-to-Text Translation for Swahili",
+    "url": "https://arxiv.org/abs/2612.08323",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d5c40dd94a562c85b335d93b",
+    "title": "State Tokens for Learning Agents: Steering Values After Training",
+    "url": "https://arxiv.org/abs/2612.08012",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c91ccfd7bf2ad24ee82290a5",
+    "title": "Off-Policy Hindsight Distillation",
+    "url": "https://arxiv.org/abs/2612.08251",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c2944d3763f0882c4c903590",
+    "title": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
+    "url": "https://arxiv.org/abs/2612.08630",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c05854bf7d19d64be19e08c0",
+    "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+    "url": "https://arxiv.org/abs/2612.08325",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bfb7c6c586a4faa466d3d49a",
+    "title": "From Safety Signals to Enterprise Actions: A Deployed Responsible AI Policy-Decision Layer and Guardrail Calibration Method",
+    "url": "https://arxiv.org/abs/2612.08332",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bc80ea1d57b07f21fd340d5d",
+    "title": "XFLT: Exploring Techniques for Generating Cross Lingual Factually Grounded Long Text",
+    "url": "https://arxiv.org/abs/2612.08513",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b8431c7b643391f7392993f3",
+    "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
+    "url": "https://arxiv.org/abs/2612.08258",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b7f52e4b0c7633415860f89f",
+    "title": "Synthetic Generation Of Formal-Informal Pairs For Autoformalization Evaluation",
+    "url": "https://arxiv.org/abs/2612.08350",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ae7a547d479a0ba99da3f3d7",
+    "title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.08369",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a93ad8ea35129b73449d0bc2",
+    "title": "Muon can fail silently on small blocks",
+    "url": "https://arxiv.org/abs/2612.08388",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a3952cc13de263debb20c287",
+    "title": "Benchmarking Exploration Hacking Propensity in Frontier LLMs",
+    "url": "https://arxiv.org/abs/2612.08322",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9d9823e93f22dcd61429d201",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9d146018b5f07af1393faaee",
+    "title": "VeriLing: A Linguistic Measurement Framework with a Formally Verified Core",
+    "url": "https://arxiv.org/abs/2612.08710",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9bd9b2a2f01a53cce2e91318",
+    "title": "HeteroDDI: Heterogeneous Graph Learning for Iatrogenic Drug-Drug Interaction Severity Prediction",
+    "url": "https://arxiv.org/abs/2612.08413",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "98fdca4c3e499c1e7bfedc90",
+    "title": "CreativeTrace: Benchmarking the Provenance of Ideas in Long Multi-Party Deliberation",
+    "url": "https://arxiv.org/abs/2612.08376",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9253213fa1aa08ae72c6aa5d",
+    "title": "An Agentic Artificial Intelligence Workflow for Traceable Engineering Simulation Planning and Preparation",
+    "url": "https://arxiv.org/abs/2612.08405",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8ab6a3a3af4861d53c9b8705",
+    "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+    "url": "https://arxiv.org/abs/2612.08225",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "879d4a2c414018b2bf307c0e",
+    "title": "Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security",
+    "url": "https://arxiv.org/abs/2612.08363",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7749e14275c58bb55aa13594",
+    "title": "PAGORAG: Provenance-Aware Graph RAG with Test-Time Adaptation for Telecommunications",
+    "url": "https://arxiv.org/abs/2612.08561",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "761ef4b4c9cf6a28ec4c5835",
+    "title": "Execution Fragility in LLM Inference: Margin-Displacement Geometry and Strong Baselines for Diversity-Driven Robustness Search",
+    "url": "https://arxiv.org/abs/2612.08372",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "752b25979533d31536ee280b",
+    "title": "Answer Set Programs with Intensional Functions and Aggregates",
+    "url": "https://arxiv.org/abs/2612.08207",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7498af8b6cba29764658e906",
+    "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
+    "url": "https://arxiv.org/abs/2612.08335",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "68c1c87730e7f8ec382059e6",
+    "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+    "url": "https://arxiv.org/abs/2612.08248",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5c98d998a73f75cff0965530",
+    "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+    "url": "https://arxiv.org/abs/2612.08720",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5c1d52cbc5362568d07d78ca",
+    "title": "How Much of Post-Training Is an Input?",
+    "url": "https://arxiv.org/abs/2612.08718",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "571d6dd988f093cd176c8bf3",
+    "title": "Stress-Testing RL-based Capability Elicitation with Randomized Underperformance",
+    "url": "https://arxiv.org/abs/2612.08317",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "563644f2f9870ee14c89bcfb",
+    "title": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
+    "url": "https://arxiv.org/abs/2612.08544",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "51ba76d204ae94a60d20bc1f",
+    "title": "Representing Text for Continuous Diffusion Language Models",
+    "url": "https://arxiv.org/abs/2612.08555",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "499882a686713d7d260f4795",
+    "title": "Count what repeats, spell what is rare: memories filled by counting mostly recall seen text",
+    "url": "https://arxiv.org/abs/2612.08392",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "43b63afb6abf5e09d24a9f09",
+    "title": "FinAuditor: A Proactive Traceable Auditor for Assessing Financial Decision Credibility and Report Quality",
+    "url": "https://arxiv.org/abs/2612.08550",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3a9aaf2c33badab22b7680e0",
+    "title": "DAPC: Efficient Prompt Compression with Debiased Attention for Long-Context Transformer Inference",
+    "url": "https://arxiv.org/abs/2612.08622",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3a65bf22c815cb59378fdc99",
+    "title": "Socio-Technical Alignment of Language Models and Society",
+    "url": "https://arxiv.org/abs/2612.08754",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3100b9f8767bb523fbbff6ab",
+    "title": "Corpora Generation for Urdu Grammatical Error Correction",
+    "url": "https://arxiv.org/abs/2612.08272",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "30267387100418b83d144c3e",
+    "title": "Multi-modal LLMs for Nuanced Analysis of Human Behavior in Virtual Environments",
+    "url": "https://arxiv.org/abs/2612.08285",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3019eb4ed6c9b81cc3558f45",
+    "title": "Semantic Relatedness measurement from Wikipedia & WordNet using modified Normalized Google Distance",
+    "url": "https://arxiv.org/abs/2612.08000",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2eb57b1e6804dad79d895670",
+    "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+    "url": "https://arxiv.org/abs/2612.08013",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "26cec31776da4a0e78278212",
+    "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+    "url": "https://arxiv.org/abs/2612.07999",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "234954be239bb2854a38ba39",
+    "title": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+    "url": "https://arxiv.org/abs/2612.08358",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "11a110f53e437cabefed99d3",
+    "title": "What LLM Agreement Can and Cannot Do for Grammatical Error Correction: Corpus Construction and Reference-Based Evaluation",
+    "url": "https://arxiv.org/abs/2612.08502",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0df759eb585486b7a009bc12",
+    "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+    "url": "https://arxiv.org/abs/2612.08011",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0c921b4091074ded699edfa2",
+    "title": "SLM Reasons, LLM Advises: A Cost-Efficient Collaborative Reasoning Framework",
+    "url": "https://arxiv.org/abs/2612.08353",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "085c280a65c174f413eee4db",
+    "title": "A Common Decomposition of Errors in User Simulation",
+    "url": "https://arxiv.org/abs/2612.08240",
+    "source": "arXiv AI",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0286a4e85ae4a0cfbbea9967",
+    "title": "Solar Delta Attention: Channel-Grouped Decay Gates for Chunkwise Delta-Rule Linear Attention",
+    "url": "https://arxiv.org/abs/2612.08728",
+    "source": "arXiv NLP",
+    "kind": "paper",
+    "published_at": "2026-12-08T05:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "27253249b1789ca7f906ad87",
+    "title": "0.176.0-alpha.39",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-08T04:16:16+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "283bd2f5e30919de44d2f683",
+    "title": "mehmoodmughal0019-gif/pinokio-local-ai",
+    "url": "https://github.com/mehmoodmughal0019-gif/pinokio-local-ai",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-08T01:52:29+00:00",
+    "stars_at_discovery": 80,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "21baa3a3dd6fd4ff7e596c62",
+    "title": "Post-quantum SSH on the Hub",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-08T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "03ca4b746f60414a380c9c85",
+    "title": "v2.1.339",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-07T21:23:46+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cc0676b033594f75df681dc0",
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-07T18:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cfb7b520301d4f664605cca3",
+    "title": "Luban-Agents/Luban",
+    "url": "https://github.com/Luban-Agents/Luban",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-07T17:26:25+00:00",
+    "stars_at_discovery": 96,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d8e657b2dcb0d0d273a37340",
+    "title": "Release v5.27.0",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.0",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-12-07T17:05:26+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9d96dd51c42218b4f6369755",
+    "title": "mirabase/mirabase",
+    "url": "https://github.com/mirabase/mirabase",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-07T09:34:39+00:00",
+    "stars_at_discovery": 35,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0a0b264b950a2812263c5795",
+    "title": "felipebossolani/roadmap-engenharia-ia",
+    "url": "https://github.com/felipebossolani/roadmap-engenharia-ia",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-07T02:56:34+00:00",
+    "stars_at_discovery": 84,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "07ad02f323b7b0e0e3813d07",
+    "title": "liebridunin1973/meshmuse",
+    "url": "https://github.com/liebridunin1973/meshmuse",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-07T01:16:07+00:00",
+    "stars_at_discovery": 782,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d46886757902f8d6781075dd",
+    "title": "Harness Adapters for All, Now!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-07T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "379434304e9561a505029ddd",
+    "title": "keirioriawy1989/freelane",
+    "url": "https://github.com/keirioriawy1989/freelane",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T22:05:56+00:00",
+    "stars_at_discovery": 106,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b4e8a581183892657a5ad7bd",
+    "title": "v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-12-06T19:43:58+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "755c6ff511bf4a9f5f9a4ca8",
+    "title": "minpeter/pi-eni",
+    "url": "https://github.com/minpeter/pi-eni",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T11:21:28+00:00",
+    "stars_at_discovery": 32,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "024d7b5083f872a70b1954bf",
+    "title": "d3xvn/pawn",
+    "url": "https://github.com/d3xvn/pawn",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T10:39:07+00:00",
+    "stars_at_discovery": 330,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c37f839d5af710c62cf93678",
+    "title": "Eas00000n/persona-loop",
+    "url": "https://github.com/Eas00000n/persona-loop",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T09:39:11+00:00",
+    "stars_at_discovery": 154,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2958d99d1164341a534cde1d",
+    "title": "HKUDS/Game-Anything",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T05:12:35+00:00",
+    "stars_at_discovery": 3559,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d0c5a8a9335a808c65bd792e",
+    "title": "hyperionaidev/smol-metal",
+    "url": "https://github.com/hyperionaidev/smol-metal",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T00:02:58+00:00",
+    "stars_at_discovery": 34,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e5cb61df691ebbde2a446414",
+    "title": "dark-ps/Titan",
+    "url": "https://github.com/dark-ps/Titan",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-05T23:40:51+00:00",
+    "stars_at_discovery": 27,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0a3af027f28030a63a5d66ea",
+    "title": "petrenk0n/stepzero",
+    "url": "https://github.com/petrenk0n/stepzero",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-05T15:28:40+00:00",
+    "stars_at_discovery": 30,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4f74d0be62886077cb1d8596",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-05T09:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "31dc0ec038feb03b6ad10ca1",
+    "title": "yanstd888/9routerx-vscode",
+    "url": "https://github.com/yanstd888/9routerx-vscode",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-05T03:13:45+00:00",
+    "stars_at_discovery": 52,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8ea3c512a360d4e7d081efe3",
+    "title": "v0.40.22-rc0",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-04T23:15:13+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "37bf32e4b4191c9f7e3fd2ef",
+    "title": "0xTaoZ/brain-recall",
+    "url": "https://github.com/0xTaoZ/brain-recall",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-04T22:14:52+00:00",
+    "stars_at_discovery": 39,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "638751a4bc9cb0180f0b2b53",
+    "title": "v2.1.337",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-04T19:25:32+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e04eeddcc8f5d952a7eb6664",
+    "title": "v0.35.0rc1",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-12-04T17:25:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a82b824d57a565c281341dcc",
+    "title": "NVlabs/nanolize",
+    "url": "https://github.com/NVlabs/nanolize",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-04T16:03:58+00:00",
+    "stars_at_discovery": 476,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7dd96501f27b5a89d487bc23",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-04T16:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4d233fcb8e8623e42c81533a",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-04T15:30:06+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "768085c860f849e99a479581",
+    "title": "Release v5.26.0",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-12-04T12:19:57+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "81eefd47aadd9bbe265070ff",
+    "title": "zjmdong/studypal",
+    "url": "https://github.com/zjmdong/studypal",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-04T12:06:24+00:00",
+    "stars_at_discovery": 45,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a976c1664f369552e011ee22",
+    "title": "v0.40.21",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-04T05:22:25+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "29f630f8bef9c2c6433eb45f",
+    "title": "aporiafox/AI-Xue",
+    "url": "https://github.com/aporiafox/AI-Xue",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-04T04:57:01+00:00",
+    "stars_at_discovery": 700,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "940ee6f9a672f7748cd3abfd",
+    "title": "v0.40.20",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-04T01:22:45+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ad09cd7f979288baed0c4e27",
+    "title": "v0.40.21-rc0",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-04T00:29:06+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d19ae452941b0c424bc45c15",
+    "title": "scarletdonorhovel/kiri-agent-extended",
+    "url": "https://github.com/scarletdonorhovel/kiri-agent-extended",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-04T00:15:53+00:00",
+    "stars_at_discovery": 206,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "33cb2d256cbcbe549d4951bb",
+    "title": "ForceCarpenterHearth/freellmapi-hub",
+    "url": "https://github.com/ForceCarpenterHearth/freellmapi-hub",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-04T00:15:51+00:00",
+    "stars_at_discovery": 212,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d5586bff1aad9fb6a4c5d0d1",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5eca8860eaebf67e99754b5d",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "url": "https://huggingface.co/blog/qwen4",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-04T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "56d181441129aabe729d8833",
+    "title": "v2.1.336",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-03T20:16:11+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4f0bd49222b880763f87c865",
+    "title": "jwuthri-cloud/QuireAi",
+    "url": "https://github.com/jwuthri-cloud/QuireAi",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-03T20:01:52+00:00",
+    "stars_at_discovery": 92,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4648aa17205da106552f55d8",
+    "title": "EL4CTEO/rust-blender-mcp",
+    "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-03T19:33:16+00:00",
+    "stars_at_discovery": 1009,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "23836a192ea49ad24792ad85",
+    "title": "v0.40.20-rc3",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-03T19:31:14+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "eb87876fd646851aea054f0d",
+    "title": "lucidrains/PENNe-pytorch",
+    "url": "https://github.com/lucidrains/PENNe-pytorch",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-03T18:49:22+00:00",
+    "stars_at_discovery": 16,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4346a676d698d15a2edc9f10",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-03T18:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b609acd62fea23332e1abb6e",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-03T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "77f96247763bceeb7b59fdb5",
+    "title": "v0.40.20-rc2",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc2",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-03T16:46:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f72d1d409366001528230d61",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-03T14:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4cb875fa8c036c79f5f03afb",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-03T14:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "945434b71ed25cba06492454",
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-03T12:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3e66faa090f5761e701ab1de",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-03T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "81475aa128b7389132aab61b",
+    "title": "alexeykrol/AI_report",
+    "url": "https://github.com/alexeykrol/AI_report",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-03T07:15:02+00:00",
+    "stars_at_discovery": 21,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cbe7fe7c43bf2c4248c737e9",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-03T05:01:31+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "97276f5c115fb4dadad9e380",
+    "title": "v2.1.335",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-03T00:17:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "46cc1455857fdbe7d75d7b35",
+    "title": "arnepeine/spot",
+    "url": "https://github.com/arnepeine/spot",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-02T23:57:49+00:00",
+    "stars_at_discovery": 36,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cb268dfcb2ffdabc133d69ee",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-02T20:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b29cd02dde08de0185ebe863",
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-02T20:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "df4d582138149c8644421363",
+    "title": "Patch release v5.25.1",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-12-02T17:30:34+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8d911eb36001a8ea18e116ea",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-02T15:06:47+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e85a7cb66c4c8dca16e5b402",
+    "title": "846652073ab-eng/agent-event-hooks",
+    "url": "https://github.com/846652073ab-eng/agent-event-hooks",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-02T13:22:59+00:00",
+    "stars_at_discovery": 91,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "11ff13c510b5b72dcdabf0e6",
+    "title": "caTTo1in/EchoMind",
+    "url": "https://github.com/caTTo1in/EchoMind",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-02T11:25:21+00:00",
+    "stars_at_discovery": 48,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5bd1befd09e03063d77ca0e1",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-02T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c9bbe9217795fe2cfde3dede",
+    "title": "NandhaKishorM/sthiti",
+    "url": "https://github.com/NandhaKishorM/sthiti",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-02T07:32:31+00:00",
+    "stars_at_discovery": 166,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8ff7f906a360f22fb16abf46",
+    "title": "Morrowmake/fitq",
+    "url": "https://github.com/Morrowmake/fitq",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-02T03:52:01+00:00",
+    "stars_at_discovery": 46,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "253bd0d8900d6638dd91e821",
+    "title": "RK905/baton",
+    "url": "https://github.com/RK905/baton",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-02T03:47:33+00:00",
+    "stars_at_discovery": 36,
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1516c44e0e85458b71544a73",
+    "title": "v0.40.20-rc1",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-02T02:51:56+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1e64b36b869d8d72f4a236f7",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-02T01:05:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b0b0d8a03e09294cc39e6c1f",
+    "title": "Momentic builds software tests that adapt as products change",
+    "url": "https://openai.com/business/customer-stories/momentic",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8fe571ad384ef01f083e9297",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "29451cfad35c65c6713a33b4",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "02aec8b53abe4b2322f6e84c",
+    "title": "Bringing dots to more people in ChatGPT",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-02T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9a218bb1562c959032e3aea3",
+    "title": "v2.1.334",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-01T22:12:28+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6db05721e08a1754ac4bfdb8",
+    "title": "v0.35.0rc0",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-12-01T18:27:20+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b3a2cbf3b0d4c5f22c5c6762",
+    "title": "Release v5.25.0",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-12-01T18:05:19+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a65a484546ff728e74a1be1e",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-01T17:01:46+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8a3a6b050a30c2ccbf1c104c",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-01T16:58:29+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0578a492dd719d53474689d4",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-01T16:30:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "167cc122864d48b1c744ab35",
+    "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-01T15:50:26+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "97174fffe966ea452c518f87",
+    "title": "v2.1.333",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-11-30T22:30:49+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "10d2162787d225ebcdd5949b",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-30T22:15:02+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "af6f245f558be2b215048462",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-30T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d8ce1ccdf4ac4fcbf88f2cde",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-30T15:10:01+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2e598992e77a1b9f2b8c981f",
+    "title": "We're rolling out a new model training control for Search Services History.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-30T15:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "08fba4038b5b168c11261bf9",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-30T13:56:10+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6852b0c2f6764cdd54ca8d43",
+    "title": "Edge AI in wonderland",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-30T11:16:32+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c342853d324ffd162b14ad2e",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-30T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ed36a6f663ddfbb00cf66c5e",
+    "title": "People must remain in control of the future",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a435f3dde9cf1dba2e55951e",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-30T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "edaed740a369273314dc42e4",
+    "title": "Evaluating agents entirely on the Hub",
+    "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-28T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5e7004317a04e455b2d7c268",
+    "title": "v0.40.19",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-11-27T21:47:32+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0aaac66dce9dd6761b33dcec",
+    "title": "v0.40.20-rc0",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-11-27T21:06:59+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c2bd7953104652e48b060cb8",
+    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+    "url": "https://huggingface.co/blog/video-trainium3",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-27T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a734da9d3a1d876054f86e6e",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-26T11:37:17+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "819f2bb8e324e5e7f3ab174f",
+    "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
+    "url": "https://huggingface.co/blog/training-swarms",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-26T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d1a8a8c302ae6a4a1fbc9784",
+    "title": "v2.1.332",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-11-25T01:32:14+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "df3be113c8aed13fbadf7f5f",
+    "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
+    "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-25T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "417be228cec59f8a2ed91a21",
+    "title": "Patch release v5.24.1",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.1",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-11-24T16:13:08+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a7a0adf7d6c734e350c9ea11",
+    "title": "How Gemini is changing the game for Golden State's organization and fans.",
+    "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-24T16:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "616293296550946fa78f0e19",
+    "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+    "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-24T13:07:53+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ac2f786b30f6d45772c42167",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-24T13:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7758c04a629331bf96383fb7",
+    "title": "Searching for distant planets with Astra",
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-24T11:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ae836c648768a52366a05f22",
+    "title": "v0.34.1rc0: [Perf][Qwen4Exp] Add SM100 TP=2 and TP=8 skinny GEMM plans (#69529)",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.1rc0",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-11-24T06:01:41+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a3c9028eefd69cfd15ff27f4",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-24T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "89a905d5eae9fa3ef5a8af6c",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "url": "https://openai.com/business/customer-stories/ifood",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-24T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7e14b56be674430859075a7f",
+    "title": "How Intentful uses dots to make more time for growth",
+    "url": "https://openai.com/business/customer-stories/intentful-dots",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-24T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a9972b90c90a6092227e4e0f",
+    "title": "v2.1.331",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.331",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-11-23T21:34:41+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b0689cf87ab570a441c88635",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "url": "https://openai.com/index/introducing-shirudo",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-23T21:20:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4f5fe20de68e9dfdec37bc31",
+    "title": "A more tailored Google Search that’s uniquely yours",
+    "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-23T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "895b540db6a8889e694ca9f9",
+    "title": "Finding faster quantum algorithms with agents and formal verification",
+    "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-23T16:59:40+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1259b534687dd8b3171199ff",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-23T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "10878202550bbbf922d1872a",
+    "title": "Connected intelligence for in-house legal",
+    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-23T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "00d52199bef25f9eda98fa79",
+    "title": "How to build and maintain an agentic evaluation",
+    "url": "https://huggingface.co/blog/agentic-evals",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-23T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1a10f1676d46fc01a909d8ea",
+    "title": "Perplexity and Intelligence",
+    "url": "https://openai.com/index/perplexity-and-intelligence",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-22T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4bdb6d39f683fd8715294b62",
+    "title": "Release v5.24.0",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.24.0",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-11-21T12:43:39+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "fdc4cffb6fa79465efcbc61e",
+    "title": "v2.1.330",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-11-20T22:32:56+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7ad44f990f0c53ef2e2a5377",
+    "title": "Combatting adversarial distillation",
+    "url": "https://openai.com/index/combatting-adversarial-distillation",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-20T10:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c1a2af93db54bfcf7c217cb7",
+    "title": "Can AI help scientists identify promising drug candidates?",
+    "url": "https://openai.com/index/introducing-medchembench",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "824c03b970f1dc58cad67633",
+    "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+    "url": "https://huggingface.co/blog/inkling2mini",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8145fefb47ff1ca9fa5560e6",
+    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+    "url": "https://openai.com/business/customer-stories/hebbia",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "701a571706ec6c00de8bbc6a",
+    "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
+    "url": "https://huggingface.co/blog/harness-adapters-at-scale",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-20T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "056cf0b58a3dbace68332c5e",
+    "title": "Introducing Tool Retrieval in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-19T18:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "63610b904de29506452ac1fb",
+    "title": "Walter Isaacson on curiosity and creativity in the AI age.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-19T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9342dbf934e428aa00c16520",
+    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-19T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "da30645137037f0052cd70ab",
+    "title": "Get started with Daybreak Blue",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-19T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a890a236270cc5e31862345b",
+    "title": "Deploying Daybreak Red",
+    "url": "https://openai.com/business/learn/deploying-daybreak-red",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-19T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "82fe289fe466dcc1d4f71a60",
+    "title": "Explore the Codex Security Plugin",
+    "url": "https://openai.com/business/learn/codex-security-plugin-demo",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-19T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "17b7a2b39f098895a2208f48",
+    "title": "See PR scans in action",
+    "url": "https://openai.com/business/learn/pr-scans-demo",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-19T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "fd9bebbff7e692862dad0cea",
+    "title": "Introducing Gemini 4 Neon",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-neon",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-18T21:35:43+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a946de570e778246012ff6af",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-18T21:35:43+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c876496118766282bf936d94",
+    "title": "v0.34.0",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-11-18T21:02:33+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f0b81ce3c14612880642c854",
+    "title": "DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency",
+    "url": "https://huggingface.co/blog/RadixArk/daisyrose-27b-pushing-the-frontier-of-post-trainin",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-18T19:54:56+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e55c8f2df06c07ffc92b5ea2",
+    "title": "Why your fine-tuning job takes longer than the FLOPs say",
+    "url": "https://huggingface.co/blog/Dharma-AI/predicting-fine-tuning-time",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-18T18:53:43+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ca9ca0837de1673fe7157c5a",
+    "title": "Genie 4 is now available",
+    "url": "https://deepmind.google/blog/genie-4-is-now-available",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-18T18:13:42+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0191a8cf5007a7e305ee6ecc",
+    "title": "The Gemini app is now available on lower-memory Android devices.",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-18T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "184d931227f2504de1a33beb",
+    "title": "The Silent Consensus",
+    "url": "https://openai.com/index/the-silent-consensus",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-18T10:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "67952d9a918d2536a7bf3b37",
+    "title": "Inside the Codex sandbox",
+    "url": "https://openai.com/index/inside-the-codex-sandbox",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "58da586369f33999eb920dc2",
+    "title": "Research acceleration: The jagged frontier",
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "53d809d7420a3923e8bad7c3",
+    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+    "url": "https://openai.com/business/customer-stories/sumitomo-life",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-18T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "99be0c0a7e074380d1a5d6cd",
+    "title": "Managing frontier AI risk: From training to deployment",
+    "url": "https://openai.com/index/managing-frontier-ai-risk",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-18T06:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ec56b5eff9affb1c339e466c",
+    "title": "180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers",
+    "url": "https://huggingface.co/blog/moe-expert-streaming",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-18T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a1de396d3910fa2e0f79d5fc",
+    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-18T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "68ddb817fe4001c0fc7b7140",
+    "title": "Advancing chip design with OpenAI models",
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-18T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5b89a2db7f60ae9099b72ca7",
+    "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
+    "url": "https://huggingface.co/blog/rumble-2-flash",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-18T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8f6af8c44a4a1bfb5de31585",
+    "title": "Introducing GPT-6.2 Astra and Sol",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-17T17:45:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "830da74434e8505c737e91eb",
+    "title": "Put Gemini to work for you",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-17T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3047d7657748ea760feb4367",
+    "title": "Introducing ChatGPT for Sales",
+    "url": "https://openai.com/index/introducing-chatgpt-for-sales",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-17T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b43ef08ac3ed4f7af6f4fa4f",
+    "title": "Astra for Law leads in legal intelligence",
+    "url": "https://openai.com/index/astra-law-6-2",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-17T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3b3be741a87f5e2153e62660",
+    "title": "Introducing OpenAI for Chile",
+    "url": "https://openai.com/index/introducing-openai-for-chile",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-17T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0e7f690aa4ff229bd2e8f275",
+    "title": "Strengthening NATO and allied cyber defenses with AI",
+    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-17T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "dd659f011024f04f24b0b918",
+    "title": "Strengthening the fight against online child sexual abuse with new tools and support",
+    "url": "https://openai.com/index/strengthening-online-child-safety",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2d7a5d6b20fff3cd431e56c6",
+    "title": "Broadening access to AI for scientists",
+    "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "11608d311d0047796796c8a9",
+    "title": "New Ask Maps features to help with holiday travel and prep",
+    "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-16T14:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d91fd06de7b8771ee8ad78bb",
+    "title": "Science at the Frontier: How scientists use ChatGPT",
+    "url": "https://openai.com/index/science-at-the-frontier",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T12:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b82b64ef90f76e66fb0003e7",
+    "title": "How Revolut raises ambition without lowering the bar",
+    "url": "https://openai.com/business/customer-stories/revolut",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T09:30:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ff7833693fa2a06713dc923a",
+    "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
+    "url": "https://openai.com/index/lvmh-media-division-partnership",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T09:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9fe6d2ae73e55f52b8078f18",
+    "title": "Our first phase of embedded assessments",
+    "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "21e886491b30cfff0403f0b9",
+    "title": "More ways to move care forward with ChatGPT for Healthcare",
+    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T06:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "21b4758ab52123ac78ffa3db",
+    "title": "Advancing computer-use agents for healthcare teams",
+    "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T06:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8ec21efa2c62273428cb36f4",
+    "title": "Hugging Face and OpenRouter join forces to make open-weight models easy to run",
+    "url": "https://huggingface.co/blog/openrouter",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-16T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "60f3c7381bc61eae5e3d002a",
+    "title": "The King’s Trust and OpenAI launch £1m partnership",
+    "url": "https://openai.com/index/the-kings-trust-and-openai",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3d4aeac88b69acfaa9cd944c",
+    "title": "At Holiday Extras, dots get to work before anyone asks",
+    "url": "https://openai.com/business/customer-stories/holiday-extras-dots",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-16T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2e8f421d2ee2a3dfd36bfcc5",
+    "title": "A step toward defining the Standard Model on a lattice",
+    "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-15T22:00:01+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "33b95c2112c46efd09554302",
+    "title": "Our new blog for science",
+    "url": "https://openai.com/index/our-new-blog-for-science",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-15T22:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3aea742a475a7fa8c082bb8f",
+    "title": "v0.34.0rc4",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc4",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-11-14T10:15:55+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a9838c3aa51b7e9223faf4bd",
+    "title": "v0.34.0rc3",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc3",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-11-13T22:52:29+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7d4d71d056da02862d0b2ec1",
+    "title": "Introducing ChatGPT Wallet",
+    "url": "https://openai.com/index/introducing-chatgpt-wallet",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-13T15:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a1c4ce12170e4f18f3a7e401",
+    "title": "Release v5.23.0",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.23.0",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-11-13T14:10:57+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a99dfdd20d85acbbb850aa77",
+    "title": "Shield helps technicians hand off legacy portal work with OpenAI",
+    "url": "https://openai.com/business/customer-stories/shield",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-13T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "67672a694e389b29af5588bf",
+    "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
+    "url": "https://openai.com/business/customer-stories/amplitude",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-12T20:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "84ec87286cb35a64f463f064",
+    "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
+    "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-12T19:07:35+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5b69826eead48a963c75ef96",
+    "title": "Introducing Gemini 4 Hydrogen",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-12T18:00:50+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d6d23163b98ddfa1ea7abe70",
+    "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
+    "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-12T18:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b9840fd67063a36a400d5e1d",
+    "title": "Gondola doubles revenue as its team builds more with Codex",
+    "url": "https://openai.com/business/customer-stories/gondola",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-12T12:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4922ca6fb0dd92994c349853",
+    "title": "Holiday Extras is rethinking what it can build with Codex",
+    "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-12T09:30:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e303c0d1aac8c0b88b554d6d",
+    "title": "v0.34.0rc2",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc2",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-11-12T06:21:02+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d7c1da8cb7dc41da688b7a99",
+    "title": "Supporting research on AI and children’s safety",
+    "url": "https://openai.com/index/children-first-declaration",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-12T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cbda9238a3684b28e47a3f03",
+    "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
+    "url": "https://huggingface.co/blog/3d-lora-finetuning",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-12T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "65b96c238445cdedc96b3e82",
+    "title": "Gilbert + Tobin rethinks the business of law with AI",
+    "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-12T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "35bcc4b3dafe10f2abb0524c",
+    "title": "ChatGPT Ads increases its market presence in 44 countries",
+    "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-12T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a96fee1314f5d929f433e575",
+    "title": "v0.34.0rc1",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.34.0rc1",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-11-11T19:37:13+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "02bfed5e7aa817ea9dcb99d6",
+    "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-11T18:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3d65ccc2f5cdce6978b37fa7",
+    "title": "Try Tabletop: Customizable, collaborative spaces for groups to plan, play and do more together.",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/tabletop",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-11T16:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ba0fcf4e325b4115c73c9ef8",
+    "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+    "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-11T15:00:15+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e09fad6dcc25f1ba697cd45e",
+    "title": "Experience the art and legacy of Dr. Esther Mahlangu",
+    "url": "https://blog.google/company-news/outreach-and-initiatives/arts-culture/esther-mahlangu",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-11T09:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ac94b61a25ade5edbf713f08",
+    "title": "ChatGPT Plus for veterans and servicemembers",
+    "url": "https://openai.com/index/chatgpt-plus-for-veterans",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-11T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "19b4fcb1faac9c9bdbccd358",
+    "title": "BotPsy: On-Device Personal Assistant with a Sub-Billion-Parameter Agentic Language Model",
+    "url": "https://huggingface.co/blog/qvac/botpsy",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-11T05:01:16+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "55ff14dc4213127df72a8039",
+    "title": "JioStar’s chief architect on AI discovery at 500M-user scale",
+    "url": "https://openai.com/index/jiostar-vijay-seshadri",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-11T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "11568aa8dfcf9a3c07504fe2",
+    "title": "Token Pooling-Aware Training for Multi-Vector Embedding Models",
+    "url": "https://huggingface.co/blog/token-pooling",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-11T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "fafff4292c09fd9370c59269",
+    "title": "Gemini Intelligence: New features, on more devices",
+    "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-11-10T19:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "55cb0588b3e8436e78b20ba9",
+    "title": "Gemini 4 Carbon is now available",
+    "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-10T16:03:47+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0e9fb0eb84f13acffdc59012",
+    "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+    "url": "https://deepmind.google/blog/introducing-alphaproof-code",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-10T12:02:28+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0f0020abcf733229d29f4d40",
+    "title": "Helping caregivers use AI in everyday life",
+    "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-10T12:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1972a6107d7cc016e042577c",
+    "title": "Opening the datasets behind our AI weather models",
+    "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-10T11:13:04+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "991ad48e8559b2fefa9ff7bc",
+    "title": "Introducing Businesses in ChatGPT",
+    "url": "https://openai.com/index/introducing-businesses-chatgpt",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-10T10:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "69d4d9d74efa01629a6c751d",
+    "title": "Closing the AI guidance gap in education",
+    "url": "https://openai.com/index/closing-ai-guidance-gap-education",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-10T09:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9092d5eb66f29547408d30e0",
+    "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+    "url": "https://openai.com/index/singapore-airlines-travel-work",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-10T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f3fc54cd1d78c100d666a9c2",
+    "title": "Work at the Frontier: AI’s effect on freelance work",
+    "url": "https://openai.com/index/ai-effect-on-freelance-work",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-10T07:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cb93d68b445c05b0e3dc3bb4",
+    "title": "Pay for Hugging Face Hub with your Google Cloud Account",
+    "url": "https://huggingface.co/blog/hub-gcp-marketplace",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-10T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5f3963726dbe36e6ccf9753b",
+    "title": "Decision Models in Hugging Face",
+    "url": "https://huggingface.co/blog/decision",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-10T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "37e4452e64c861cffe83ba46",
+    "title": "Cogent and OpenAI build cyber defense factories for enterprises",
+    "url": "https://openai.com/index/cogent-security",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-10T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6b6709b612e5913e3ffca54a",
+    "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-09T19:51:47+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "caa9073cefb43725f1a58e80",
+    "title": "ChatGPT Enterprise now available in AWS Marketplace",
+    "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-09T19:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "952d2516af2e905436adea3b",
+    "title": "Control Room: A central system to track and stop model workloads across our research infrastructure",
+    "url": "https://openai.com/index/control-room",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-09T13:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "55d059b88c6c576a2f3d9ab4",
+    "title": "Your Experts Have Partners. There's HOPE for Keeping Them Together",
+    "url": "https://huggingface.co/blog/amazon/higher-order-pruning-experts",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-09T12:34:29+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2e34e84f0999c607fcd02663",
+    "title": "Kuken Industries searches 70 years of drawings in minutes",
+    "url": "https://openai.com/index/kuken",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-09T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "02e9abf47eaf3fa01f98fe0d",
+    "title": "CodeRabbit scales agentic software development and ships 20x more",
+    "url": "https://openai.com/index/coderabbit-codex-daybreak",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-09T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "81209450b91a7acb6d820b20",
+    "title": "How VistaPrint helps small businesses get the word out",
+    "url": "https://openai.com/ads/customers/vistaprint",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-09T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "878fd3793321c4bbb74aacf6",
+    "title": "Patch release v5.22.2",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.2",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-11-06T15:43:27+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a0a44ed09dc9a1089b4e099f",
+    "title": "Partnering with Hacktron to find vulnerabilities in OpenAI’s systems",
+    "url": "https://openai.com/index/partnering-with-hacktron",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-06T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5f721228af3682c2417b4131",
+    "title": "Measuring how AI agents handle everyday wet-lab science",
+    "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-06T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "13e4c95dcbaa6d34090ed25c",
+    "title": "Egyptian and Nigerian English join the Open ASR Leaderboard",
+    "url": "https://huggingface.co/blog/open-asr-leaderboard-liva",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-06T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bbd492caba72ca544b8bac32",
+    "title": "Cult.fit builds operational muscle with Codex",
+    "url": "https://openai.com/index/cultfit-builds-with-codex",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-05T20:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1750855042e8ceec185ecc41",
+    "title": "Gemini Omni 1.2 Flash: Fast and cost-effective with longer clips",
+    "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-05T17:05:16+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "616c68177b707eae60eb2b7e",
+    "title": "Australian universities are creating AI-native graduates",
+    "url": "https://openai.com/index/australian-universities-ai-native-graduates",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-05T17:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "14e90e72d3401ddf817f6448",
+    "title": "GPT‑6 Cyber: Advancing the frontier of aligned cybersecurity agents",
+    "url": "https://openai.com/index/introducing-gpt-6-cyber",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-05T09:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "db9792e954d447010915e606",
+    "title": "Merge builds product and business tools with OpenAI technology",
+    "url": "https://openai.com/index/merge-builds-with-openai",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-05T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "25fa4dd18ec78a48a9233cc0",
+    "title": "Setting a new standard for responsible AI infrastructure",
+    "url": "https://openai.com/index/setting-new-standard-responsible-ai-infrastructure",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-05T02:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2d1d326185a62641bed05bf7",
+    "title": "Flipsnack grows product signups with conversion optimization",
+    "url": "https://openai.com/ads/customers/flipsnack",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-05T00:45:15+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c65c7708e93995ca45416c5e",
+    "title": "A Closer Look at Phonon TTS. Launching High-Quality On-Device Speech That Tops the Benchmarks.",
+    "url": "https://huggingface.co/blog/phonon-tts",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-05T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a8e215d1c3fca63aee0ffd81",
+    "title": "Franklin Templeton uses OpenAI to support investment research",
+    "url": "https://openai.com/index/franklin-templeton",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-05T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "32d4e91d243ef07f0795379b",
+    "title": "Dharma Field Extractor: Any Document In, Structured Fields in JSON Out",
+    "url": "https://huggingface.co/blog/Dharma-AI/dharma-field-extractor",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-04T17:50:10+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1be4fdd8e6ca80f0ec012771",
+    "title": "OpenAI to acquire Pierre Computer Company, Inc.",
+    "url": "https://openai.com/index/openai-to-acquire-pierre",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-04T14:30:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "fbaa86a829ad59fd10c58d01",
+    "title": "A thousand fewer paths to root",
+    "url": "https://openai.com/index/a-thousand-fewer-paths-to-root",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-04T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a3433e936d2c04bfa7722c64",
+    "title": "Daybreak Red is now available in AWS GovCloud (US-East)",
+    "url": "https://openai.com/index/daybreak-red-aws-govcloud",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-04T07:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "981785a01550309d0739d8f0",
+    "title": "DevRev delivers autonomous self-service with GPT-6.1 Sol",
+    "url": "https://openai.com/index/devrev-enterprise-self-service",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-04T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "295354ff422b0d4db922748e",
+    "title": "Introducing Images 2.6",
+    "url": "https://openai.com/index/introducing-images-2-6",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-04T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "23c4f130369cb97228de4151",
+    "title": "Agentic cheminformatics with Google Antigravity",
+    "url": "https://deepmind.google/blog/agentic-cheminformatics-with-google-antigravity",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-11-03T17:01:49+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4d3938441f216409a8f1b94c",
+    "title": "Palette: teaching a small model to build decks in your design language",
+    "url": "https://huggingface.co/blog/ibm-research/palette-deck-building",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-03T16:35:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "25493a43cba550c7fe81484a",
+    "title": "Accelerating engineering for the physical world",
+    "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-03T12:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "fc87a45dcfbf03d417250555",
+    "title": "Heimstaden is changing residential real estate management with AI",
+    "url": "https://openai.com/index/heimstaden",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "34e7d62615202d0de65fe802",
+    "title": "How Cisco defends at machine speed with OpenAI",
+    "url": "https://openai.com/index/cisco-cyber",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-03T08:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a6f54d325d31634f891659b5",
+    "title": "Transformers Model Integration Contracts",
+    "url": "https://huggingface.co/blog/transformers-mic",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-03T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "63945bc794809749828fed7a",
+    "title": "CWE-bench v2: More coverage, quality, and transparency",
+    "url": "https://huggingface.co/blog/cwe-bench",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-11-03T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "019edb616369c3322f4c44a5",
+    "title": "OpenAI appoints Jill Hazelbaker as Chief Corporate Affairs Officer",
+    "url": "https://openai.com/index/jill-hazelbaker-chief-corporate-affairs-officer",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-11-03T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "59623d61a7aaaf734c519660",
+    "title": "Speeding up planning decisions with AI",
+    "url": "https://deepmind.google/blog/speeding-up-planning-decisions-with-ai",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-30T14:18:30+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "75a20b079e3b9559a8e85738",
+    "title": "Patch release v5.22.1",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.1",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-10-30T09:36:03+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "128755116b8b9c05fe323feb",
+    "title": "v5.22.0: Mistral Large 4 (Le Chonk)",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.22.0",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-10-29T14:16:58+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e508e29ae812fe586e8d0493",
+    "title": "Granite Switch 4.1.1 — Update models like you update software",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-1",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-29T13:37:07+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b6b30743068c26272d898fb0",
+    "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+    "url": "https://huggingface.co/blog/mistral-large4",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-29T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "718617961cab3abcc8e8a051",
+    "title": "Announcing Project ProtoStar: Making Publicly Funded Science AI-Ready",
+    "url": "https://huggingface.co/blog/announcing-project-protostar",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-29T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6394645bd5105adc5435eb92",
+    "title": "Introducing AnySpeechRecognizer and AnyDecisionModel: Open Models for Speech and Decisions on Apple Platforms",
+    "url": "https://huggingface.co/blog/anydecisionmodel",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-29T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3e32bae570ff21ee59e510c6",
+    "title": "Gemini 4 Carbon: Our next frontier model",
+    "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-28T17:00:58+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1c5b51464767c2ad29498f22",
+    "title": "Build specialized multimodal models with LFM3",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-27T17:16:52+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e960e8891f7d7ad86d1b82fb",
+    "title": "Genie 4: A new generation of world simulation",
+    "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-27T16:01:38+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2b3f616d26d343fed7789052",
+    "title": "Does Your Model Run on AWS Trainium? Look It Up",
+    "url": "https://huggingface.co/blog/torch-neuronx-model-support",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-23T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "51888f116f5b083740bce796",
+    "title": "Turning Database Grading into RL Rewards: Post-Training Agents with ThinkingBox",
+    "url": "https://huggingface.co/blog/microsoft/thinkingbox-training",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-22T22:24:34+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8f93170faf71fda6558b8b2f",
+    "title": "Beyond tree cover: mapping the world’s forest types",
+    "url": "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-22T14:30:24+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "40a01666d562060bfdf96e1b",
+    "title": "How Specializing the Vocabulary of SLMs Can Cut Inference Cost by 77% in Real Applications",
+    "url": "https://huggingface.co/blog/Dharma-AI/vocabx-vocabulary-specialization",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-21T17:35:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5b4e08461387ba3b44832eb3",
+    "title": "Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium.",
+    "url": "https://huggingface.co/blog/amazon/profiling-torchneuron-part-1",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-21T16:04:43+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c2b4b68d7e0027f0e4366133",
+    "title": "MPS in PyTorch 2.15",
+    "url": "https://huggingface.co/blog/mps-pytorch-2-15",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-20T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "41fb25a47d12d204a957e1af",
+    "title": "AnyLanguageModel 1.0: One Year of Local Models on Apple Platforms",
+    "url": "https://huggingface.co/blog/anylanguagemodel-1-0",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-20T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "39e60f901a735303e0c0ae9b",
+    "title": "Hugging Face ❤️ TorchTPU: TPUs, Natively",
+    "url": "https://huggingface.co/blog/hf-torchtpu",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-20T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5c52b7d34becd1ccf770a5f2",
+    "title": "TorchNeuron: running HF models on AWS Trainium is easier than ever",
+    "url": "https://huggingface.co/blog/hf-torchneuron",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-19T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c9a6184923cc1a5837b49001",
+    "title": "Welcome Beam: a 501B open model you can own, customize, and scale",
+    "url": "https://huggingface.co/blog/reflection-beam",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-16T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3b88e631408680364ea9a152",
+    "title": "Accelerating the search for antimicrobial peptides with Google Antigravity",
+    "url": "https://deepmind.google/blog/accelerating-antimicrobial-discovery",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-15T16:08:03+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "39052ad94a8a76cc68a2cb5d",
+    "title": "Apertus 1.5 Release Notes",
+    "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-15T09:08:45+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ff0cf28c5d7530571030bbc5",
+    "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+    "url": "https://huggingface.co/blog/meta-muse-spark-open",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-15T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "eb67409897ed2136a753e141",
+    "title": "Welcome FLUX.3 Image Klein in Diffusers",
+    "url": "https://huggingface.co/blog/flux-3",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-15T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b76b11a1199f73b7027f051c",
+    "title": "Google DeepMind and Singapore Government collaborate to build fine-tuned AI model for scam detection",
+    "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-14T02:00:14+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1dc99b611b2499a3b88164db",
+    "title": "Developing Gemini 4 Argon responsibly and safely",
+    "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-13T19:43:07+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "53911f98c21c784fce1ad32f",
+    "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-13T17:05:48+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d96a2391b623b2cb26cccc90",
+    "title": "Gemini 4 Argon for Robotics",
+    "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-13T16:01:58+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4e31b829ae6885914a657352",
+    "title": "Gemini 4 Argon: Built to solve your hardest problems",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-argon",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-13T16:01:52+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ffd2818196374b7e8d985c5b",
+    "title": "The model that didn't exist, so you made it yourself",
+    "url": "https://huggingface.co/blog/building-with-ml-intern",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-08T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "16b7810afb00bdc03cf91abd",
+    "title": "Introducing Falcon ASR",
+    "url": "https://huggingface.co/blog/tiiuae/falcon-asr",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-07T13:21:03+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2ee55c894d54d6ef378cd7d1",
+    "title": "EmbeddingGemma 2: an open, lightweight multimodal embedding model",
+    "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-10-06T19:57:04+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bd1136d0fcfd6f1357de280a",
+    "title": "The Agent Said It Was Done. The Database Disagreed.",
+    "url": "https://huggingface.co/blog/microsoft/thinkingbox",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-03T22:56:48+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "56c490db040147f1def4aa82",
+    "title": "AutoSynthData: Generating Training Data for Enterprise Agents",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/autosynthdata",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-10-02T04:01:31+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b49099cde7e97e60f531fdab",
+    "title": "Gemini 4 Argon: our next era of frontier intelligence",
+    "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-30T20:01:45+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "08aa8115cb5d9c8920990d12",
+    "title": "Introducing SynthID Bio",
+    "url": "https://deepmind.google/blog/introducing-synthid-bio",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-30T15:03:07+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "74c2ff7e2707d1f61043b51a",
+    "title": "Open TTS Leaderboard: Scalable Evaluation for Multilingual Text-to-Speech and Voice Cloning",
+    "url": "https://huggingface.co/blog/open-tts-leaderboard",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-30T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "afa8c33f8eb7996a39419dea",
+    "title": "Getting the Source Right, Not Just the Fact: Source-Aware Verification for MCP Agents",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/getting-the-source-right-not-just-the-fact-source",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-29T13:07:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "09d1d26fa19dd694ec40f7bb",
+    "title": "Holo4: powering generalist computer-use agents",
+    "url": "https://huggingface.co/blog/Hcompany/holo4",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-28T09:44:05+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "eb916b5190e379580afd8a2b",
+    "title": "Welcome RL Environments to the hub",
+    "url": "https://huggingface.co/blog/rl-environments",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-28T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6add3dd62456569f19427e45",
+    "title": "Introducing Gemini 3.8 Live with Live Avatar",
+    "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-24T16:20:39+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1043d9fe80283e6f409b90e0",
+    "title": "Advancing Private AI Compute with secure, server-side memory",
+    "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-23T16:00:57+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "721de6922a1a6b9fd6bd57fa",
+    "title": "Gemini 3.8 text-to-speech says hello",
+    "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-23T15:25:14+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e9f63aa1f7aaa02f4024a141",
+    "title": "How UK AISI and EvalEval Are Making Benchmark Results Reproducible",
+    "url": "https://huggingface.co/blog/evaleval-aisi",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-22T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6b3083011aeb49b1cc1d670c",
+    "title": "Jun Kim, oMLX creator and maintainer, joins Hugging Face to support the MLX community",
+    "url": "https://huggingface.co/blog/omlx",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-22T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "689d78c6e007ab8e2c4f1996",
+    "title": "Transformers now runs llama.cpp quants",
+    "url": "https://huggingface.co/blog/transformers-llama-cpp-quants",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-22T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "693b3130e25cc8808f585a69",
+    "title": "tokenizers v1: encode, decode and scaling, measured",
+    "url": "https://huggingface.co/blog/tokenizers-v1",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-21T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6aae488b1bb65e59bc913efd",
+    "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+    "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-15T17:05:57+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a1d018f16fad79f97456f75b",
+    "title": "Your Agent Aced the Task. Will It Do It Again?",
+    "url": "https://huggingface.co/blog/ibm-research/altk-evolve-consistency",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-15T16:00:44+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "85052f9befba2c4e17fa41a5",
+    "title": "Async GRPO with LoRA across HF Jobs: a bucket, a proxy, and no NCCL",
+    "url": "https://huggingface.co/blog/asyncgrpo-lora-hfjobs",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-10T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "075fed980e67c694db46ceda",
+    "title": "Rebuilding AUTOMATIC1111 with Gradio Workflow",
+    "url": "https://huggingface.co/blog/gradio-workflow-1111",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-10T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "825546b9e9e150a70467a533",
+    "title": "AlphaGenome Atlas: A predictive map of every possible DNA letter change in the human genome",
+    "url": "https://deepmind.google/blog/alphagenome-atlas-a-predictive-map-of-every-possible-dna-letter-change-in-the-human-genome",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-08T14:00:15+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d5ea4bcadd66b1af0f565c09",
+    "title": "Introducing WeatherNext 3, our most advanced and accurate global weather AI model",
+    "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-03T15:02:08+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "fffbcba03b0b217e48932bf1",
+    "title": "NeoMME: an efficient Multimodal-native and Multilingual Encoder",
+    "url": "https://huggingface.co/blog/Hcompany/neomme",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-03T13:13:48+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cdd1118267ee925c63286ac8",
+    "title": "Give Your Coding Agents a Memory You Own",
+    "url": "https://huggingface.co/blog/funes",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-03T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b5500bc6503561c622e234c7",
+    "title": "Training a coding model to paint watercolours with TRL and OpenEnv",
+    "url": "https://huggingface.co/blog/train-to-paint-with-code",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-03T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "a139f80b159295ada71d0ef0",
+    "title": "Fine-tuning a 350M Model for Better Structured Outputs in 100 GRPO Steps",
+    "url": "https://huggingface.co/blog/grpo-with-trl-ifstruct",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-03T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bf94848b24bf5829af64116a",
+    "title": "Proactive cyber defense for governments and enterprises",
+    "url": "https://deepmind.google/blog/proactive-cyber-defense-for-governments-and-enterprises",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-02T16:24:24+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "355be2cf6d2d139c093acbd4",
+    "title": "Introducing Gemini 3.8 Flash and 3.8 Flash Cyber",
+    "url": "https://deepmind.google/blog/introducing-gemini-3-8-flash-and-38-flash-cyber",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-02T16:18:31+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ad90e6779ea3045b3b9ff330",
+    "title": "BenchMIRT: What are LLM benchmarks actually measuring?",
+    "url": "https://huggingface.co/blog/allenai/benchmirt",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-01T21:39:07+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6bf5b05134dd23a67198b53a",
+    "title": "Introducing agentic video understanding with Gemini",
+    "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-09-01T17:08:51+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "91dad0068ec24e5bcea7adc0",
+    "title": "Introducing @huggingface/kernels: 200+ WebGPU Kernels for Local AI",
+    "url": "https://huggingface.co/blog/webgpu-kernels",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-09-01T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4d3b17a749f42c957e926aa5",
+    "title": "The Open ASR Leaderboard Adds Its First Global South Language",
+    "url": "https://huggingface.co/blog/open-asr-leaderboard-global-south",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-28T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "90ba20dc32b53edf52ab24a1",
+    "title": "Gemini Omni 1.1 Flash lets you build with more control",
+    "url": "https://deepmind.google/blog/gemini-omni-1-1-flash-lets-you-build-with-more-control",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-08-27T16:11:32+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f0dc85dcc6d3444f64828299",
+    "title": "Piloting the world's first double-blind AI evaluations",
+    "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-08-27T12:59:16+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "737331cbffc8a092b5afd218",
+    "title": "Intelligent transcription with Gemini 3.5 Transcribe",
+    "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-08-26T17:01:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "17177c100c9150295f9a783a",
+    "title": "Training and Finetuning Multi-Vector Embedding Models with Sentence Transformers",
+    "url": "https://huggingface.co/blog/train-multi-vector-encoder",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-26T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d21068479952e40383665c65",
+    "title": "Granite 4.2 LLMs: How They're Built",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-4-2",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-25T15:14:14+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f1c76f23a788b6884a2877cd",
+    "title": "Quantization-Aware Healing: a compressed, 4-bit model that outperforms its full-precision original",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/quantization-aware-healing",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-25T11:39:24+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9b54a38fa1b1a3f1fc1fd60d",
+    "title": "Wire It, Run It, Deploy It: AI Workflows in Gradio",
+    "url": "https://huggingface.co/blog/gradio-workflow-guide",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-25T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "76900827bd8bbfff398d6c8f",
+    "title": "From Atari to EVE Online: Building on 15 Years of AI Research in Games",
+    "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-08-21T11:59:48+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e3ddd7a65cd3a566e91c6025",
+    "title": "Measuring benchmark optimization in speech recognition",
+    "url": "https://huggingface.co/blog/asr-benchmark-optimization",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-21T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "966123ef613d7e9a038f2daf",
+    "title": "How Hugging Face Inference Endpoints, Jobs, and Buckets Power Search on Papers with Code",
+    "url": "https://huggingface.co/blog/pwc-search",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-21T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "eab5285cfdebeb65a8ef35d4",
+    "title": "Up to 3.2x Faster Inference with LFM2.5-DSpark",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm25-dspark",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-20T16:52:57+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5ba78b757300e8cc3ff5b4c8",
+    "title": "How Much Memory Does Your Agent Actually Need?",
+    "url": "https://huggingface.co/blog/ibm-research/altk-evolve-hmm",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-18T18:09:38+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d9524ab76177d5beaf9939ac",
+    "title": "Multi-Vector (Late Interaction) Embedding Models with Sentence Transformers",
+    "url": "https://huggingface.co/blog/multi-vector-encoder",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-18T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bf50ec5ce617ac83f0c8191a",
+    "title": "Same Cluster, 33 Points More Utilization: What Changed Was the Order",
+    "url": "https://huggingface.co/blog/Dharma-AI/gpu-management-pt2",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-17T19:46:21+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bc290ba394fd0d9149bf5cc4",
+    "title": "State of Open Models: Summer 2026 Observations",
+    "url": "https://huggingface.co/blog/state-of-open-models-summer-2026",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-14T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "353217afc4f706b5339de407",
+    "title": "Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets",
+    "url": "https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-13T17:16:04+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d8531b3bebbaf6641750e3ef",
+    "title": "Introducing Gemini 3.7 Flash",
+    "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-08-13T17:04:18+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "57f8b7f378e9c39afee2b695",
+    "title": "What We Learned by Reproducing 2,200 papers from ICML",
+    "url": "https://huggingface.co/blog/icml-2026-open-reproductions",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-13T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "249a5e1ede4df4c078023a6f",
+    "title": "Introducing OlmoEarth embeddings: Custom embedding exports from OlmoEarth Studio for downstream analysis",
+    "url": "https://huggingface.co/blog/allenai/olmoearth-embeddings",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-12T16:14:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c26c8d5a4e90c67829e9c660",
+    "title": "Putting sign language AI into users’ hands",
+    "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-08-12T14:01:59+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "077b61a0fed02bcc2a083d29",
+    "title": "Thinking of ACE? We Can Do It with Fewer Tokens",
+    "url": "https://huggingface.co/blog/ibm-research/altk-evolve-sldd",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-11T13:37:10+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5890b1cfd4cc38aa3885e02e",
+    "title": "Build Low-Latency Multilingual Voice Agents: Open Weights & Full Deployment Control with NVIDIA Magpie TTS",
+    "url": "https://huggingface.co/blog/nvidia/magpie-tts-multilingual-voice-agents",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-10T16:25:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "815edfe6383208a72cfe7f7d",
+    "title": "Making Knowledge Distillation Cheap Enough to Run at Scale",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/efficient-knowledge-distillation",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-10T10:05:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "dfb586131bf3d3cb04b45c44",
+    "title": "Meta is back with Muse Glimmer: local, agentic, multimodal, and open source",
+    "url": "https://huggingface.co/blog/muse-glimmer",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-10T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ebc5821a44c45c7a5386a7b9",
+    "title": "WeatherNext: AI model achieves breakthrough in forecasting cyclones",
+    "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-08-06T15:06:15+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "23ccd9ff0c11ef81ec2380b1",
+    "title": "Baseten on Hugging Face Inference Providers 🔥",
+    "url": "https://huggingface.co/blog/baseten",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-08-06T00:00:00+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "859cdcef3df01ae8d929e50b",
+    "title": "GPU Management: Why Idle GPUs Are the New Grounded Aircraft",
+    "url": "https://huggingface.co/blog/Dharma-AI/gpu-management",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-07-30T15:09:09+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c8c2521853f8de9e5b687c00",
+    "title": "Gemini Robotics ER 2: powering robotics with video understanding, task orchestration, and multi-robot collaboration",
+    "url": "https://deepmind.google/blog/gemini-robotics-er-2-powering-robotics-with-video-understanding-task-orchestration-and-multi-robot-collaboration",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-30T15:00:59+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c469407231ee79071f886186",
+    "title": "We’re launching Lyria 3.5 in Google Flow Music, with advances across musicality, lyrics, vocals, and creative control",
+    "url": "https://deepmind.google/blog/were-launching-lyria-35-in-google-flow-music-with-advances-across-musicality-lyrics-vocals-and-creative-control",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-29T16:02:10+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bba16244a7af23a2584cbd65",
+    "title": "Gemini Robotics 2 brings whole body intelligence to robots",
+    "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-28T13:21:37+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "96537f9acc12bc3d68e6b6fb",
+    "title": "NVIDIA Cosmos-H-Dreams: Bringing Real-Time Generative Simulation to Surgical Robotics",
+    "url": "https://huggingface.co/blog/nvidia/cosmos-h-dreams",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-07-27T09:32:20+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e08c4d4e6d11f25f77a6eb4c",
+    "title": "Accelerating the frontiers of scientific discovery: Google’s $40M commitment to the Genesis Mission",
+    "url": "https://deepmind.google/blog/accelerating-the-frontiers-of-scientific-discovery-googles-40m-commitment-to-the-genesis-mission",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-22T13:38:54+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5e431bbf920c7ba36bf7a9d2",
+    "title": "Introducing Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber",
+    "url": "https://deepmind.google/blog/introducing-gemini-3-6-flash-3-5-flash-lite-and-3-5-flash-cyber",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-21T15:16:30+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "969044f63ea6bfa4b0495f3d",
+    "title": "Introducing Gemini 3.5 Flash Cyber",
+    "url": "https://deepmind.google/blog/introducing-gemini-3-5-flash-cyber",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-17T15:00:11+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "16e13c52f7cd02d4ace3d47a",
+    "title": "Our approach to bioresilience",
+    "url": "https://deepmind.google/blog/our-approach-to-bioresilience",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-16T09:30:42+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "13a6d9819972b9b7d709cc9f",
+    "title": "Empowering India’s next generation of innovators with ATL Saathi",
+    "url": "https://deepmind.google/blog/empowering-indias-next-generation-of-innovators-with-atl-saathi",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-13T12:37:28+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4e2b1466249cf48f87696edc",
+    "title": "Google DeepMind and A24 announce first-of-its-kind research partnership",
+    "url": "https://deepmind.google/blog/google-deepmind-and-a24-announce-first-of-its-kind-research-partnership",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-07-03T14:25:43+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "8cc1837ba6892f6f01dc3818",
+    "title": "Start building with Nano Banana 2 Lite and Gemini Omni Flash",
+    "url": "https://deepmind.google/blog/start-building-with-nano-banana-2-lite-and-gemini-omni-flash",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-30T16:02:40+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "72286a4388d15b6d16668041",
+    "title": "Introducing computer use in Gemini 3.5 Flash",
+    "url": "https://deepmind.google/blog/introducing-computer-use-in-gemini-3-5-flash",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-24T16:30:01+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "212a353b8729f56376b36bed",
+    "title": "Unlocking UK house-building with AI-accelerated planning",
+    "url": "https://deepmind.google/blog/unlocking-uk-house-building-with-ai-accelerated-planning",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-16T21:29:50+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3d293869c3ae62396dc43f6e",
+    "title": "Securing the future of AI agents",
+    "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-16T15:46:31+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7f11ff3a432bc4844dd26bad",
+    "title": "DiffusionGemma: 4x faster text generation",
+    "url": "https://deepmind.google/blog/diffusiongemma-4x-faster-text-generation",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-10T16:24:11+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "94d085538b2ed7ae2fa09e15",
+    "title": "Investing in multi-agent AI safety research",
+    "url": "https://deepmind.google/blog/investing-in-multi-agent-ai-safety-research",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-10T10:21:19+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "3d13c9453cfade3d49e38baf",
+    "title": "Fluid, natural voice translation with Gemini 3.5 Live Translate",
+    "url": "https://deepmind.google/blog/fluid-natural-voice-translation-with-gemini-35-live-translate",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-09T15:16:25+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9857f10d363c35f1ef147670",
+    "title": "Introducing Gemma 4 12B: a unified, encoder-free multimodal model",
+    "url": "https://deepmind.google/blog/introducing-gemma-4-12b-a-unified-encoder-free-multimodal-model",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-09T14:10:19+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d668ed12a15b45af53adc057",
+    "title": "Powering the future of robotics in Europe",
+    "url": "https://deepmind.google/blog/powering-the-future-of-robotics-in-europe",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-09T14:02:33+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cda213290baa858eb9a4b6b9",
+    "title": "Measuring the impact of learning with AI in Sierra Leone and beyond",
+    "url": "https://deepmind.google/blog/measuring-the-impact-of-learning-with-ai-in-sierra-leone-and-beyond",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-06-08T13:04:59+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "6763bb28aaa6477726089a10",
+    "title": "We’re launching the Google DeepMind Accelerator program in Asia Pacific to tackle environmental risks",
+    "url": "https://deepmind.google/blog/were-launching-the-google-deepmind-accelerator-program-in-asia-pacific-to-tackle-environmental-risks",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-21T19:46:42+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1949175bbbb1073544de0085",
+    "title": "Fast-tracking genetic leads to reverse cellular aging",
+    "url": "https://deepmind.google/blog/fast-tracking-genetic-leads-to-reverse-cellular-aging",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-18T18:21:39+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "79da0038c9807c3f228c9a6a",
+    "title": "Simulate real-world places with Project Genie and Street View",
+    "url": "https://deepmind.google/blog/simulate-real-world-places-with-project-genie-and-street-view",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-17T19:53:18+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "91307b35ce1086c0f72774d4",
+    "title": "Introducing Gemini Omni",
+    "url": "https://deepmind.google/blog/introducing-gemini-omni",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-17T19:50:57+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "d0989be469e53a858b1f65ce",
+    "title": "Introducing Google Antigravity 2.0",
+    "url": "https://deepmind.google/blog/introducing-google-antigravity-2-0",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-17T19:43:45+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ddd743696c43b3408f1cc79e",
+    "title": "Gemini for Science: AI experiments and tools for a new era of discovery",
+    "url": "https://deepmind.google/blog/gemini-for-science-ai-experiments-and-tools-for-a-new-era-of-discovery",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-17T13:50:34+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cdf2fb8e6587916986b2651d",
+    "title": "Making it easier to understand how content was created and edited",
+    "url": "https://deepmind.google/blog/making-it-easier-to-understand-how-content-was-created-and-edited",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-17T13:43:50+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "b37b1adadd22e7d463ee4f1b",
+    "title": "Strengthening Singapore’s AI Future: A New National Partnership",
+    "url": "https://deepmind.google/blog/strengthening-singapores-ai-future-a-new-national-partnership",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-16T09:13:34+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "026e33fd640de9e604a78a1c",
+    "title": "Finding the molecular switches behind new infectious diseases",
+    "url": "https://deepmind.google/blog/finding-the-molecular-switches-behind-new-infectious-diseases",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-16T08:16:06+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "54689d6c4478322ff9135a4c",
+    "title": "Opening new paths in aging research",
+    "url": "https://deepmind.google/blog/opening-new-paths-in-aging-research",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-16T08:08:44+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "9e4544170f744d7eb2e9b52d",
+    "title": "Accelerating discovery of liver disease mechanisms",
+    "url": "https://deepmind.google/blog/accelerating-discovery-of-liver-disease-mechanisms",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-16T08:00:15+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "63a206987df3912157412dae",
+    "title": "Uniting biological toolkits for a new approach to ALS",
+    "url": "https://deepmind.google/blog/uniting-biological-toolkits-for-a-new-approach-to-als",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-16T07:53:11+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f2eda8ab57d4f00ad470b7c2",
+    "title": "Uncovering repurposed medicines to fight liver fibrosis",
+    "url": "https://deepmind.google/blog/uncovering-repurposed-medicines-to-fight-liver-fibrosis",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-16T07:40:27+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "996ebf42db86607d0b918062",
+    "title": "How WeatherNext helped the National Hurricane Center better predict Hurricane Melissa’s historic landfall in Jamaica",
+    "url": "https://deepmind.google/blog/how-weathernext-helped-the-national-hurricane-center-better-predict-hurricane-melissas-historic-landfall-in-jamaica",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-16T03:14:17+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "48f9d09d245a6b5acb0f650f",
+    "title": "Gemini 3.5: frontier intelligence with action",
+    "url": "https://deepmind.google/blog/gemini-3-5-frontier-intelligence-with-action",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-15T22:50:12+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "0e095a915d6bcb342bef5be2",
+    "title": "Co-Scientist: A multi-agent AI partner to accelerate research",
+    "url": "https://deepmind.google/blog/co-scientist-a-multi-agent-ai-partner-to-accelerate-research",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-12T14:40:07+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "04549386e189060e5c4cec37",
+    "title": "AlphaEvolve: How our Gemini-powered coding agent is scaling impact across fields",
+    "url": "https://deepmind.google/blog/alphaevolve-impact",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-05-06T10:43:49+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "4606c8869e887acedc951e8a",
+    "title": "Enabling a new model for healthcare with AI co-clinician",
+    "url": "https://deepmind.google/blog/ai-co-clinician",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-04-30T12:14:15+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e33dfa7d5b8f9dc7ac08f356",
+    "title": "Announcing our partnership with the Republic of Korea",
+    "url": "https://deepmind.google/blog/announcing-our-partnership-with-the-republic-of-korea",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-04-27T07:00:06+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "cad3e83151969cc6ee1cebae",
+    "title": "Decoupled DiLoCo: A new frontier for resilient, distributed AI training",
+    "url": "https://deepmind.google/blog/decoupled-diloco",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-04-22T10:20:03+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "001e6a716b87028e4707c17c",
+    "title": "Partnering with industry leaders to accelerate AI transformation",
+    "url": "https://deepmind.google/blog/partnering-with-industry-leaders-to-accelerate-ai-transformation",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-04-21T14:54:15+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "c9ba203858442ed83b23e71a",
+    "title": "Gemini 3.1 Flash TTS: the next generation of expressive AI speech",
+    "url": "https://deepmind.google/blog/gemini-3-1-flash-tts-the-next-generation-of-expressive-ai-speech",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-04-15T16:03:19+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "7ccaf115118f727218a89cf1",
+    "title": "Gemini Robotics-ER 1.6: Powering real-world robotics tasks through enhanced embodied reasoning",
+    "url": "https://deepmind.google/blog/gemini-robotics-er-1-6",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-04-13T15:52:13+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "e48968ad1e2803a72dd7655e",
+    "title": "Gemma 4: Byte for byte, the most capable open models",
+    "url": "https://deepmind.google/blog/gemma-4-byte-for-byte-the-most-capable-open-models",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-04-02T16:00:49+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "19b41a3a4a21bec8e3d21d3a",
+    "title": "Reimagining the mouse pointer for the AI era",
+    "url": "https://deepmind.google/blog/ai-pointer",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-03-29T10:50:49+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "771bd525f121f624fa1a6d00",
+    "title": "Gemini 3.1 Flash Live: Making audio AI more natural and reliable",
+    "url": "https://deepmind.google/blog/gemini-3-1-flash-live-making-audio-ai-more-natural-and-reliable",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-03-26T15:23:35+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2b837339b9ee9aacbd299701",
+    "title": "Protecting people from harmful manipulation",
+    "url": "https://deepmind.google/blog/protecting-people-from-harmful-manipulation",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-03-25T16:46:20+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "bb99e3092ae99e36a23602a2",
+    "title": "Lyria 3 Pro: Create longer tracks in more",
+    "url": "https://deepmind.google/blog/lyria-3-pro-create-longer-tracks-in-more",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-03-25T16:01:39+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "91585a9d09e0a2d1d777b821",
+    "title": "Measuring progress toward AGI: A cognitive framework",
+    "url": "https://deepmind.google/blog/measuring-progress-toward-agi-a-cognitive-framework",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-03-17T16:03:47+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "1810d577bc21502a4c36cae2",
+    "title": "From games to biology and beyond: 10 years of AlphaGo’s impact",
+    "url": "https://deepmind.google/blog/10-years-of-alphago",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-03-09T13:52:36+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "2354f4adeedd249abc7c9806",
+    "title": "Gemini 3.1 Flash-Lite: Built for intelligence at scale",
+    "url": "https://deepmind.google/blog/gemini-3-1-flash-lite-built-for-intelligence-at-scale",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-03-03T16:35:55+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "88447d6f9c7e6d7ec1490ddd",
+    "title": "Nano Banana 2: Combining Pro capabilities with lightning-fast speed",
+    "url": "https://deepmind.google/blog/nano-banana-2-combining-pro-capabilities-with-lightning-fast-speed",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-02-26T16:01:50+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "ff50c369e6b5634f1c87ddeb",
+    "title": "Gemini 3.1 Pro: A smarter model for your most complex tasks",
+    "url": "https://deepmind.google/blog/gemini-3-1-pro-a-smarter-model-for-your-most-complex-tasks",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-02-19T16:06:14+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "5d2f69bf19505c2767f05b19",
+    "title": "A new way to express yourself: Gemini can now create music",
+    "url": "https://deepmind.google/blog/a-new-way-to-express-yourself-gemini-can-now-create-music",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-02-18T16:01:38+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "f827c2456bc4d0546e32ae0c",
+    "title": "Accelerating discovery in India through AI-powered science and education",
+    "url": "https://deepmind.google/blog/accelerating-discovery-in-india-through-ai-powered-science-and-education",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-02-17T13:42:20+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "169a90f743eee3085ed57ab4",
+    "title": "Gemini 3 Deep Think: Advancing science, research and engineering",
+    "url": "https://deepmind.google/blog/gemini-3-deep-think-advancing-science-research-and-engineering",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-02-12T16:15:09+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  },
+  {
+    "id": "319e2392be50284291b0874d",
+    "title": "Accelerating Mathematical and Scientific Discovery with Gemini Deep Think",
+    "url": "https://deepmind.google/blog/accelerating-mathematical-and-scientific-discovery-with-gemini-deep-think",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-02-09T16:12:06+00:00",
+    "first_seen_at": "2026-12-09T00:29:32+00:00"
+  }
+]
