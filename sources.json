@@ -1,0 +1,69 @@
+[
+  {
+    "name": "OpenAI",
+    "kind": "news",
+    "url": "https://openai.com/news/rss.xml"
+  },
+  {
+    "name": "Google DeepMind",
+    "kind": "news",
+    "url": "https://deepmind.google/blog/rss.xml"
+  },
+  {
+    "name": "Google AI",
+    "kind": "news",
+    "url": "https://blog.google/technology/ai/rss/"
+  },
+  {
+    "name": "Hugging Face",
+    "kind": "news",
+    "url": "https://huggingface.co/blog/feed.xml"
+  },
+  {
+    "name": "Anthropic Claude Code",
+    "kind": "release",
+    "url": "https://github.com/anthropics/claude-code/releases.atom"
+  },
+  {
+    "name": "OpenAI Codex",
+    "kind": "release",
+    "url": "https://github.com/openai/codex/releases.atom"
+  },
+  {
+    "name": "Ollama",
+    "kind": "release",
+    "url": "https://github.com/ollama/ollama/releases.atom"
+  },
+  {
+    "name": "vLLM",
+    "kind": "release",
+    "url": "https://github.com/vllm-project/vllm/releases.atom"
+  },
+  {
+    "name": "Hugging Face Transformers",
+    "kind": "release",
+    "url": "https://github.com/huggingface/transformers/releases.atom"
+  },
+  {
+    "name": "arXiv AI",
+    "kind": "paper",
+    "url": "https://rss.arxiv.org/rss/cs.AI",
+    "limit": 25
+  },
+  {
+    "name": "arXiv NLP",
+    "kind": "paper",
+    "url": "https://rss.arxiv.org/rss/cs.CL",
+    "limit": 25
+  },
+  {
+    "name": "GitHub AI Discovery",
+    "kind": "project",
+    "query": "topic:artificial-intelligence stars:>=15"
+  },
+  {
+    "name": "GitHub LLM Discovery",
+    "kind": "project",
+    "query": "topic:llm stars:>=15"
+  }
+]

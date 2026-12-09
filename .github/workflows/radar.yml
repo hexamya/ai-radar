@@ -1,0 +1,57 @@
+name: AI Radar
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - radar.py
+      - notify.py
+      - sources.json
+      - 'tests/**'
+      - '.github/workflows/radar.yml'
+permissions:
+  contents: write
+concurrency:
+  group: ai-radar-archive
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test
+        run: python -m unittest discover -s tests -v
+      - name: Collect public metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python radar.py
+      - name: Commit archive and report
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/archive.json LATEST.md
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(data): update AI Radar archive'
+            git push
+          fi
+      - name: Send fresh news to Telegram
+        id: telegram
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python notify.py
+      - name: Persist delivery checkpoint
+        if: always() && (steps.telegram.outcome == 'success' || steps.telegram.outcome == 'failure')
+        run: |
+          git add data/telegram_sent.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(data): record Telegram deliveries'
+            git push
+          fi
