@@ -7,7 +7,7 @@ import re
 import time
 import urllib.error
 import urllib.request
-from radar import ROOT, UTC, write
+from radar import ROOT, UTC, write, shorten
 
 def pending(items,sent,now,max_age=48,limit=15):
     floor=now-dt.timedelta(hours=max_age)
@@ -23,27 +23,54 @@ def pending(items,sent,now,max_age=48,limit=15):
             eligible.append((date,item))
     return [item for _,item in sorted(eligible,key=lambda v:v[0],reverse=True)[:limit]]
 
-def message(item):
-    heading='خبر هوش مصنوعی' if item['kind']=='news' else 'انتشار نسخه جدید'
-    return (
-        '📡 <b>AI Radar | '+heading+'</b>\n\n'
-        + '<b>'+html.escape(item['title'][:700])+'</b>\n\n'
-        + 'منبع: '+html.escape(item['source'])
-        + '\n<a href="'+html.escape(item['url'],quote=True)+'">مشاهده منبع اصلی</a>'
-    )
+def message(item,photo=False):
+    heading='AI News' if item['kind']=='news' else 'Software Release'
+    title=shorten(item['title'],240)
+    source=shorten(item['source'],80)
+    description=shorten(item.get('description'),420 if photo else 600)
+    parts=['📡 <b>AI Radar | '+heading+'</b>','<b>'+html.escape(title)+'</b>']
+    if description:
+        parts.append(html.escape(description))
+    else:
+        parts.append('No description available from the source.')
+    date=(item.get('published_at') or '')[:10]
+    footer='Source: '+html.escape(source)
+    if date:
+        footer+=' · '+html.escape(date)
+    footer+='\n<a href="'+html.escape(item['url'],quote=True)+'">Read original article ↗</a>'
+    parts.append(footer)
+    return '\n\n'.join(parts)
 
-def send(token,chat_id,item):
-    body=json.dumps({'chat_id':chat_id,'text':message(item),'parse_mode':'HTML','link_preview_options':{'is_disabled':True}}).encode()
-    request=urllib.request.Request('https://api.telegram.org/bot'+token+'/sendMessage',data=body,headers={'Content-Type':'application/json'},method='POST')
+class TelegramHTTPError(RuntimeError):
+    def __init__(self,code):
+        super().__init__(f'Telegram HTTP {code}')
+        self.code=code
+
+def request_telegram(token,method,payload):
+    body=json.dumps(payload).encode()
+    request=urllib.request.Request('https://api.telegram.org/bot'+token+'/'+method,data=body,headers={'Content-Type':'application/json'},method='POST')
     try:
         with urllib.request.urlopen(request,timeout=25) as response:
             result=json.load(response)
     except urllib.error.HTTPError as error:
-        raise RuntimeError(f'Telegram HTTP {error.code}') from None
+        raise TelegramHTTPError(error.code) from None
     except Exception:
         raise RuntimeError('Telegram connection or response failure') from None
     if not result.get('ok'):
         raise RuntimeError('Telegram did not accept message')
+
+def send(token,chat_id,item):
+    image=item.get('image_url')
+    common={'chat_id':chat_id,'parse_mode':'HTML'}
+    if image:
+        try:
+            request_telegram(token,'sendPhoto',{**common,'photo':image,'caption':message(item,photo=True)})
+            return
+        except TelegramHTTPError as error:
+            if error.code not in (400,413):
+                raise
+            print('Telegram rejected photo; using text fallback.')
+    request_telegram(token,'sendMessage',{**common,'text':message(item),'link_preview_options':{'is_disabled':False}})
 
 def main():
     token=os.getenv('TELEGRAM_BOT_TOKEN','').strip()

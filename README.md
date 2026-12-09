@@ -8,7 +8,7 @@ Automated AI intelligence archive tracking lab announcements, software releases,
 
 ## Automation
 
-GitHub Actions runs every five minutes, on relevant pushes and on manual dispatch. The standard-library Python collector stores source titles, publication dates, links and discovery timestamps. It deduplicates normalized URLs and commits updates only when data changes.
+GitHub Actions runs every five minutes, on relevant pushes and on manual dispatch. The standard-library Python collector stores source titles, short descriptions, image URLs, publication dates, links and discovery timestamps. It deduplicates normalized URLs and commits updates only when data changes.
 
 ## Telegram setup
 
@@ -17,7 +17,7 @@ GitHub Actions runs every five minutes, on relevant pushes and on manual dispatc
 3. Under repository Settings > Secrets and variables > Actions, create two repository secrets: TELEGRAM_BOT_TOKEN (bot token) and TELEGRAM_CHAT_ID (public @channel_username or private numeric -100... channel ID).
 4. Open Actions > AI Radar > Run workflow.
 
-Telegram sends source-linked headlines from news and software-release feeds, with Persian labels and original-language titles. Research and GitHub discovery are archive-only. Up to 15 recent unsent items (last 48 hours) are sent per run. Previously sent URL IDs are retained in data/telegram_sent.json; neither secret is stored in the repository. Missing secrets skip delivery. Failed delivery is retried in later runs while items remain fresh; an interruption between sending and persisting the checkpoint can cause duplicates. Different URLs about the same event are not merged. Never print tokens in logs or commit credentials.
+Telegram sends source-linked headlines from news and software-release feeds, with English labels, source headlines and short descriptions. Feed media and publisher Open Graph metadata supply images where available; Telegram sends photos with captions and falls back to text when a photo is rejected. Existing archive entries are enriched without resending previously delivered IDs. Research and GitHub discovery are archive-only. Up to 15 recent unsent items (last 48 hours) are sent per run. Previously sent URL IDs are retained in data/telegram_sent.json; neither secret is stored in the repository. Missing secrets skip delivery. Failed delivery is retried in later runs while items remain fresh; an interruption between sending and persisting the checkpoint can cause duplicates. Different URLs about the same event are not merged. Never print tokens in logs or commit credentials.
 
 ## Local development
 

@@ -39,3 +39,40 @@ class NotifyTests(unittest.TestCase):
     def test_missing_secrets(self):
         with patch.dict('os.environ',{'TELEGRAM_BOT_TOKEN':'','TELEGRAM_CHAT_ID':''}):
             notify.main()
+
+class MetadataTests(unittest.TestCase):
+    def test_description_and_media(self):
+        src={'name':'Test','kind':'news','url':'https://example.org/feed'}
+        raw=b'<rss xmlns:media="http://search.yahoo.com/mrss/"><channel><item><title>A</title><link>https://example.org/a</link><description><![CDATA[<p>A new <b>model</b>.</p>]]></description><media:thumbnail url="https://example.org/a.jpg?x=1"/></item></channel></rss>'
+        item=radar.parse_feed(raw,src)[0]
+        self.assertEqual(item['description'],'A new model.')
+        self.assertEqual(item['image_url'],'https://example.org/a.jpg?x=1')
+    def test_html_image(self):
+        src={'name':'Test','kind':'news','url':'https://example.org/feed'}
+        raw=b'<rss><channel><item><title>A</title><link>https://example.org/a</link><description><![CDATA[<img src="/a.png"><p>Details</p>]]></description></item></channel></rss>'
+        self.assertEqual(radar.parse_feed(raw,src)[0]['image_url'],'https://example.org/a.png')
+    def test_backfill(self):
+        old={'id':'a','published_at':None,'first_seen_at':'2026-12-01'}
+        item={'id':'a','description':'Details','image_url':'https://example.org/a.jpg'}
+        merged=radar.merge([old],[[item]],'2026-12-09')[0]
+        self.assertEqual(merged['description'],'Details')
+        self.assertEqual(merged['first_seen_at'],'2026-12-01')
+    def test_article_allowlist(self):
+        self.assertTrue(radar.allowed_article('https://openai.com/news/a'))
+        self.assertFalse(radar.allowed_article('https://openai.com.evil.example/a'))
+        self.assertFalse(radar.allowed_article('https://127.0.0.1/a'))
+    def test_photo_and_fallback(self):
+        item={'kind':'news','title':'Example','description':'Details','source':'Test','url':'https://example.org/a','image_url':'https://example.org/a.jpg'}
+        with patch.object(notify,'request_telegram') as req:
+            notify.send('token','chat',item)
+            self.assertEqual(req.call_args.args[1],'sendPhoto')
+            self.assertIn('Details',req.call_args.args[2]['caption'])
+        with patch.object(notify,'request_telegram',side_effect=[notify.TelegramHTTPError(400),None]) as req:
+            notify.send('token','chat',item)
+            self.assertEqual(req.call_args.args[1],'sendMessage')
+    def test_english_message(self):
+        item={'kind':'release','title':'Example','description':'A release','source':'Test','url':'https://example.org/a'}
+        msg=notify.message(item)
+        self.assertIn('Software Release',msg)
+        self.assertIn('Read original article',msg)
+        self.assertIn('A release',msg)

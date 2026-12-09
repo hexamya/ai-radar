@@ -4,6 +4,7 @@ import concurrent.futures
 import datetime as dt
 import email.utils
 import hashlib
+from html.parser import HTMLParser
 import json
 import os
 from pathlib import Path
@@ -57,6 +58,122 @@ def child(node,*names):
                 return c.text.strip()
     return None
 
+class HTMLMetadata(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.parts=[]
+        self.images=[]
+        self.meta={}
+        self.hidden=0
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag in ('script','style'):
+            self.hidden+=1
+        if tag=='meta':
+            name=(a.get('property') or a.get('name') or '').lower()
+            if name and a.get('content'):
+                self.meta.setdefault(name,a['content'])
+        if tag=='img':
+            src=a.get('data-src') or a.get('src')
+            if src:
+                self.images.append(src)
+        if tag in ('p','div','br','li','h1','h2','h3','ul','ol'):
+            self.parts.append(' ')
+    def handle_endtag(self,tag):
+        if tag in ('script','style') and self.hidden:
+            self.hidden-=1
+        if tag in ('p','div','li','h1','h2','h3'):
+            self.parts.append(' ')
+    def handle_data(self,data):
+        if not self.hidden:
+            self.parts.append(data)
+
+def shorten(value,limit=600):
+    value=' '.join((value or '').split())
+    if len(value)<=limit:
+        return value
+    return value[:limit-1].rsplit(' ',1)[0]+'…'
+
+def parse_html(value):
+    parser=HTMLMetadata()
+    parser.feed(value or '')
+    return parser
+
+def image_url(value,base):
+    if not value:
+        return None
+    try:
+        url=up.urljoin(base,value.strip())
+        p=up.urlsplit(url)
+        if p.scheme not in ('http','https') or not p.hostname or p.username or p.password or any(c.isspace() for c in url):
+            return None
+        if p.path.lower().endswith(('.svg','.gif','.mp4','.webm','.ico')):
+            return None
+        return url
+    except ValueError:
+        return None
+
+def feed_metadata(node,base):
+    raw=child(node,'description','summary','encoded','content') or ''
+    parsed=parse_html(raw)
+    description=shorten(''.join(parsed.parts))
+    candidates=[]
+    for n in node.iter():
+        tag=local(n.tag)
+        mime=(n.get('type') or '').lower()
+        medium=(n.get('medium') or '').lower()
+        url=n.get('url') or n.get('href')
+        if tag=='thumbnail' or (tag=='content' and (medium=='image' or mime.startswith('image/'))) or (tag in ('enclosure','link') and mime.startswith('image/')):
+            candidates.append(url)
+        if tag=='image':
+            candidates.append(url or child(n,'url'))
+    candidates.extend(parsed.images)
+    return description or None,next((u for v in candidates if (u:=image_url(v,base))),None)
+
+# Article metadata requests are limited to the configured publishers.
+ARTICLE_HOSTS={'openai.com','www.openai.com','deepmind.google','www.deepmind.google','blog.google','huggingface.co','github.com'}
+def allowed_article(url):
+    try:
+        p=up.urlsplit(url)
+        return p.scheme=='https' and p.hostname in ARTICLE_HOSTS and p.port in (None,443) and not p.username and not p.password
+    except ValueError:
+        return False
+
+class PublisherRedirect(ur.HTTPRedirectHandler):
+    def redirect_request(self,req,fp,code,msg,headers,newurl):
+        if not allowed_article(newurl):
+            raise ValueError('Redirect outside allowed publishers')
+        return super().redirect_request(req,fp,code,msg,headers,newurl)
+
+def page_metadata(url):
+    if not allowed_article(url):
+        return None,None
+    opener=ur.build_opener(PublisherRedirect())
+    req=ur.Request(url,headers={'User-Agent':'ai-radar/0.3','Accept':'text/html'})
+    with opener.open(req,timeout=10) as res:
+        parser=parse_html(res.read(1_000_000).decode('utf-8',errors='replace'))
+        base=res.geturl()
+    m=parser.meta
+    desc=shorten(''.join(parse_html(m.get('og:description') or m.get('description') or m.get('twitter:description') or '').parts))
+    image=next((u for key in ('og:image:secure_url','og:image','twitter:image','twitter:image:src') if (u:=image_url(m.get(key),base))),None)
+    return desc or None,image
+
+def enrich_recent(items,now):
+    floor=(now-dt.timedelta(hours=48)).isoformat()
+    candidates=[x for x in items if x['kind']=='news' and (x['published_at'] or x['first_seen_at'])>=floor and not x.get('page_metadata_checked') and (not x.get('description') or not x.get('image_url')) and allowed_article(x['url'])][:20]
+    def enrich(item):
+        try:
+            description,image=page_metadata(item['url'])
+            if not item.get('description') and description:
+                item['description']=description
+            if not item.get('image_url') and image:
+                item['image_url']=image
+        except Exception as exc:
+            print(f"WARN page metadata {item['source']}: {type(exc).__name__}",file=sys.stderr)
+        item['page_metadata_checked']=True
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        list(pool.map(enrich,candidates))
+
 def entry(title,url,source,published=None):
     url=canonical(url or '')
     title=' '.join((title or '').split())
@@ -77,6 +194,7 @@ def parse_feed(body,source):
         link=next((c.get('href') for c in n if local(c.tag)=='link' and c.get('href') and c.get('rel','alternate')=='alternate'),None) or child(n,'link')
         item=entry(child(n,'title'),up.urljoin(source['url'],link) if link else '',source,child(n,'published','pubDate','date','updated'))
         if item:
+            item['description'],item['image_url']=feed_metadata(n,item['url'])
             out.append(item)
     return out[:source.get('limit',100)]
 
@@ -91,6 +209,7 @@ def collect(source,now):
         item=entry(r['full_name'],r['html_url'],source,r['created_at'])
         if item:
             item['stars_at_discovery']=r['stargazers_count']
+            item['description']=shorten(r.get('description')) or None
             out.append(item)
     return out
 
@@ -100,6 +219,10 @@ def merge(old,batches,now):
         for item in batch:
             if item['id'] not in seen:
                 seen[item['id']]={**item,'first_seen_at':now}
+            else:
+                for field in ('description','image_url'):
+                    if item.get(field) and not seen[item['id']].get(field):
+                        seen[item['id']][field]=item[field]
     return sorted(seen.values(),key=lambda x:(x['published_at'] or x['first_seen_at'],x['id']),reverse=True)
 
 def md_text(value):
@@ -114,6 +237,8 @@ def render(items):
             date=(x['published_at'] or x['first_seen_at'])[:10]
             link=x['url'].replace(' ','%20').replace('<','%3C').replace('>','%3E').replace('\n','')
             lines.append(f"- {date} · **{md_text(x['source'])}** · [{md_text(x['title'])}](<{link}>)")
+            if x.get('description'):
+                lines.append('  - '+md_text(x['description']))
         if not group:
             lines.append('_No items collected yet._')
         lines.append('')
@@ -151,6 +276,7 @@ def main():
     if not results:
         raise SystemExit('All sources failed; archive not modified.')
     items=merge(old,results,now.isoformat(timespec='seconds'))
+    enrich_recent(items,now)
     write(archive,json.dumps(items,ensure_ascii=False,indent=2)+'\n')
     write(root/'LATEST.md',render(items))
     print(f'New unique items: {len(items)-len(old)}; total: {len(items)}')
