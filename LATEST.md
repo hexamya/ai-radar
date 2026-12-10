@@ -2,10 +2,38 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **581**
+Archive size: **604**
 
 ## Lab announcements
 
+- 2026-12-10 · **Hugging Face** · [The Open Data Behind Nemotron Models](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>)
+  - A Blog post by NVIDIA on Hugging Face
+- 2026-12-10 · **Google AI** · [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion>)
+  - Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.
+- 2026-12-10 · **Google AI** · [Search Live adds new visual responses for your voice conversations.](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live>)
+  - Google Search Live now delivers visual responses to support voice conversations. Get the details.
+- 2026-12-10 · **Google AI** · [New updates to SynthID Detector](<https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector>)
+  - Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.
+- 2026-12-10 · **Google AI** · [Our work with the Farm Bureau to support U.S. farmers](<https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership>)
+  - A barn in a grass field
+- 2026-12-10 · **Hugging Face** · [Training the next Olmo with Google Cloud TPUs](<https://huggingface.co/blog/allenai/google-cloud-neurips>)
+  - A Blog post by Ai2 on Hugging Face
+- 2026-12-10 · **OpenAI** · [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)
+  - OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
+- 2026-12-10 · **OpenAI** · [Honoring human rights defenders](<https://openai.com/index/honoring-human-rights-defenders>)
+  - On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+- 2026-12-10 · **OpenAI** · [Additional privacy information for Australian users](<https://openai.com/policies/au-privacy-information>)
+  - Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
+- 2026-12-10 · **Hugging Face** · [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](<https://huggingface.co/blog/qvac/transcribepsy2>)
+  - A Blog post by QVAC on Hugging Face
+- 2026-12-10 · **OpenAI** · [Reconstructing molecular structures with AI](<https://openai.com/index/reconstructing-molecular-structures-with-ai>)
+  - OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
+- 2026-12-10 · **Hugging Face** · [Accelerating Color’s beta development with open models](<https://huggingface.co/blog/color-speech>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- 2026-12-10 · **Hugging Face** · [Phonon TTS now speaks 15 languages](<https://huggingface.co/blog/phonon-15-languages>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- 2026-12-10 · **Hugging Face** · [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<https://huggingface.co/blog/evaleval-eu-ai-office>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-09 · **Google AI** · [Try your Google AI Ultra plan in eligible coding agents](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents>)
   - Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.
 - 2026-12-09 · **Hugging Face** · [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](<https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>)
@@ -18,36 +46,19 @@ Archive size: **581**
   - Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.
 - 2026-12-09 · **OpenAI** · [How Mazda and OpenAI are rethinking automotive design with Astra](<https://openai.com/index/mazda-openai-automotive-design-astra>)
   - Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
-- 2026-12-09 · **OpenAI** · [How much water and electricity does AI use?](<https://openai.com/index/how-much-water-and-electricity-does-ai-use>)
-  - New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
-- 2026-12-09 · **Hugging Face** · [Can Your Agent's Memory Find the Answer? Introducing recall-eval](<https://huggingface.co/blog/recall-eval>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-08 · **Hugging Face** · [SPECTER3: Embeddings for scientific search and patent retrieval](<https://huggingface.co/blog/allenai/specter3>)
-  - A Blog post by Ai2 on Hugging Face
-- 2026-12-08 · **OpenAI** · [Scaling a coordinated response to critical vulnerabilities](<https://openai.com/index/vulnerability-response-with-ai>)
-  - Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.
-- 2026-12-08 · **Google AI** · [Create and edit images in Search with Nano Banana 3, our best image model yet.](<https://blog.google/products-and-platforms/products/search/nano-banana-3-search>)
-  - Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.
-- 2026-12-08 · **Google AI** · [See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](<https://blog.google/products/marketingplatform/analytics/end-of-year-analytics>)
-  - Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.
-- 2026-12-08 · **Google DeepMind** · [Nano Banana 3 brings precise creative control to your images](<https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images>)
-  - Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.
-- 2026-12-08 · **OpenAI** · [Perplexity builds and secures AI search with Codex and Daybreak](<https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex>)
-  - See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.
-- 2026-12-08 · **OpenAI** · [Millennium expands access to OpenAI models and expertise](<https://openai.com/index/millennium-expands-openai-access>)
-  - Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
-- 2026-12-08 · **Hugging Face** · [Post-quantum SSH on the Hub](<https://huggingface.co/blog/ssh-post-quantum>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-07 · **Google AI** · [Join Google and Kaggle’s new AI Evaluation Intensive](<https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027>)
-  - Abstract intersecting boxes
-- 2026-12-07 · **Hugging Face** · [Harness Adapters for All, Now!](<https://huggingface.co/blog/harness-adapters-for-all>)
-- 2026-12-05 · **OpenAI** · [Joint statement from OpenAI and Anthropic on recent advances in cryptography](<https://openai.com/index/joint-statement-recent-advances-cryptography>)
-  - OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
-- 2026-12-04 · **OpenAI** · [Expanding AI access for California’s public servants](<https://openai.com/index/expanding-ai-access-california-government>)
-  - Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
 
 ## Software releases
 
+- 2026-12-10 · **OpenAI Codex** · [0.176.0](<https://github.com/openai/codex/releases/tag/rust-v0.176.0>)
+  - New Features Approval requests now go directly to you by default. Automatic review remains available through approvals\_reviewer. (#66480) Search archived chats from the Agents overview, browse their history, and press R to restore them. (#65659, #66184, #66360) Paste multiple image files at once and view images in the transcript pager. (#66122, #66189) With config\_tools enabled, edit and approve proposed reasoning effort and subagent limits for the current session or save them as defaults. (#65897, #65907, #65909, #66127) Compatible terminals can reopen saved local Codex conversations when…
+- 2026-12-10 · **OpenAI Codex** · [0.178.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1>)
+  - Release 0.178.0-alpha.1
+- 2026-12-10 · **OpenAI Codex** · [rust-v0.179.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1>)
+  - Release 0.179.0-alpha.1
+- 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7>)
+  - Release 0.177.0-alpha.7
+- 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6>)
+  - Release 0.177.0-alpha.6
 - 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.2.1](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1>)
   - Release 0.177.0-alpha.2.1
 - 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5>)
@@ -78,19 +89,11 @@ Archive size: **581**
   - What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by @jaingaurav in #20157 Full Changelog: v0.40.21...v0.40.22-rc0
 - 2026-12-08 · **OpenAI Codex** · [0.176.0-alpha.43](<https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.43>)
   - Release 0.176.0-alpha.43
-- 2026-12-08 · **OpenAI Codex** · [0.176.0-alpha.42](<https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.42>)
-  - Release 0.176.0-alpha.42
-- 2026-12-08 · **OpenAI Codex** · [0.176.0-alpha.41](<https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.41>)
-  - Release 0.176.0-alpha.41
-- 2026-12-08 · **vLLM** · [v0.35.0](<https://github.com/vllm-project/vllm/releases/tag/v0.35.0>)
-  - v0.35.0 Highlights This release features 1709 commits from 571 contributors (193 new)! New models: Kimi K3.1 Pro is now fully servable across NVIDIA Blackwell and AMD MI355X with specialized decode, DCP, P/D disaggregation, and GQA DSpark drafts (#66037, #66532, #65685, #66027, #68701); Tencent HY4 and HY4 Flash with multimodal support, DFly speculative decoding, and ROCm MI355X enablement (#68296, #68875, #68839, #70300); Thinking Machines Inkling 2 Small (594B-A17B, 1M context, DSpark) and Inkling 2 Mini across Blackwell, Hopper, Ada, Ampere, and Rubin (#67325, #67880, #69028, #69165,…
-- 2026-12-08 · **OpenAI Codex** · [0.176.0-alpha.40](<https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40>)
-  - Release 0.176.0-alpha.40
-- 2026-12-08 · **OpenAI Codex** · [0.176.0-alpha.39](<https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39>)
-  - Release 0.176.0-alpha.39
 
 ## Emerging GitHub projects
 
+- 2026-12-10 · **GitHub LLM Discovery** · [51bodila/all-uncensored-ai](<https://github.com/51bodila/all-uncensored-ai>)
+  - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - 2026-12-09 · **GitHub LLM Discovery** · [fiendpelicanmarch/OllamaDesktop](<https://github.com/fiendpelicanmarch/OllamaDesktop>)
   - Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.
 - 2026-12-09 · **GitHub LLM Discovery** · [blackurd/gemini-jailbreak](<https://github.com/blackurd/gemini-jailbreak>)
@@ -115,22 +118,20 @@ Archive size: **581**
   - A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
 - 2026-12-08 · **GitHub LLM Discovery** · [ThinkOffApp/tensorfold-iphone](<https://github.com/ThinkOffApp/tensorfold-iphone>)
   - TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.
+- 2026-12-08 · **GitHub LLM Discovery** · [iamaanahmad/everything-muse](<https://github.com/iamaanahmad/everything-muse>)
+  - Guide to Meta Muse AI agent: how to use Muse, Muse Code CLI, Meta Model API (Muse Spark, Wonder, Image), connectors, MCP, Chrome extension, Poppy protocol, prompts, skills and examples.
 - 2026-12-08 · **GitHub AI Discovery** · [Hazrat-Ali9/Applied-AI-Engineering](<https://github.com/Hazrat-Ali9/Applied-AI-Engineering>)
   - 🍏 Applied 🍎 AI 🍑 Engineering 🫐 is 🥦 a 🍆 comprehensive 🌶 engineering 🍐 discipline 🥥 focused 🍟 on 🥒 integrating 🌮 artificial 🥩 intelligence 🍯 into 🍾 practical 🍭 software 🥨 systems 🫑 products 🥔 services 🍦and 🧱 real 🏖 world 🏝 applications 💒
 - 2026-12-08 · **GitHub LLM Discovery** · [erkamyaman/sleepytoken](<https://github.com/erkamyaman/sleepytoken>)
   - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- 2026-12-08 · **GitHub LLM Discovery** · [ThinkOffApp/tensorfold-android](<https://github.com/ThinkOffApp/tensorfold-android>)
+  - Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.
 - 2026-12-08 · **GitHub LLM Discovery** · [mehmoodmughal0019-gif/pinokio-local-ai](<https://github.com/mehmoodmughal0019-gif/pinokio-local-ai>)
   - A Pinokio-centered catalog of local AI tools and projects.
 - 2026-12-07 · **GitHub LLM Discovery** · [Luban-Agents/Luban](<https://github.com/Luban-Agents/Luban>)
   - Luban · 具身智能体框架 / Composable embodied agents with observable closed-loop execution.
 - 2026-12-07 · **GitHub LLM Discovery** · [mirabase/mirabase](<https://github.com/mirabase/mirabase>)
   - Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each task gets precise, traceable context.
-- 2026-12-07 · **GitHub LLM Discovery** · [Scorp1o117/plinth](<https://github.com/Scorp1o117/plinth>)
-  - One-click local LLM inference for Windows: pick a Hugging Face model, Plinth picks the engine (llama.cpp, Strata, PolyStrata, Basalt) and serves an OpenAI-compatible API
-- 2026-12-07 · **GitHub LLM Discovery** · [felipebossolani/roadmap-engenharia-ia](<https://github.com/felipebossolani/roadmap-engenharia-ia>)
-  - Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa
-- 2026-12-07 · **GitHub LLM Discovery** · [liebridunin1973/meshmuse](<https://github.com/liebridunin1973/meshmuse>)
-  - AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.
 
 ## Research papers (sample)
 
