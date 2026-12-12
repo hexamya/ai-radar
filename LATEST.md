@@ -2,10 +2,18 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **663**
+Archive size: **676**
 
 ## Lab announcements
 
+- 2026-12-11 · **OpenAI** · [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)
+  - We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+- 2026-12-11 · **OpenAI** · [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)
+  - Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
+- 2026-12-11 · **Hugging Face** · [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<https://huggingface.co/blog/hf-s3ream>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- 2026-12-11 · **Hugging Face** · [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](<https://huggingface.co/blog/training-swarms-part-2>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-10 · **Hugging Face** · [The Open Data Behind Nemotron Models](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>)
   - A Blog post by NVIDIA on Hugging Face
 - 2026-12-10 · **Google AI** · [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion>)
@@ -38,17 +46,17 @@ Archive size: **663**
   - Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.
 - 2026-12-09 · **Hugging Face** · [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](<https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>)
   - A Blog post by Dharma-AI on Hugging Face
-- 2026-12-09 · **OpenAI** · [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](<https://openai.com/index/violence-interventions-in-chatgpt>)
-  - Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.
-- 2026-12-09 · **Hugging Face** · [Agents That Wake Up: How CUGA Listens, Acts and Reports Back](<https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up>)
-  - A Blog post by IBM Research on Hugging Face
-- 2026-12-09 · **Google AI** · [We’re co-designing an AI research assistant for policymakers.](<https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research>)
-  - Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.
-- 2026-12-09 · **OpenAI** · [How Mazda and OpenAI are rethinking automotive design with Astra](<https://openai.com/index/mazda-openai-automotive-design-astra>)
-  - Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.
 
 ## Software releases
 
+- 2026-12-11 · **OpenAI Codex** · [0.177.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.3>)
+  - New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3
+- 2026-12-11 · **Anthropic Claude Code** · [v2.1.346](<https://github.com/anthropics/claude-code/releases/tag/v2.1.346>)
+  - What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL\_LOG\_SYSTEM\_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that…
+- 2026-12-11 · **OpenAI Codex** · [rust-v0.177.2](<https://github.com/openai/codex/releases/tag/rust-v0.177.2>)
+  - Release 0.177.2
+- 2026-12-11 · **Hugging Face Transformers** · [Patch release v5.27.1](<https://github.com/huggingface/transformers/releases/tag/v5.27.1>)
+  - Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down\_proj out of quantization (#51740) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif Pass position\_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10
 - 2026-12-11 · **OpenAI Codex** · [0.177.1](<https://github.com/openai/codex/releases/tag/rust-v0.177.1>)
   - Changelog Full Changelog: rust-v0.177.0...rust-v0.177.1
 - 2026-12-11 · **Ollama** · [v0.40.22](<https://github.com/ollama/ollama/releases/tag/v0.40.22>)
@@ -81,17 +89,13 @@ Archive size: **663**
   - Release 0.177.0-alpha.5
 - 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4>)
   - Release 0.177.0-alpha.4
-- 2026-12-09 · **OpenAI Codex** · [0.176.0-alpha.10.1](<https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1>)
-  - Release 0.176.0-alpha.10.1
-- 2026-12-09 · **Anthropic Claude Code** · [v2.1.341](<https://github.com/anthropics/claude-code/releases/tag/v2.1.341>)
-  - What's changed Added customHeadersHelper, a setting for a command that adds HTTP headers to model requests, for gateways that need a short-lived token Fixed sessions starting in auto mode when "defaultMode": "default" is at the top level of your managed or user settings; they now start in manual mode Fixed plugins and skills from your claude.ai account not syncing when DISABLE\_TELEMETRY or DO\_NOT\_TRACK is set, or when your editor's telemetry is off in VS Code Fixed remote MCP servers asking you to sign in again after several sessions used them at once, and your answer to a server's question…
-- 2026-12-09 · **OpenAI Codex** · [0.177.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.3>)
-  - Release 0.177.0-alpha.3
-- 2026-12-09 · **OpenAI Codex** · [0.177.0-alpha.2](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2>)
-  - Release 0.177.0-alpha.2
 
 ## Emerging GitHub projects
 
+- 2026-12-11 · **GitHub AI Discovery** · [MANMAY01-bug/local-llm-chat-ui](<https://github.com/MANMAY01-bug/local-llm-chat-ui>)
+  - Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.
+- 2026-12-11 · **GitHub LLM Discovery** · [SaschaHeyer/model-bunker](<https://github.com/SaschaHeyer/model-bunker>)
+  - Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.
 - 2026-12-10 · **GitHub LLM Discovery** · [51bodila/all-uncensored-ai](<https://github.com/51bodila/all-uncensored-ai>)
   - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - 2026-12-09 · **GitHub LLM Discovery** · [fiendpelicanmarch/OllamaDesktop](<https://github.com/fiendpelicanmarch/OllamaDesktop>)
@@ -124,14 +128,10 @@ Archive size: **663**
   - 🍏 Applied 🍎 AI 🍑 Engineering 🫐 is 🥦 a 🍆 comprehensive 🌶 engineering 🍐 discipline 🥥 focused 🍟 on 🥒 integrating 🌮 artificial 🥩 intelligence 🍯 into 🍾 practical 🍭 software 🥨 systems 🫑 products 🥔 services 🍦and 🧱 real 🏖 world 🏝 applications 💒
 - 2026-12-08 · **GitHub LLM Discovery** · [erkamyaman/sleepytoken](<https://github.com/erkamyaman/sleepytoken>)
   - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+- 2026-12-08 · **GitHub LLM Discovery** · [MultipleAIModels/multimodels-python-script](<https://github.com/MultipleAIModels/multimodels-python-script>)
+  - AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.
 - 2026-12-08 · **GitHub LLM Discovery** · [ThinkOffApp/tensorfold-android](<https://github.com/ThinkOffApp/tensorfold-android>)
   - Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.
-- 2026-12-08 · **GitHub LLM Discovery** · [mehmoodmughal0019-gif/pinokio-local-ai](<https://github.com/mehmoodmughal0019-gif/pinokio-local-ai>)
-  - A Pinokio-centered catalog of local AI tools and projects.
-- 2026-12-07 · **GitHub LLM Discovery** · [Luban-Agents/Luban](<https://github.com/Luban-Agents/Luban>)
-  - Luban · 具身智能体框架 / Composable embodied agents with observable closed-loop execution.
-- 2026-12-07 · **GitHub LLM Discovery** · [mirabase/mirabase](<https://github.com/mirabase/mirabase>)
-  - Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each task gets precise, traceable context.
 
 ## Research papers (sample)
 

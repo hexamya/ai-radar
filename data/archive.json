@@ -1,5 +1,83 @@
 [
   {
+    "id": "b60e189355bbb40e5de75c69",
+    "title": "0.177.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-11T23:28:18+00:00",
+    "description": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "2e704767775667bc5bfcb6d9",
+    "title": "v2.1.346",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-11T19:54:56+00:00",
+    "description": "What's changed Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "f810fa430d5859888031aceb",
+    "title": "rust-v0.177.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.2",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-11T19:32:44+00:00",
+    "description": "Release 0.177.2",
+    "image_url": "https://avatars.githubusercontent.com/u/312661362?s=60&v=4",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "1f818725aaea3fc87f08dc0d",
+    "title": "MANMAY01-bug/local-llm-chat-ui",
+    "url": "https://github.com/MANMAY01-bug/local-llm-chat-ui",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-11T19:20:08+00:00",
+    "stars_at_discovery": 223,
+    "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "c530ccf1893932c2fbedac9b",
+    "title": "Introducing GPT‑6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-11T19:00:00+00:00",
+    "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "image_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+    "first_seen_at": "2026-12-12T03:53:26+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "c15bef7450e2c4bc4043ee24",
+    "title": "Patch release v5.27.1",
+    "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+    "source": "Hugging Face Transformers",
+    "kind": "release",
+    "published_at": "2026-12-11T15:39:17+00:00",
+    "description": "Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10",
+    "image_url": "https://avatars.githubusercontent.com/u/71554963?s=60&v=4",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "d90a0b54615ef4b9f4b4fd1c",
+    "title": "SaschaHeyer/model-bunker",
+    "url": "https://github.com/SaschaHeyer/model-bunker",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-11T08:13:25+00:00",
+    "stars_at_discovery": 42,
+    "description": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
     "id": "f298ad4f7ea3ce8235ed6548",
     "title": "0.177.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
@@ -614,6 +692,42 @@
     "description": "Release 0.178.0-alpha.2",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-11T10:56:59+00:00"
+  },
+  {
+    "id": "e81222d1930030d56abfa0c1",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-12T03:53:26+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "5232e4b68b587092bc7d4e96",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image_url": "https://huggingface.co/blog/assets/hf-s3ream/thumbnail.png",
+    "first_seen_at": "2026-12-12T03:53:26+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "3b891474f1ec041d53fe08eb",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-11T00:00:00+00:00",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image_url": "https://huggingface.co/blog/assets/training-swarms-part-2/thumbnail.png",
+    "first_seen_at": "2026-12-12T03:53:26+00:00",
+    "page_metadata_checked": true
   },
   {
     "id": "478623b583fdfdd4bc026ff4",
@@ -2483,6 +2597,17 @@
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects."
   },
   {
+    "id": "bea3df5f36a7e215e3c9ee6c",
+    "title": "MultipleAIModels/multimodels-python-script",
+    "url": "https://github.com/MultipleAIModels/multimodels-python-script",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-08T09:10:12+00:00",
+    "stars_at_discovery": 47,
+    "description": "AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
     "id": "892730a403fa76b2bad542ba",
     "title": "ThinkOffApp/tensorfold-android",
     "url": "https://github.com/ThinkOffApp/tensorfold-android",
@@ -3215,6 +3340,17 @@
     "description": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human."
   },
   {
+    "id": "b5e6777c11fe261dbafc611f",
+    "title": "clipy-recorder/video-to-markdown",
+    "url": "https://github.com/clipy-recorder/video-to-markdown",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T09:09:07+00:00",
+    "stars_at_discovery": 60,
+    "description": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy.",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
     "id": "36bfe1648524e361dc4cdcfc",
     "title": "clipy-recorder/claude-watch-video",
     "url": "https://github.com/clipy-recorder/claude-watch-video",
@@ -3235,6 +3371,17 @@
     "stars_at_discovery": 3559,
     "first_seen_at": "2026-12-09T00:29:32+00:00",
     "description": "Game-Anything: Play Games. Learn Anything"
+  },
+  {
+    "id": "7a899d929ee0ad8ac2be5e0d",
+    "title": "gogoymh/ontology-anything",
+    "url": "https://github.com/gogoymh/ontology-anything",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T03:33:08+00:00",
+    "stars_at_discovery": 116,
+    "description": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
+    "first_seen_at": "2026-12-12T03:53:26+00:00"
   },
   {
     "id": "a5b1cf4de0717547dd0099b7",
