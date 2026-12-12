@@ -1,5 +1,27 @@
 [
   {
+    "id": "4fe65cbc93b0ecf0b2127747",
+    "title": "rust-v0.178.0-alpha.5",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-12T18:34:59+00:00",
+    "description": "Release 0.178.0-alpha.5",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
+    "first_seen_at": "2026-12-12T19:00:07+00:00"
+  },
+  {
+    "id": "e3b26e5322bd2d5c0417106d",
+    "title": "0.178.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-12T17:37:39+00:00",
+    "description": "Release 0.178.0-alpha.4",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-12T19:00:07+00:00"
+  },
+  {
     "id": "b60e189355bbb40e5de75c69",
     "title": "0.177.3",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
@@ -9,6 +31,17 @@
     "description": "New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "8d91c70bad42e0bfc23a865c",
+    "title": "51bodila/awesome-chatgpt-trading",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-11T21:31:11+00:00",
+    "stars_at_discovery": 778,
+    "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+    "first_seen_at": "2026-12-12T19:00:07+00:00"
   },
   {
     "id": "2e704767775667bc5bfcb6d9",
@@ -65,6 +98,17 @@
     "description": "Patch release v5.27.1 This patch fixes a few issues for Inkling 2 and other minor problems. See the full list below: Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec Move Inkling 2's relative bias and dynamic conv into named functions (#51374) by @kashif Pass position_ids to the attention masks of gpt-oss, AFMoE, GraniteMoeHybrid, OPT, XGLM and BioGPT (#51756) by @qgallouedec Fix Trainer leaking gradients across epochs with IterableDataset and gradient accumulation (#51449) by @Kaif10",
     "image_url": "https://avatars.githubusercontent.com/u/71554963?s=60&v=4",
     "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "d762ede1cc83552880bafb40",
+    "title": "Carm1ne6/jailbreak-every-ai",
+    "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-11T14:26:29+00:00",
+    "stars_at_discovery": 64,
+    "description": "One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.",
+    "first_seen_at": "2026-12-12T19:00:07+00:00"
   },
   {
     "id": "d90a0b54615ef4b9f4b4fd1c",
@@ -750,6 +794,17 @@
     "description": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5 Added Workforce Identity (Vertex…",
     "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
     "first_seen_at": "2026-12-11T10:56:59+00:00"
+  },
+  {
+    "id": "1d918bbd73bac4d2ecae34ee",
+    "title": "51bodila/jailbreak-ai",
+    "url": "https://github.com/51bodila/jailbreak-ai",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-10T20:59:15+00:00",
+    "stars_at_discovery": 200,
+    "description": "Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.",
+    "first_seen_at": "2026-12-12T19:00:07+00:00"
   },
   {
     "id": "b96a9d99af8cd62c5e40c110",
@@ -1688,6 +1743,17 @@
     "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1bnaBYCERiCxW37ZXdSIFr/77e342c3a6ef97573d2b02a24a586029/mazda-openai-automotive-design-astra-social.png?w=1600&h=900&fit=fill",
     "first_seen_at": "2026-12-10T05:42:00+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "cdac54aaa530e02e849ecb27",
+    "title": "agent0ai/a0lite",
+    "url": "https://github.com/agent0ai/a0lite",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-09T15:43:28+00:00",
+    "stars_at_discovery": 16,
+    "description": "Agent Zero Lite - the most efficient AI agent.",
+    "first_seen_at": "2026-12-12T19:00:07+00:00"
   },
   {
     "id": "691e52272350460a4c03a9cb",
@@ -3208,6 +3274,17 @@
     "first_seen_at": "2026-12-09T00:29:32+00:00",
     "description": "Abstract intersecting boxes",
     "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
+  },
+  {
+    "id": "d7259e3deea54fa3b872748a",
+    "title": "jordan-gibbs/prosode",
+    "url": "https://github.com/jordan-gibbs/prosode",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-07T17:33:37+00:00",
+    "stars_at_discovery": 74,
+    "description": "Fine-tuned models trained on your writing styles (pure pre-RLHF Qwen3.5-9B-Base LoRAs + NLI fact reranking + MCP)",
+    "first_seen_at": "2026-12-12T19:00:07+00:00"
   },
   {
     "id": "cfb7b520301d4f664605cca3",

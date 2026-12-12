@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **676**
+Archive size: **683**
 
 ## Lab announcements
 
@@ -49,6 +49,10 @@ Archive size: **676**
 
 ## Software releases
 
+- 2026-12-12 · **OpenAI Codex** · [rust-v0.178.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5>)
+  - Release 0.178.0-alpha.5
+- 2026-12-12 · **OpenAI Codex** · [0.178.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4>)
+  - Release 0.178.0-alpha.4
 - 2026-12-11 · **OpenAI Codex** · [0.177.3](<https://github.com/openai/codex/releases/tag/rust-v0.177.3>)
   - New Features GPT-6.3 Astra is now the default model in the bundled catalog and is available on Amazon Bedrock and Google Vertex AI. (#67276) Bug Fixes Hide unsupported Persistent reasoning options on Bedrock and Vertex AI, and Fast mode on Vertex AI. (#67276) Changelog Full Changelog: rust-v0.177.1...rust-v0.177.3
 - 2026-12-11 · **Anthropic Claude Code** · [v2.1.346](<https://github.com/anthropics/claude-code/releases/tag/v2.1.346>)
@@ -85,23 +89,27 @@ Archive size: **676**
   - Release 0.177.0-alpha.6
 - 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.2.1](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1>)
   - Release 0.177.0-alpha.2.1
-- 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.5>)
-  - Release 0.177.0-alpha.5
-- 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.4>)
-  - Release 0.177.0-alpha.4
 
 ## Emerging GitHub projects
 
+- 2026-12-11 · **GitHub LLM Discovery** · [51bodila/awesome-chatgpt-trading](<https://github.com/51bodila/awesome-chatgpt-trading>)
+  - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
 - 2026-12-11 · **GitHub AI Discovery** · [MANMAY01-bug/local-llm-chat-ui](<https://github.com/MANMAY01-bug/local-llm-chat-ui>)
   - Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.
+- 2026-12-11 · **GitHub LLM Discovery** · [Carm1ne6/jailbreak-every-ai](<https://github.com/Carm1ne6/jailbreak-every-ai>)
+  - One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.
 - 2026-12-11 · **GitHub LLM Discovery** · [SaschaHeyer/model-bunker](<https://github.com/SaschaHeyer/model-bunker>)
   - Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.
+- 2026-12-10 · **GitHub LLM Discovery** · [51bodila/jailbreak-ai](<https://github.com/51bodila/jailbreak-ai>)
+  - Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.
 - 2026-12-10 · **GitHub LLM Discovery** · [51bodila/all-uncensored-ai](<https://github.com/51bodila/all-uncensored-ai>)
   - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 - 2026-12-09 · **GitHub LLM Discovery** · [fiendpelicanmarch/OllamaDesktop](<https://github.com/fiendpelicanmarch/OllamaDesktop>)
   - Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.
 - 2026-12-09 · **GitHub LLM Discovery** · [blackurd/gemini-jailbreak](<https://github.com/blackurd/gemini-jailbreak>)
   - A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
+- 2026-12-09 · **GitHub AI Discovery** · [agent0ai/a0lite](<https://github.com/agent0ai/a0lite>)
+  - Agent Zero Lite - the most efficient AI agent.
 - 2026-12-09 · **GitHub AI Discovery** · [raingracklegive/AI-Engineering-Workshop](<https://github.com/raingracklegive/AI-Engineering-Workshop>)
   - AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.
 - 2026-12-09 · **GitHub AI Discovery** · [QuarkLocksmithDetect/AI-Engineering-Lab](<https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab>)
@@ -124,14 +132,6 @@ Archive size: **676**
   - TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.
 - 2026-12-08 · **GitHub LLM Discovery** · [iamaanahmad/everything-muse](<https://github.com/iamaanahmad/everything-muse>)
   - Guide to Meta Muse AI agent: how to use Muse, Muse Code CLI, Meta Model API (Muse Spark, Wonder, Image), connectors, MCP, Chrome extension, Poppy protocol, prompts, skills and examples.
-- 2026-12-08 · **GitHub AI Discovery** · [Hazrat-Ali9/Applied-AI-Engineering](<https://github.com/Hazrat-Ali9/Applied-AI-Engineering>)
-  - 🍏 Applied 🍎 AI 🍑 Engineering 🫐 is 🥦 a 🍆 comprehensive 🌶 engineering 🍐 discipline 🥥 focused 🍟 on 🥒 integrating 🌮 artificial 🥩 intelligence 🍯 into 🍾 practical 🍭 software 🥨 systems 🫑 products 🥔 services 🍦and 🧱 real 🏖 world 🏝 applications 💒
-- 2026-12-08 · **GitHub LLM Discovery** · [erkamyaman/sleepytoken](<https://github.com/erkamyaman/sleepytoken>)
-  - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-- 2026-12-08 · **GitHub LLM Discovery** · [MultipleAIModels/multimodels-python-script](<https://github.com/MultipleAIModels/multimodels-python-script>)
-  - AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.
-- 2026-12-08 · **GitHub LLM Discovery** · [ThinkOffApp/tensorfold-android](<https://github.com/ThinkOffApp/tensorfold-android>)
-  - Offline voice and text chat on Android: Qwen4-35B-A3B runs fully on the phone's GPU (Vulkan) with TensorFold. App AGPL-3.0, engine Apache 2.0.
 
 ## Research papers (sample)
 
