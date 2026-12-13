@@ -2,12 +2,14 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **683**
+Archive size: **690**
 
 ## Lab announcements
 
 - 2026-12-11 · **OpenAI** · [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)
   - We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+- 2026-12-11 · **Google DeepMind** · [Easing power grid congestion](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion>)
+  - CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.
 - 2026-12-11 · **OpenAI** · [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](<https://openai.com/business/customer-stories/mozilla-firefox-security>)
   - Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
 - 2026-12-11 · **Hugging Face** · [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](<https://huggingface.co/blog/hf-s3ream>)
@@ -16,6 +18,7 @@ Archive size: **683**
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-10 · **Hugging Face** · [The Open Data Behind Nemotron Models](<https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models>)
   - A Blog post by NVIDIA on Hugging Face
+- 2026-12-10 · **Google DeepMind** · [Accurate, robust transcription for real-world audio](<https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio>)
 - 2026-12-10 · **Google AI** · [Playground is expanding to more countries and languages around the world.](<https://blog.google/innovation-and-ai/technology/ai/playground-expansion>)
   - Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.
 - 2026-12-10 · **Google AI** · [Search Live adds new visual responses for your voice conversations.](<https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live>)
@@ -30,6 +33,8 @@ Archive size: **683**
   - OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
 - 2026-12-10 · **OpenAI** · [Honoring human rights defenders](<https://openai.com/index/honoring-human-rights-defenders>)
   - On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+- 2026-12-10 · **Google DeepMind** · [AlphaFold Kinome: Mapping the internal wiring of the cell](<https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell>)
+  - AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
 - 2026-12-10 · **OpenAI** · [Additional privacy information for Australian users](<https://openai.com/policies/au-privacy-information>)
   - Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
 - 2026-12-10 · **Hugging Face** · [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](<https://huggingface.co/blog/qvac/transcribepsy2>)
@@ -40,15 +45,11 @@ Archive size: **683**
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-10 · **Hugging Face** · [Phonon TTS now speaks 15 languages](<https://huggingface.co/blog/phonon-15-languages>)
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-10 · **Hugging Face** · [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](<https://huggingface.co/blog/evaleval-eu-ai-office>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-09 · **Google AI** · [Try your Google AI Ultra plan in eligible coding agents](<https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents>)
-  - Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.
-- 2026-12-09 · **Hugging Face** · [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](<https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx>)
-  - A Blog post by Dharma-AI on Hugging Face
 
 ## Software releases
 
+- 2026-12-12 · **OpenAI Codex** · [0.177.4](<https://github.com/openai/codex/releases/tag/rust-v0.177.4>)
+  - Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4
 - 2026-12-12 · **OpenAI Codex** · [rust-v0.178.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5>)
   - Release 0.178.0-alpha.5
 - 2026-12-12 · **OpenAI Codex** · [0.178.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.4>)
@@ -87,8 +88,6 @@ Archive size: **683**
   - Release 0.177.0-alpha.7
 - 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6>)
   - Release 0.177.0-alpha.6
-- 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.2.1](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.2.1>)
-  - Release 0.177.0-alpha.2.1
 
 ## Emerging GitHub projects
 
@@ -100,10 +99,14 @@ Archive size: **683**
   - One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.
 - 2026-12-11 · **GitHub LLM Discovery** · [SaschaHeyer/model-bunker](<https://github.com/SaschaHeyer/model-bunker>)
   - Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.
+- 2026-12-11 · **GitHub LLM Discovery** · [priyankavergadia/fde-cookbook](<https://github.com/priyankavergadia/fde-cookbook>)
+  - How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.
 - 2026-12-10 · **GitHub LLM Discovery** · [51bodila/jailbreak-ai](<https://github.com/51bodila/jailbreak-ai>)
   - Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.
 - 2026-12-10 · **GitHub LLM Discovery** · [51bodila/all-uncensored-ai](<https://github.com/51bodila/all-uncensored-ai>)
   - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- 2026-12-09 · **GitHub LLM Discovery** · [Generated-Computers/GCPU](<https://github.com/Generated-Computers/GCPU>)
+  - The operating system for AI agents, running entirely inside the GPU.
 - 2026-12-09 · **GitHub LLM Discovery** · [fiendpelicanmarch/OllamaDesktop](<https://github.com/fiendpelicanmarch/OllamaDesktop>)
   - Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.
 - 2026-12-09 · **GitHub LLM Discovery** · [blackurd/gemini-jailbreak](<https://github.com/blackurd/gemini-jailbreak>)
@@ -128,10 +131,6 @@ Archive size: **683**
   - TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.
 - 2026-12-08 · **GitHub LLM Discovery** · [superstresser/claude-jailbreak](<https://github.com/superstresser/claude-jailbreak>)
   - A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
-- 2026-12-08 · **GitHub LLM Discovery** · [ThinkOffApp/tensorfold-iphone](<https://github.com/ThinkOffApp/tensorfold-iphone>)
-  - TensorFold for iPhone: offline voice and text chat running Qwen4-35B-A3B on an 8 GB iPhone (preview). App: AGPL-3.0. TensorFold engine: Apache 2.0.
-- 2026-12-08 · **GitHub LLM Discovery** · [iamaanahmad/everything-muse](<https://github.com/iamaanahmad/everything-muse>)
-  - Guide to Meta Muse AI agent: how to use Muse, Muse Code CLI, Meta Model API (Muse Spark, Wonder, Image), connectors, MCP, Chrome extension, Poppy protocol, prompts, skills and examples.
 
 ## Research papers (sample)
 

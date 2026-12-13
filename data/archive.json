@@ -1,5 +1,16 @@
 [
   {
+    "id": "5beae0da5c6e386902ee69ed",
+    "title": "0.177.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-12T22:01:05+00:00",
+    "description": "Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-13T07:52:57+00:00"
+  },
+  {
     "id": "4fe65cbc93b0ecf0b2127747",
     "title": "rust-v0.178.0-alpha.5",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5",
@@ -100,6 +111,17 @@
     "first_seen_at": "2026-12-12T03:53:26+00:00"
   },
   {
+    "id": "7ca95df875c0ffa18ab1a448",
+    "title": "Easing power grid congestion",
+    "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-11T14:59:34+00:00",
+    "description": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+    "image_url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+    "first_seen_at": "2026-12-13T07:52:57+00:00"
+  },
+  {
     "id": "d762ede1cc83552880bafb40",
     "title": "Carm1ne6/jailbreak-every-ai",
     "url": "https://github.com/Carm1ne6/jailbreak-every-ai",
@@ -120,6 +142,17 @@
     "stars_at_discovery": 42,
     "description": "Archive the best open-weight AI models by hardware tier to USB SSD, home NAS, or zero-knowledge encrypted cloud storage (rclone crypt) + installable agent skill.",
     "first_seen_at": "2026-12-12T03:53:26+00:00"
+  },
+  {
+    "id": "620b1b5cd92783c4dff114ea",
+    "title": "priyankavergadia/fde-cookbook",
+    "url": "https://github.com/priyankavergadia/fde-cookbook",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-11T06:53:10+00:00",
+    "stars_at_discovery": 85,
+    "description": "How to become a top 1% Forward Deployed Engineer: 30 AI system design recipes with runnable apps (one a day, 1-30 December), plus the customer skills code won't teach you.",
+    "first_seen_at": "2026-12-13T07:52:57+00:00"
   },
   {
     "id": "f298ad4f7ea3ce8235ed6548",
@@ -841,6 +874,17 @@
     "first_seen_at": "2026-12-10T21:21:12+00:00"
   },
   {
+    "id": "a66c1182f9780ed0e404e200",
+    "title": "Accurate, robust transcription for real-world audio",
+    "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-10T17:06:40+00:00",
+    "description": null,
+    "image_url": null,
+    "first_seen_at": "2026-12-13T07:52:57+00:00"
+  },
+  {
     "id": "f2b8fd3b28cd3345ae8efe12",
     "title": "Playground is expanding to more countries and languages around the world.",
     "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion",
@@ -941,6 +985,17 @@
     "image_url": "https://images.ctfassets.net/kftzwdyauwt9/Xdmtv5tdXIocz3bPm5yfj/5edcd08c885e9947fdc6349dfeedd7a9/honoring-human-rights-defenders-social.png?w=1600&h=900&fit=fill",
     "first_seen_at": "2026-12-10T21:21:12+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "f3b98ebd5cc3efb04e7a2538",
+    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+    "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-10T13:59:25+00:00",
+    "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+    "image_url": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo",
+    "first_seen_at": "2026-12-13T07:52:57+00:00"
   },
   {
     "id": "262bf506e3e1dae9622e476f",
@@ -1618,6 +1673,17 @@
     "image_url": "https://huggingface.co/blog/assets/evaleval-eu-ai-office/thumbnail.png",
     "first_seen_at": "2026-12-10T21:21:12+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "d11d6994a3a69643d514e45e",
+    "title": "Generated-Computers/GCPU",
+    "url": "https://github.com/Generated-Computers/GCPU",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-09T23:58:25+00:00",
+    "stars_at_discovery": 91,
+    "description": "The operating system for AI agents, running entirely inside the GPU.",
+    "first_seen_at": "2026-12-13T07:52:57+00:00"
   },
   {
     "id": "26c65fc92ee7e219d044e929",
@@ -3437,6 +3503,17 @@
     "stars_at_discovery": 40,
     "description": "Let Claude watch videos: /watch a YouTube video, a Loom link or an MP4 in Claude Code (or Codex, Cursor) and get answers with timestamps. No account. Powered by Clipy.",
     "first_seen_at": "2026-12-11T10:56:59+00:00"
+  },
+  {
+    "id": "201bfd5096b6e45562181925",
+    "title": "Elfonie/TypePatchLLM",
+    "url": "https://github.com/Elfonie/TypePatchLLM",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-06T06:04:09+00:00",
+    "stars_at_discovery": 83,
+    "description": "Recover C and C++ types locally in Ghidra. Query saved structs from your coding agent over MCP. No API key needed for type recovery.",
+    "first_seen_at": "2026-12-13T07:52:57+00:00"
   },
   {
     "id": "2958d99d1164341a534cde1d",
