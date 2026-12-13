@@ -1708,6 +1708,17 @@
     "first_seen_at": "2026-12-10T05:42:00+00:00"
   },
   {
+    "id": "b2a06196a66670967040d166",
+    "title": "Sasha-xdd/llm-jailbreak-hub",
+    "url": "https://github.com/Sasha-xdd/llm-jailbreak-hub",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-09T21:57:01+00:00",
+    "stars_at_discovery": 110,
+    "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
+    "first_seen_at": "2026-12-13T23:15:22+00:00"
+  },
+  {
     "id": "15539c2ee3193b40df5005db",
     "title": "0.176.0-alpha.10.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.10.1",

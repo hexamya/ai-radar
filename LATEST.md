@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **690**
+Archive size: **691**
 
 ## Lab announcements
 
@@ -109,6 +109,8 @@ Archive size: **690**
   - The operating system for AI agents, running entirely inside the GPU.
 - 2026-12-09 · **GitHub LLM Discovery** · [fiendpelicanmarch/OllamaDesktop](<https://github.com/fiendpelicanmarch/OllamaDesktop>)
   - Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.
+- 2026-12-09 · **GitHub LLM Discovery** · [Sasha-xdd/llm-jailbreak-hub](<https://github.com/Sasha-xdd/llm-jailbreak-hub>)
+  - Probe prompt injection and social engineering, then compare model responses by technique.
 - 2026-12-09 · **GitHub LLM Discovery** · [blackurd/gemini-jailbreak](<https://github.com/blackurd/gemini-jailbreak>)
   - A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
 - 2026-12-09 · **GitHub AI Discovery** · [agent0ai/a0lite](<https://github.com/agent0ai/a0lite>)
@@ -129,8 +131,6 @@ Archive size: **690**
   - TanStack AI is a type-safe TypeScript SDK for building provider-agnostic streaming chat, agents, and multimodal applications.
 - 2026-12-09 · **GitHub LLM Discovery** · [MayorBurst81/TanStack-AI-Toolkit](<https://github.com/MayorBurst81/TanStack-AI-Toolkit>)
   - TanStack AI helps TypeScript developers build streaming chat, typed tools, agents, and multimodal experiences across AI providers.
-- 2026-12-08 · **GitHub LLM Discovery** · [superstresser/claude-jailbreak](<https://github.com/superstresser/claude-jailbreak>)
-  - A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
 
 ## Research papers (sample)
 
