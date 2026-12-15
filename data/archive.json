@@ -1,5 +1,186 @@
 [
   {
+    "id": "e3f0a91cd8bab6965941715d",
+    "title": "0.179.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-15T04:11:44+00:00",
+    "description": "Release 0.179.0-alpha.3",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "7353dca3b2c8d4f424fa1918",
+    "title": "0.178.0-alpha.5.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-15T03:50:10+00:00",
+    "description": "Release 0.178.0-alpha.5.2",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "44160f617ac5c8cede396cf6",
+    "title": "walidboulanouar/freefall",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T00:03:35+00:00",
+    "stars_at_discovery": 504,
+    "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "08137ca5f085a7837aea8c55",
+    "title": "0.178.0-alpha.5.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-14T22:20:57+00:00",
+    "description": "Release 0.178.0-alpha.5.1",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "ee3d3cae2abad45faa85693f",
+    "title": "0.179.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-14T22:13:53+00:00",
+    "description": "Release 0.179.0-alpha.2",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "227cc7531f91ba329ec0cb52",
+    "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-14T21:49:44+00:00",
+    "description": "A Blog post by IBM Research on Hugging Face",
+    "image_url": null,
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "0bc13771c62be15038b9e553",
+    "title": "v0.40.23",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-14T20:48:44+00:00",
+    "description": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "4c275b1aaf9c6c0a6c520093",
+    "title": "0.178.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-14T20:15:22+00:00",
+    "description": "Release 0.178.0-alpha.7",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "974ad9b2839a5e5f6e747d1b",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-14T20:00:00+00:00",
+    "description": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3qAK7ydYzWLqLz2V7SA735/25c75cfd76c2c2ea4ace4556296e4e97/norad-tracks-santa-2026-social.jpg?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "8d0fc907d526eb35d71b63d2",
+    "title": "v2.1.347",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-14T19:55:28+00:00",
+    "description": "What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "3f92e0b63d6e1676603dfce4",
+    "title": "rust-v0.180.0-alpha.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-14T19:24:01+00:00",
+    "description": "Release 0.180.0-alpha.1",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "db0dc8bb8f48915592025c28",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-14T18:00:00+00:00",
+    "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "07658956d3a447949aaa42a8",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-14T18:00:00+00:00",
+    "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2Mgkb9Q7cC8HCLQEnRuBu4/65a5d38010ff739865088900e33b24dc/is-insurance-the-answer-social.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "9b1e8aeb0591e5b0359533db",
+    "title": "0.178.0-alpha.6",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-14T17:41:44+00:00",
+    "description": "Release 0.178.0-alpha.6",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "062ab09e0119b326dbd6b47a",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-14T12:00:00+00:00",
+    "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5hNEV9qo2B6yt59RS3AYGq/1d0ce408f0ac9c8bab9de60362c1344b/preserving-human-understanding-social.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "a7a64ffbc61399416836e260",
+    "title": "pretty021/FaceLookup.online",
+    "url": "https://github.com/pretty021/FaceLookup.online",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T09:42:59+00:00",
+    "stars_at_discovery": 28,
+    "description": "FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
     "id": "fcaa2bff0a6e5ca68b382867",
     "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
     "url": "https://arxiv.org/abs/2612.17452",
@@ -550,6 +731,42 @@
     "first_seen_at": "2026-12-14T10:46:14+00:00"
   },
   {
+    "id": "cf43bdf1328935a67eb62f09",
+    "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+    "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "description": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/tOrPMx3iF4DzejSEW2A98/c3a4f860afa1ab3a2adb6ff846f5fd66/Ollive-AI-SEO.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "be7dd943d58146611d41c5ec",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7MwRMqOYBAQlhPCLOS5lIQ/d5a1ee8a10dfb6b4d9b6431a4312fc11/MIXI-Codex-SEO.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "5410625b4f9dcddccce55f13",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-14T00:00:00+00:00",
+    "description": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5D7ibX3F3SfydZv2nlxRtG/bfeb6bcb73c0e33a5b644601e5bb025a/CodeRabbit-Apricot-SEO.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-15T07:59:02+00:00",
+    "page_metadata_checked": true
+  },
+  {
     "id": "20912a24ce0ef2f78141a874",
     "title": "dmoliveira/scikit-learn-in-rust",
     "url": "https://github.com/dmoliveira/scikit-learn-in-rust",
@@ -603,6 +820,17 @@
     "stars_at_discovery": 77,
     "description": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
     "first_seen_at": "2026-12-14T10:46:14+00:00"
+  },
+  {
+    "id": "dd995cfd581c63c1a1ba3d8b",
+    "title": "deepfates/inky",
+    "url": "https://github.com/deepfates/inky",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-12T03:26:59+00:00",
+    "stars_at_discovery": 61,
+    "description": "Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
   },
   {
     "id": "b60e189355bbb40e5de75c69",
@@ -670,6 +898,17 @@
     "image_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
     "first_seen_at": "2026-12-12T03:53:26+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "3456da71f5f724a39af2f04c",
+    "title": "STARMEXXX/noleash",
+    "url": "https://github.com/STARMEXXX/noleash",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-11T16:56:06+00:00",
+    "stars_at_discovery": 62,
+    "description": "The strongest uncensored AI your computer can run. One-command install, works offline, lives in your Telegram and writes posts in your voice.",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
   },
   {
     "id": "c15bef7450e2c4bc4043ee24",
@@ -1616,6 +1855,17 @@
     "first_seen_at": "2026-12-10T21:21:12+00:00"
   },
   {
+    "id": "fb0a8bfe068d1ddda49d770f",
+    "title": "hg552/magpie-armor",
+    "url": "https://github.com/hg552/magpie-armor",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-10T08:32:12+00:00",
+    "stars_at_discovery": 109,
+    "description": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
     "id": "4009cd96dd72937025034d39",
     "title": "Reconstructing molecular structures with AI",
     "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
@@ -2289,6 +2539,17 @@
     "stars_at_discovery": 110,
     "description": "Probe prompt injection and social engineering, then compare model responses by technique.",
     "first_seen_at": "2026-12-13T23:15:22+00:00"
+  },
+  {
+    "id": "32dc3edd69e1358aae1c9b58",
+    "title": "Silk-Compute/silkcompute-cli",
+    "url": "https://github.com/Silk-Compute/silkcompute-cli",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-09T21:37:30+00:00",
+    "stars_at_discovery": 48,
+    "description": "Add Silk Compute's uncensored models to your coding agents: Claude Code, Codex, OpenCode, and more.",
+    "first_seen_at": "2026-12-15T07:59:02+00:00"
   },
   {
     "id": "15539c2ee3193b40df5005db",

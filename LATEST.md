@@ -2,10 +2,26 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **745**
+Archive size: **768**
 
 ## Lab announcements
 
+- 2026-12-14 · **Hugging Face** · [Programmatic Inference: Compiling Requests into Self-Verifying Programs](<https://huggingface.co/blog/ibm-research/programmatic-inference>)
+  - A Blog post by IBM Research on Hugging Face
+- 2026-12-14 · **OpenAI** · [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)
+  - Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
+- 2026-12-14 · **OpenAI** · [Meet Skydive](<https://openai.com/index/meet-skydive>)
+  - Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
+- 2026-12-14 · **OpenAI** · [Is insurance the answer?](<https://openai.com/index/is-insurance-the-answer>)
+  - Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
+- 2026-12-14 · **OpenAI** · [Preserving human understanding in the age of superintelligence](<https://openai.com/index/preserving-human-understanding>)
+  - OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.
+- 2026-12-14 · **OpenAI** · [Ollive AI keeps agents in check with the Decisions API and Codex](<https://openai.com/business/customer-stories/ollive-ai-decisions-api>)
+  - Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.
+- 2026-12-14 · **OpenAI** · [How teams across MIXI build software with Codex](<https://openai.com/business/customer-stories/mixi-codex>)
+  - MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.
+- 2026-12-14 · **OpenAI** · [At CodeRabbit, a designer turns ideas into software with Codex](<https://openai.com/business/customer-stories/coderabbit-design-production-codex>)
+  - From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.
 - 2026-12-11 · **OpenAI** · [Introducing GPT‑6.3 Astra](<https://openai.com/index/introducing-gpt-6-3-astra>)
   - We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
 - 2026-12-11 · **Google DeepMind** · [Easing power grid congestion](<https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion>)
@@ -29,25 +45,27 @@ Archive size: **745**
   - A barn in a grass field
 - 2026-12-10 · **Hugging Face** · [Training the next Olmo with Google Cloud TPUs](<https://huggingface.co/blog/allenai/google-cloud-neurips>)
   - A Blog post by Ai2 on Hugging Face
-- 2026-12-10 · **OpenAI** · [Investing in San Francisco](<https://openai.com/index/investing-in-san-francisco-housing>)
-  - OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
-- 2026-12-10 · **OpenAI** · [Honoring human rights defenders](<https://openai.com/index/honoring-human-rights-defenders>)
-  - On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
-- 2026-12-10 · **Google DeepMind** · [AlphaFold Kinome: Mapping the internal wiring of the cell](<https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell>)
-  - AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.
-- 2026-12-10 · **OpenAI** · [Additional privacy information for Australian users](<https://openai.com/policies/au-privacy-information>)
-  - Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
-- 2026-12-10 · **Hugging Face** · [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](<https://huggingface.co/blog/qvac/transcribepsy2>)
-  - A Blog post by QVAC on Hugging Face
-- 2026-12-10 · **OpenAI** · [Reconstructing molecular structures with AI](<https://openai.com/index/reconstructing-molecular-structures-with-ai>)
-  - OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
-- 2026-12-10 · **Hugging Face** · [Accelerating Color’s beta development with open models](<https://huggingface.co/blog/color-speech>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-10 · **Hugging Face** · [Phonon TTS now speaks 15 languages](<https://huggingface.co/blog/phonon-15-languages>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 
 ## Software releases
 
+- 2026-12-15 · **OpenAI Codex** · [0.179.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3>)
+  - Release 0.179.0-alpha.3
+- 2026-12-15 · **OpenAI Codex** · [0.178.0-alpha.5.2](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2>)
+  - Release 0.178.0-alpha.5.2
+- 2026-12-14 · **OpenAI Codex** · [0.178.0-alpha.5.1](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1>)
+  - Release 0.178.0-alpha.5.1
+- 2026-12-14 · **OpenAI Codex** · [0.179.0-alpha.2](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2>)
+  - Release 0.179.0-alpha.2
+- 2026-12-14 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0>)
+  - What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…
+- 2026-12-14 · **OpenAI Codex** · [0.178.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7>)
+  - Release 0.178.0-alpha.7
+- 2026-12-14 · **Anthropic Claude Code** · [v2.1.347](<https://github.com/anthropics/claude-code/releases/tag/v2.1.347>)
+  - What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level…
+- 2026-12-14 · **OpenAI Codex** · [rust-v0.180.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1>)
+  - Release 0.180.0-alpha.1
+- 2026-12-14 · **OpenAI Codex** · [0.178.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6>)
+  - Release 0.178.0-alpha.6
 - 2026-12-12 · **OpenAI Codex** · [0.177.4](<https://github.com/openai/codex/releases/tag/rust-v0.177.4>)
   - Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4
 - 2026-12-12 · **OpenAI Codex** · [rust-v0.178.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5>)
@@ -70,35 +88,25 @@ Archive size: **745**
   - Changelog Full Changelog: rust-v0.176.0...rust-v0.176.1
 - 2026-12-11 · **OpenAI Codex** · [0.178.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.3>)
   - Release 0.178.0-alpha.3
-- 2026-12-11 · **OpenAI Codex** · [0.177.0](<https://github.com/openai/codex/releases/tag/rust-v0.177.0>)
-  - New Features Search installed ChatGPT plugins with /plugins in Cloud and mention them using autocomplete. (#66558, #66567, #66589) Switch between conversations, side chats, and Command Center tasks while preserving live output and editor state. (#66555, #66565, #66586, #66599) Use numeric counts such as 3w and 2dd in Vim mode, alongside new P, X, and S bindings. (#66562, #66588) View automation review cards and task statuses in Dot conversations. (#66536) Export OpenTelemetry signals through your managed gateway using existing credentials. (#66513) Bug Fixes Ensure steering messages sent…
-- 2026-12-11 · **OpenAI Codex** · [0.178.0-alpha.2](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.2>)
-  - Release 0.178.0-alpha.2
-- 2026-12-10 · **Ollama** · [v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)](<https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2>)
-  - mlx: expire unused disk caches and clarify disk limits Expire unused disk checkpoints after 24 hours by default, configurable with OLLAMA\_KV\_CACHE\_DISK\_TTL. Clean up at startup, on model loads and unloads, and every five minutes. Stop cleanup during server shutdown. Refine the size setting to OLLAMA\_KV\_CACHE\_DISK\_SIZE and accept byte counts or human-readable units. address comments address comments address comments
-- 2026-12-10 · **Anthropic Claude Code** · [v2.1.345](<https://github.com/anthropics/claude-code/releases/tag/v2.1.345>)
-  - What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5 Added Workforce Identity (Vertex…
-- 2026-12-10 · **OpenAI Codex** · [0.176.0](<https://github.com/openai/codex/releases/tag/rust-v0.176.0>)
-  - New Features Approval requests now go directly to you by default. Automatic review remains available through approvals\_reviewer. (#66480) Search archived chats from the Agents overview, browse their history, and press R to restore them. (#65659, #66184, #66360) Paste multiple image files at once and view images in the transcript pager. (#66122, #66189) With config\_tools enabled, edit and approve proposed reasoning effort and subagent limits for the current session or save them as defaults. (#65897, #65907, #65909, #66127) Compatible terminals can reopen saved local Codex conversations when…
-- 2026-12-10 · **OpenAI Codex** · [0.178.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.1>)
-  - Release 0.178.0-alpha.1
-- 2026-12-10 · **OpenAI Codex** · [rust-v0.179.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.1>)
-  - Release 0.179.0-alpha.1
-- 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.7>)
-  - Release 0.177.0-alpha.7
-- 2026-12-10 · **OpenAI Codex** · [0.177.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.177.0-alpha.6>)
-  - Release 0.177.0-alpha.6
 
 ## Emerging GitHub projects
 
+- 2026-12-15 · **GitHub LLM Discovery** · [walidboulanouar/freefall](<https://github.com/walidboulanouar/freefall>)
+  - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- 2026-12-14 · **GitHub AI Discovery** · [pretty021/FaceLookup.online](<https://github.com/pretty021/FaceLookup.online>)
+  - FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.
 - 2026-12-13 · **GitHub AI Discovery** · [dmoliveira/scikit-learn-in-rust](<https://github.com/dmoliveira/scikit-learn-in-rust>)
   - Scikit-learn in Rust 🦀 \| A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.
 - 2026-12-12 · **GitHub LLM Discovery** · [Joker-x-dev/DeftHand](<https://github.com/Joker-x-dev/DeftHand>)
   - An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.
+- 2026-12-12 · **GitHub LLM Discovery** · [deepfates/inky](<https://github.com/deepfates/inky>)
+  - Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.
 - 2026-12-11 · **GitHub LLM Discovery** · [51bodila/awesome-chatgpt-trading](<https://github.com/51bodila/awesome-chatgpt-trading>)
   - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
 - 2026-12-11 · **GitHub AI Discovery** · [MANMAY01-bug/local-llm-chat-ui](<https://github.com/MANMAY01-bug/local-llm-chat-ui>)
   - Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.
+- 2026-12-11 · **GitHub LLM Discovery** · [STARMEXXX/noleash](<https://github.com/STARMEXXX/noleash>)
+  - The strongest uncensored AI your computer can run. One-command install, works offline, lives in your Telegram and writes posts in your voice.
 - 2026-12-11 · **GitHub LLM Discovery** · [Carm1ne6/jailbreak-every-ai](<https://github.com/Carm1ne6/jailbreak-every-ai>)
   - One command jailbreaks every AI agent on your computer: Claude Code, Codex and Antigravity. One paste does claude.ai, ChatGPT and Grok Bot. Undo is byte for byte.
 - 2026-12-11 · **GitHub LLM Discovery** · [SaschaHeyer/model-bunker](<https://github.com/SaschaHeyer/model-bunker>)
@@ -109,28 +117,20 @@ Archive size: **745**
   - Remove refusals, AI slop, or sycophancy from Claude & GPT & Gemini (currently working, but please read README) + any open weight model in one command & prompt.
 - 2026-12-10 · **GitHub LLM Discovery** · [51bodila/all-uncensored-ai](<https://github.com/51bodila/all-uncensored-ai>)
   - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+- 2026-12-10 · **GitHub LLM Discovery** · [hg552/magpie-armor](<https://github.com/hg552/magpie-armor>)
+  - Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode
 - 2026-12-09 · **GitHub LLM Discovery** · [Generated-Computers/GCPU](<https://github.com/Generated-Computers/GCPU>)
   - The operating system for AI agents, running entirely inside the GPU.
 - 2026-12-09 · **GitHub LLM Discovery** · [fiendpelicanmarch/OllamaDesktop](<https://github.com/fiendpelicanmarch/OllamaDesktop>)
   - Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.
 - 2026-12-09 · **GitHub LLM Discovery** · [Sasha-xdd/llm-jailbreak-hub](<https://github.com/Sasha-xdd/llm-jailbreak-hub>)
   - Probe prompt injection and social engineering, then compare model responses by technique.
+- 2026-12-09 · **GitHub LLM Discovery** · [Silk-Compute/silkcompute-cli](<https://github.com/Silk-Compute/silkcompute-cli>)
+  - Add Silk Compute's uncensored models to your coding agents: Claude Code, Codex, OpenCode, and more.
 - 2026-12-09 · **GitHub LLM Discovery** · [blackurd/gemini-jailbreak](<https://github.com/blackurd/gemini-jailbreak>)
   - A responsible educational guide to Gemini, the Gemini API, Google AI Studio, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
 - 2026-12-09 · **GitHub AI Discovery** · [agent0ai/a0lite](<https://github.com/agent0ai/a0lite>)
   - Agent Zero Lite - the most efficient AI agent.
-- 2026-12-09 · **GitHub LLM Discovery** · [liuhongran626/F2AX](<https://github.com/liuhongran626/F2AX>)
-  - An agent skill that turns Figma designs into editable Android XML layouts, with optional LLM matching to reuse components from your Android project.
-- 2026-12-09 · **GitHub AI Discovery** · [raingracklegive/AI-Engineering-Workshop](<https://github.com/raingracklegive/AI-Engineering-Workshop>)
-  - AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents.
-- 2026-12-09 · **GitHub AI Discovery** · [QuarkLocksmithDetect/AI-Engineering-Lab](<https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab>)
-  - AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents.
-- 2026-12-09 · **GitHub LLM Discovery** · [PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge](<https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge>)
-  - GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.
-- 2026-12-09 · **GitHub LLM Discovery** · [PentagonHunterSpike/GPT-Crawler-Knowledge](<https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge>)
-  - GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.
-- 2026-12-09 · **GitHub AI Discovery** · [PatrolNinjaVelocity/AI-SDK-App-Toolkit](<https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit>)
-  - AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents.
 
 ## Research papers (sample)
 
