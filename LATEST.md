@@ -2,12 +2,24 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **912**
+Archive size: **923**
 
 ## Lab announcements
 
+- 2026-12-16 · **Google DeepMind** · [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](<https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1>)
+  - Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.
+- 2026-12-16 · **Google DeepMind** · [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
+  - Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.
+- 2026-12-16 · **Google AI** · [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense>)
+  - Gemini Titanium logo on a metallic blue background
+- 2026-12-16 · **Hugging Face** · [Hugging Face Memo Series](<https://huggingface.co/blog/huggingface/hugging-face-memo-series-security>)
+  - A Blog post by Hugging Face on Hugging Face
 - 2026-12-16 · **OpenAI** · [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)
   - Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
+- 2026-12-16 · **OpenAI** · [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)
+  - Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
+- 2026-12-16 · **Hugging Face** · [tokenizers v1.0.0: Faster. Correct. Everywhere.](<https://huggingface.co/blog/tokenizers-v1-release>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-15 · **Google DeepMind** · [Lyria 4: Evolving music generation into co-production](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production>)
   - Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.
 - 2026-12-15 · **Hugging Face** · [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)
@@ -34,21 +46,17 @@ Archive size: **912**
   - Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
 - 2026-12-15 · **OpenAI** · [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)
   - Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
-- 2026-12-15 · **OpenAI** · [AI use is accelerating. So is the gap between companies.](<https://openai.com/index/enterprise-ai-in-2027>)
-  - Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
-- 2026-12-15 · **Hugging Face** · [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](<https://huggingface.co/blog/phonon-small>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-15 · **Hugging Face** · [Introducing Diffusers.js: local image, video and music generation in your browser](<https://huggingface.co/blog/diffusersjs>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-14 · **Hugging Face** · [Programmatic Inference: Compiling Requests into Self-Verifying Programs](<https://huggingface.co/blog/ibm-research/programmatic-inference>)
-  - A Blog post by IBM Research on Hugging Face
-- 2026-12-14 · **OpenAI** · [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](<https://openai.com/index/norad-tracks-santa-2026>)
-  - Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
-- 2026-12-14 · **OpenAI** · [Meet Skydive](<https://openai.com/index/meet-skydive>)
-  - Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.
 
 ## Software releases
 
+- 2026-12-16 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4>)
+  - What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…
+- 2026-12-16 · **Ollama** · [v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3>)
+  - api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error semantics. Add SDK replay, llama-server, parser/renderer, and fuzz coverage. Nested decoding now takes a second traversal; end-to-end testing found no TTFT, completion-time, or TPS regression. (cherry picked from commit 7ca2994) Fix tool calls rendering integer arguments as decimals JSON tool arguments such as 1 could…
+- 2026-12-16 · **Anthropic Claude Code** · [v2.1.350](<https://github.com/anthropics/claude-code/releases/tag/v2.1.350>)
+  - What's changed Bug fixes and reliability improvements
+- 2026-12-16 · **Anthropic Claude Code** · [v2.1.349](<https://github.com/anthropics/claude-code/releases/tag/v2.1.349>)
+  - What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE\_CODE\_WEB\_SEARCH\_MODEL to choose the model that runs web searches and summarizes the results Fixed…
 - 2026-12-16 · **vLLM** · [proto-v0.7.0: vllm-proto 0.7.0](<https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0>)
   - Tested against vLLM main at 1735c38 (#74864): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).
 - 2026-12-16 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2>)
@@ -81,14 +89,6 @@ Archive size: **912**
   - Release 0.178.0-alpha.7
 - 2026-12-14 · **Anthropic Claude Code** · [v2.1.347](<https://github.com/anthropics/claude-code/releases/tag/v2.1.347>)
   - What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level…
-- 2026-12-14 · **OpenAI Codex** · [rust-v0.180.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.1>)
-  - Release 0.180.0-alpha.1
-- 2026-12-14 · **OpenAI Codex** · [0.178.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.6>)
-  - Release 0.178.0-alpha.6
-- 2026-12-12 · **OpenAI Codex** · [0.177.4](<https://github.com/openai/codex/releases/tag/rust-v0.177.4>)
-  - Changelog Full Changelog: rust-v0.177.3...rust-v0.177.4
-- 2026-12-12 · **OpenAI Codex** · [rust-v0.178.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5>)
-  - Release 0.178.0-alpha.5
 
 ## Emerging GitHub projects
 
@@ -96,6 +96,8 @@ Archive size: **912**
   - A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.
 - 2026-12-15 · **GitHub LLM Discovery** · [UniteDolphinDart/ai-youtube-shorts-generator](<https://github.com/UniteDolphinDart/ai-youtube-shorts-generator>)
   - AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content creators and social media marketers use it to repurpose podcasts, highlight key moments, and scale vertical video publishing efficiently.
+- 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/glide](<https://github.com/kendrekaran/glide>)
+  - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
 - 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/freefall](<https://github.com/kendrekaran/freefall>)
   - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
 - 2026-12-15 · **GitHub LLM Discovery** · [Abhishek764/opensky](<https://github.com/Abhishek764/opensky>)
@@ -130,8 +132,6 @@ Archive size: **912**
   - query: open source analytics agent
 - 2026-12-11 · **GitHub AI Discovery** · [MANMAY01-bug/local-llm-chat-ui](<https://github.com/MANMAY01-bug/local-llm-chat-ui>)
   - Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.
-- 2026-12-11 · **GitHub LLM Discovery** · [STARMEXXX/noleash](<https://github.com/STARMEXXX/noleash>)
-  - The strongest uncensored AI your computer can run. One-command install, works offline, lives in your Telegram and writes posts in your voice.
 
 ## Research papers (sample)
 

@@ -1,5 +1,96 @@
 [
   {
+    "id": "44308d3a7209351ddfdb9c53",
+    "title": "v0.40.23",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-16T22:07:27+00:00",
+    "description": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-16T22:21:07+00:00"
+  },
+  {
+    "id": "426d0015ac9915237d670771",
+    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-16T20:03:38+00:00",
+    "description": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+    "first_seen_at": "2026-12-16T22:21:07+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "cbbcda11c76e8501c9d878b5",
+    "title": "v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-16T19:56:31+00:00",
+    "description": "api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error semantics. Add SDK replay, llama-server, parser/renderer, and fuzz coverage. Nested decoding now takes a second traversal; end-to-end testing found no TTFT, completion-time, or TPS regression. (cherry picked from commit 7ca2994) Fix tool calls rendering integer arguments as decimals JSON tool arguments such as 1 could…",
+    "image_url": "https://avatars.githubusercontent.com/u/4033016?s=60&v=4",
+    "first_seen_at": "2026-12-16T22:21:07+00:00"
+  },
+  {
+    "id": "6992a219ca332afb7fba56c1",
+    "title": "v2.1.350",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.350",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-16T19:45:09+00:00",
+    "description": "What's changed Bug fixes and reliability improvements",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-16T22:21:07+00:00"
+  },
+  {
+    "id": "a1e774bd9fee4b3c33515a10",
+    "title": "v2.1.349",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-16T18:15:07+00:00",
+    "description": "What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE_CODE_WEB_SEARCH_MODEL to choose the model that runs web searches and summarizes the results Fixed…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-16T22:21:07+00:00"
+  },
+  {
+    "id": "4cebee8e00bfdb0d777c3d23",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-16T16:00:35+00:00",
+    "description": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+    "first_seen_at": "2026-12-16T22:21:07+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "624afa75f327c5f9ad8d2e78",
+    "title": "Advancing frontier cyber defense with Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-16T16:00:00+00:00",
+    "description": "Gemini Titanium logo on a metallic blue background",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
+    "first_seen_at": "2026-12-16T22:21:07+00:00"
+  },
+  {
+    "id": "b274f631b75044d1dbb70e34",
+    "title": "Hugging Face Memo Series",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-16T12:20:44+00:00",
+    "description": "A Blog post by Hugging Face on Hugging Face",
+    "image_url": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
+    "first_seen_at": "2026-12-16T22:21:07+00:00",
+    "page_metadata_checked": true
+  },
+  {
     "id": "a373acac624b945f3de5b31e",
     "title": "proto-v0.7.0: vllm-proto 0.7.0",
     "url": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
@@ -617,6 +708,30 @@
     "page_metadata_checked": true
   },
   {
+    "id": "620dd4cd8a62a45fc0100628",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "description": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-16T22:21:07+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "21f8014500f758da61894386",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-16T00:00:00+00:00",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image_url": null,
+    "first_seen_at": "2026-12-16T22:21:07+00:00",
+    "page_metadata_checked": true
+  },
+  {
     "id": "fa39273003ea4568c69db371",
     "title": "TianyuCodings/NanoSkydive",
     "url": "https://github.com/TianyuCodings/NanoSkydive",
@@ -822,6 +937,17 @@
     "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1ZxLeBjivfDXeYCjecRiM5/97480570d4b4c9a6afa77ecb7b76e762/meesho-vellum-seo-layout-proof.png?w=1600&h=900&fit=fill",
     "first_seen_at": "2026-12-16T03:26:51+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "becde594f640db5335a1ddba",
+    "title": "kendrekaran/glide",
+    "url": "https://github.com/kendrekaran/glide",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T07:32:54+00:00",
+    "stars_at_discovery": 69,
+    "description": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+    "first_seen_at": "2026-12-16T22:21:07+00:00"
   },
   {
     "id": "2f77ec7d1177bca1355209f6",
