@@ -1,5 +1,39 @@
 [
   {
+    "id": "fdbc306787800d20483975eb",
+    "title": "0.179.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-17T22:54:28+00:00",
+    "description": "New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. (#67780, #67667) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) Expand individual commands within grouped transcript entries. (#68270) Autocomplete MCP server names when using /mcp login.…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-17T23:07:59+00:00"
+  },
+  {
+    "id": "2a314de7e8671607f3d5be0a",
+    "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-17T22:51:03+00:00",
+    "description": "A Blog post by NVIDIA on Hugging Face",
+    "image_url": "https://cdn-uploads.huggingface.co/production/uploads/6675fe702b487c2e01abd27d/noq1nh9ezP-i4qwnpkt2u.png",
+    "first_seen_at": "2026-12-17T23:07:59+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "fceabfe70e34b6329aeb34d0",
+    "title": "v0.40.24",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-17T22:05:01+00:00",
+    "description": "What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597 mlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606 llama.cpp: version bump b13396 by @dhiltgen in #20602 build: update Go toolchain and dependencies by…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-17T23:07:59+00:00"
+  },
+  {
     "id": "e9702929cb1d730afd8f1478",
     "title": "0.179.0-alpha.5.2",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2",

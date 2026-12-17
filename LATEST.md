@@ -2,10 +2,12 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **995**
+Archive size: **998**
 
 ## Lab announcements
 
+- 2026-12-17 · **Hugging Face** · [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](<https://huggingface.co/blog/nvidia/nemotron-decide-handoff>)
+  - A Blog post by NVIDIA on Hugging Face
 - 2026-12-17 · **Hugging Face** · [Adding segmentation and text-free pointing to vLLM for Molmo 3](<https://huggingface.co/blog/allenai/molmo3-vllm>)
   - A Blog post by Ai2 on Hugging Face
 - 2026-12-17 · **Hugging Face** · [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](<https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2>)
@@ -44,11 +46,13 @@ Archive size: **995**
   - A Blog post by NVIDIA on Hugging Face
 - 2026-12-15 · **OpenAI** · [Dynamic Weird Machine Programming](<https://openai.com/index/dynamic-weird-machine-programming>)
   - OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
-- 2026-12-15 · **Google AI** · [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview>)
-  - a video showing the flow launch film
 
 ## Software releases
 
+- 2026-12-17 · **OpenAI Codex** · [0.179.0](<https://github.com/openai/codex/releases/tag/rust-v0.179.0>)
+  - New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. (#67780, #67667) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) Expand individual commands within grouped transcript entries. (#68270) Autocomplete MCP server names when using /mcp login.…
+- 2026-12-17 · **Ollama** · [v0.40.24](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0>)
+  - What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597 mlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606 llama.cpp: version bump b13396 by @dhiltgen in #20602 build: update Go toolchain and dependencies by…
 - 2026-12-17 · **OpenAI Codex** · [0.179.0-alpha.5.2](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2>)
   - Release 0.179.0-alpha.5.2
 - 2026-12-17 · **Anthropic Claude Code** · [v2.1.352](<https://github.com/anthropics/claude-code/releases/tag/v2.1.352>)
@@ -85,10 +89,6 @@ Archive size: **995**
   - What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+\] opens the link under it Added CLAUDE\_CODE\_RESTORE\_CONFIG\_FROM\_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting Added a warning on stderr when claude -p continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows,…
 - 2026-12-15 · **OpenAI Codex** · [0.179.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4>)
   - Release 0.179.0-alpha.4
-- 2026-12-15 · **vLLM** · [v0.36.0rc0](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0>)
-  - \[Bugfix\]\[Rust Frontend\] Keep a token-ID prompt that ends mid-characte…
-- 2026-12-15 · **OpenAI Codex** · [0.179.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3>)
-  - Release 0.179.0-alpha.3
 
 ## Emerging GitHub projects
 
