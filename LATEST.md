@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **923**
+Archive size: **930**
 
 ## Lab announcements
 
@@ -49,6 +49,12 @@ Archive size: **923**
 
 ## Software releases
 
+- 2026-12-17 · **OpenAI Codex** · [0.179.0-alpha.5.1](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1>)
+  - Release 0.179.0-alpha.5.1
+- 2026-12-17 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23>)
+  - Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision "Our checkout is down." --ask "Is this urgent?" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. ollama run clef-2…
+- 2026-12-16 · **Anthropic Claude Code** · [v2.1.351](<https://github.com/anthropics/claude-code/releases/tag/v2.1.351>)
+  - What's changed Bug fixes and reliability improvements
 - 2026-12-16 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4>)
   - What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…
 - 2026-12-16 · **Ollama** · [v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3>)
@@ -83,15 +89,11 @@ Archive size: **923**
   - Release 0.178.0-alpha.5.1
 - 2026-12-14 · **OpenAI Codex** · [0.179.0-alpha.2](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2>)
   - Release 0.179.0-alpha.2
-- 2026-12-14 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0>)
-  - What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…
-- 2026-12-14 · **OpenAI Codex** · [0.178.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.7>)
-  - Release 0.178.0-alpha.7
-- 2026-12-14 · **Anthropic Claude Code** · [v2.1.347](<https://github.com/anthropics/claude-code/releases/tag/v2.1.347>)
-  - What's changed Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always allow it or ctrl+x o to allow it once Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling out) Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level…
 
 ## Emerging GitHub projects
 
+- 2026-12-16 · **GitHub LLM Discovery** · [yanstd888/awesome-free-ai](<https://github.com/yanstd888/awesome-free-ai>)
+  - Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.
 - 2026-12-15 · **GitHub LLM Discovery** · [TianyuCodings/NanoSkydive](<https://github.com/TianyuCodings/NanoSkydive>)
   - A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.
 - 2026-12-15 · **GitHub LLM Discovery** · [UniteDolphinDart/ai-youtube-shorts-generator](<https://github.com/UniteDolphinDart/ai-youtube-shorts-generator>)
@@ -108,6 +110,8 @@ Archive size: **923**
   - FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.
 - 2026-12-14 · **GitHub LLM Discovery** · [itsthecsguy/loopy](<https://github.com/itsthecsguy/loopy>)
   - Self-hosted LLM inference engine in Rust, CUDA, and Metal
+- 2026-12-13 · **GitHub AI Discovery** · [galinabell/world-machine](<https://github.com/galinabell/world-machine>)
+  - World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.
 - 2026-12-13 · **GitHub LLM Discovery** · [jian935/wb-token-attributor](<https://github.com/jian935/wb-token-attributor>)
   - 把一次任务的 token 花费拆成固定注入税、上下文携带与输出三层，定位插件、记忆与上下文水位各占多少，给出可复算的整改方案。
 - 2026-12-13 · **GitHub LLM Discovery** · [off-grid-ai/qwen4-phone](<https://github.com/off-grid-ai/qwen4-phone>)
@@ -128,10 +132,6 @@ Archive size: **923**
   - Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.
 - 2026-12-11 · **GitHub LLM Discovery** · [51bodila/awesome-chatgpt-trading](<https://github.com/51bodila/awesome-chatgpt-trading>)
   - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
-- 2026-12-11 · **GitHub LLM Discovery** · [stackblitz/query-new](<https://github.com/stackblitz/query-new>)
-  - query: open source analytics agent
-- 2026-12-11 · **GitHub AI Discovery** · [MANMAY01-bug/local-llm-chat-ui](<https://github.com/MANMAY01-bug/local-llm-chat-ui>)
-  - Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install, no cloud, no API keys.
 
 ## Research papers (sample)
 

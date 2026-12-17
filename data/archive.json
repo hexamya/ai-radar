@@ -1,5 +1,38 @@
 [
   {
+    "id": "9c8ba07d03f0283a4a1f6c70",
+    "title": "0.179.0-alpha.5.1",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-17T02:10:05+00:00",
+    "description": "Release 0.179.0-alpha.5.1",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-17T02:33:35+00:00"
+  },
+  {
+    "id": "d43fb9f901ee73c09ce899d5",
+    "title": "v0.40.23",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-17T01:05:10+00:00",
+    "description": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. ollama run clef-2…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-17T02:33:35+00:00"
+  },
+  {
+    "id": "5ead5662b18e297ff0ad1108",
+    "title": "v2.1.351",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.351",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-16T23:15:14+00:00",
+    "description": "What's changed Bug fixes and reliability improvements",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-17T02:33:35+00:00"
+  },
+  {
     "id": "44308d3a7209351ddfdb9c53",
     "title": "v0.40.23",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
@@ -89,6 +122,17 @@
     "image_url": "https://cdn-uploads.huggingface.co/production/uploads/69e4f82040d9346df5107200/n5Q0fFQLJjq-wA6Sfpd6g.png",
     "first_seen_at": "2026-12-16T22:21:07+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "a6d15351f13a5e3dc15deb50",
+    "title": "yanstd888/awesome-free-ai",
+    "url": "https://github.com/yanstd888/awesome-free-ai",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-16T08:07:48+00:00",
+    "stars_at_discovery": 34,
+    "description": "Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.",
+    "first_seen_at": "2026-12-17T02:33:35+00:00"
   },
   {
     "id": "a373acac624b945f3de5b31e",
@@ -2347,6 +2391,17 @@
     "page_metadata_checked": true
   },
   {
+    "id": "9710361a7a428d46fc7aae7d",
+    "title": "galinabell/world-machine",
+    "url": "https://github.com/galinabell/world-machine",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-13T14:28:50+00:00",
+    "stars_at_discovery": 165,
+    "description": "World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.",
+    "first_seen_at": "2026-12-17T02:33:35+00:00"
+  },
+  {
     "id": "65c9e3dfca6202740fe8b53d",
     "title": "jian935/wb-token-attributor",
     "url": "https://github.com/jian935/wb-token-attributor",
@@ -2566,6 +2621,17 @@
     "stars_at_discovery": 62,
     "description": "The strongest uncensored AI your computer can run. One-command install, works offline, lives in your Telegram and writes posts in your voice.",
     "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "b9b2d52622c45e23c60a5376",
+    "title": "0xCodez/all-uncensored-ai",
+    "url": "https://github.com/0xCodez/all-uncensored-ai",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-11T16:49:43+00:00",
+    "stars_at_discovery": 29,
+    "description": "Your own uncensored AI on your computer or phone. Free, offline, private. One command picks, installs and tunes the best model for your hardware.",
+    "first_seen_at": "2026-12-17T02:33:35+00:00"
   },
   {
     "id": "c15bef7450e2c4bc4043ee24",
@@ -3317,6 +3383,17 @@
     "description": "What's changed Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5 Added Workforce Identity (Vertex…",
     "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
     "first_seen_at": "2026-12-11T10:56:59+00:00"
+  },
+  {
+    "id": "c7da9ffd038f8b416081590b",
+    "title": "melih-unsal/nightskill",
+    "url": "https://github.com/melih-unsal/nightskill",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-10T21:18:06+00:00",
+    "stars_at_discovery": 27,
+    "description": "Open-source agent that learns any desktop or web app overnight. It explores the app through accessibility APIs with a vision fallback, then writes SKILL.md files and MCP servers your agents can use.",
+    "first_seen_at": "2026-12-17T02:33:35+00:00"
   },
   {
     "id": "1d918bbd73bac4d2ecae34ee",
