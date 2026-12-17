@@ -2,14 +2,28 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **985**
+Archive size: **995**
 
 ## Lab announcements
 
+- 2026-12-17 · **Hugging Face** · [Adding segmentation and text-free pointing to vLLM for Molmo 3](<https://huggingface.co/blog/allenai/molmo3-vllm>)
+  - A Blog post by Ai2 on Hugging Face
+- 2026-12-17 · **Hugging Face** · [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](<https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2>)
+  - A Blog post by IBM Granite on Hugging Face
+- 2026-12-17 · **OpenAI** · [Global post-election report](<https://openai.com/index/global-post-election-report>)
+  - OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
+- 2026-12-17 · **Google AI** · [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app>)
+  - The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.
+- 2026-12-17 · **Google AI** · [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed>)
+  - EmbeddingGemma for Biomedicine
 - 2026-12-17 · **Google AI** · [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026>)
   - Scrolling collage of various artistic works
 - 2026-12-17 · **OpenAI** · [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)
   - Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
+- 2026-12-17 · **Hugging Face** · [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](<https://huggingface.co/blog/mapping-evaluation-ecosystem>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- 2026-12-17 · **Hugging Face** · [SmolSwarm: learning to collaborate through self-distillation](<https://huggingface.co/blog/smolswarm>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-16 · **Google DeepMind** · [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](<https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1>)
   - Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.
 - 2026-12-16 · **Google DeepMind** · [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
@@ -32,23 +46,15 @@ Archive size: **985**
   - OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
 - 2026-12-15 · **Google AI** · [A more helpful creative agent in Google Flow](<https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview>)
   - a video showing the flow launch film
-- 2026-12-15 · **OpenAI** · [The judgement bubble](<https://openai.com/index/the-judgement-bubble>)
-  - Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
-- 2026-12-15 · **Google DeepMind** · [How Gemini 4 is helping scientists accelerate their research](<https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research>)
-  - See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.
-- 2026-12-15 · **Google AI** · [How Gemini 4 is helping scientists accelerate their research](<https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science>)
-  - Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.
-- 2026-12-15 · **Hugging Face** · [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](<https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm>)
-  - A Blog post by Multiverse Computing on Hugging Face
-- 2026-12-15 · **Hugging Face** · [Building Robust and Domain-Adapted Tabular Foundation Models](<https://huggingface.co/blog/ibm-research/rad-tfm>)
-  - A Blog post by IBM Research on Hugging Face
-- 2026-12-15 · **Google AI** · [How scientists really use AI, according to new data](<https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026>)
-  - Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”
-- 2026-12-15 · **Google AI** · [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026>)
-  - Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
 
 ## Software releases
 
+- 2026-12-17 · **OpenAI Codex** · [0.179.0-alpha.5.2](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2>)
+  - Release 0.179.0-alpha.5.2
+- 2026-12-17 · **Anthropic Claude Code** · [v2.1.352](<https://github.com/anthropics/claude-code/releases/tag/v2.1.352>)
+  - What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp\_\_github\_\_create\_pull\_request(repo:acme\*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options Added tabs to /diff for your session's repositories, such as one added with…
+- 2026-12-17 · **OpenAI Codex** · [rust-v0.180.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3>)
+  - Release 0.180.0-alpha.3
 - 2026-12-17 · **OpenAI Codex** · [0.179.0-alpha.5.1](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1>)
   - Release 0.179.0-alpha.5.1
 - 2026-12-17 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23>)
@@ -83,12 +89,6 @@ Archive size: **985**
   - \[Bugfix\]\[Rust Frontend\] Keep a token-ID prompt that ends mid-characte…
 - 2026-12-15 · **OpenAI Codex** · [0.179.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.3>)
   - Release 0.179.0-alpha.3
-- 2026-12-15 · **OpenAI Codex** · [0.178.0-alpha.5.2](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.2>)
-  - Release 0.178.0-alpha.5.2
-- 2026-12-14 · **OpenAI Codex** · [0.178.0-alpha.5.1](<https://github.com/openai/codex/releases/tag/rust-v0.178.0-alpha.5.1>)
-  - Release 0.178.0-alpha.5.1
-- 2026-12-14 · **OpenAI Codex** · [0.179.0-alpha.2](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.2>)
-  - Release 0.179.0-alpha.2
 
 ## Emerging GitHub projects
 
