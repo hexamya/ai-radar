@@ -1,5 +1,16 @@
 [
   {
+    "id": "9c77a1b5e0b6291529fcce0b",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-17T14:00:00+00:00",
+    "description": "Scrolling collage of various artistic works",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+    "first_seen_at": "2026-12-17T15:24:33+00:00"
+  },
+  {
     "id": "febb3a946964fb5bbde5fbc8",
     "title": "Generative vs. Embedding-Based Emotion Recognition in Dialogue: The Role of Symbolic Multimodal Cues",
     "url": "https://arxiv.org/abs/2612.25920",
@@ -570,6 +581,18 @@
     "description": "Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision \"Our checkout is down.\" --ask \"Is this urgent?\" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. ollama run clef-2…",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-17T02:33:35+00:00"
+  },
+  {
+    "id": "a9e79e8ade0e86345d99eb78",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-17T00:00:00+00:00",
+    "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-17T15:24:33+00:00",
+    "page_metadata_checked": true
   },
   {
     "id": "5ead5662b18e297ff0ad1108",
@@ -1357,6 +1380,17 @@
     "stars_at_discovery": 47,
     "description": "AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content creators and social media marketers use it to repurpose podcasts, highlight key moments, and scale vertical video publishing efficiently.",
     "first_seen_at": "2026-12-16T14:41:33+00:00"
+  },
+  {
+    "id": "ff5aaf75c192139c4e02edd4",
+    "title": "NitpickCode/Nitpick",
+    "url": "https://github.com/NitpickCode/Nitpick",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T20:23:40+00:00",
+    "stars_at_discovery": 34,
+    "description": "Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.",
+    "first_seen_at": "2026-12-17T15:24:33+00:00"
   },
   {
     "id": "41881323f9c1307816eed378",
@@ -2321,6 +2355,17 @@
     "first_seen_at": "2026-12-15T07:59:02+00:00"
   },
   {
+    "id": "9dcabe1af8f92ce6a265da0d",
+    "title": "NHTanvir/awesome-ai-dev-tools",
+    "url": "https://github.com/NHTanvir/awesome-ai-dev-tools",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T13:19:28+00:00",
+    "stars_at_discovery": 43,
+    "description": "awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data",
+    "first_seen_at": "2026-12-17T15:24:33+00:00"
+  },
+  {
     "id": "062ab09e0119b326dbd6b47a",
     "title": "Preserving human understanding in the age of superintelligence",
     "url": "https://openai.com/index/preserving-human-understanding",
@@ -3038,6 +3083,17 @@
     "description": "Release 0.178.0-alpha.4",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-12T19:00:07+00:00"
+  },
+  {
+    "id": "a46459441fe61ade288e8585",
+    "title": "Wyh-4/secretgator",
+    "url": "https://github.com/Wyh-4/secretgator",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-12T11:31:22+00:00",
+    "stars_at_discovery": 34,
+    "description": "Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).",
+    "first_seen_at": "2026-12-17T15:24:33+00:00"
   },
   {
     "id": "2a8533e33aecd729c3a1dcbf",

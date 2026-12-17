@@ -2,10 +2,14 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **980**
+Archive size: **985**
 
 ## Lab announcements
 
+- 2026-12-17 · **Google AI** · [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026>)
+  - Scrolling collage of various artistic works
+- 2026-12-17 · **OpenAI** · [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)
+  - Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
 - 2026-12-16 · **Google DeepMind** · [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](<https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1>)
   - Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.
 - 2026-12-16 · **Google DeepMind** · [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
@@ -42,10 +46,6 @@ Archive size: **980**
   - Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”
 - 2026-12-15 · **Google AI** · [3 things we learned from 60 million AI interactions](<https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026>)
   - Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
-- 2026-12-15 · **Google DeepMind** · [Gemini Decision 2: A frontier decision model](<https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model>)
-  - Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
-- 2026-12-15 · **OpenAI** · [How Meesho lets AI clear low-risk pull requests](<https://openai.com/business/customer-stories/meesho-code-review-codex>)
-  - Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
 
 ## Software releases
 
@@ -98,6 +98,8 @@ Archive size: **980**
   - A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.
 - 2026-12-15 · **GitHub LLM Discovery** · [UniteDolphinDart/ai-youtube-shorts-generator](<https://github.com/UniteDolphinDart/ai-youtube-shorts-generator>)
   - AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content creators and social media marketers use it to repurpose podcasts, highlight key moments, and scale vertical video publishing efficiently.
+- 2026-12-15 · **GitHub LLM Discovery** · [NitpickCode/Nitpick](<https://github.com/NitpickCode/Nitpick>)
+  - Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.
 - 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/glide](<https://github.com/kendrekaran/glide>)
   - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
 - 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/freefall](<https://github.com/kendrekaran/freefall>)
@@ -106,6 +108,8 @@ Archive size: **980**
   - Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.
 - 2026-12-15 · **GitHub LLM Discovery** · [walidboulanouar/freefall](<https://github.com/walidboulanouar/freefall>)
   - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- 2026-12-14 · **GitHub LLM Discovery** · [NHTanvir/awesome-ai-dev-tools](<https://github.com/NHTanvir/awesome-ai-dev-tools>)
+  - awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data
 - 2026-12-14 · **GitHub AI Discovery** · [pretty021/FaceLookup.online](<https://github.com/pretty021/FaceLookup.online>)
   - FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.
 - 2026-12-14 · **GitHub LLM Discovery** · [itsthecsguy/loopy](<https://github.com/itsthecsguy/loopy>)
@@ -122,16 +126,12 @@ Archive size: **980**
   - Evidence verification for AI agents. Check claims, citations, and final reports against original data. Local-first, deterministic, and model-independent.
 - 2026-12-12 · **GitHub LLM Discovery** · [zach0028/oxil](<https://github.com/zach0028/oxil>)
   - Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.
+- 2026-12-12 · **GitHub LLM Discovery** · [Wyh-4/secretgator](<https://github.com/Wyh-4/secretgator>)
+  - Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).
 - 2026-12-12 · **GitHub LLM Discovery** · [nostrface/nostrface](<https://github.com/nostrface/nostrface>)
   - Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2
 - 2026-12-12 · **GitHub LLM Discovery** · [Mengv0320/muse-hub](<https://github.com/Mengv0320/muse-hub>)
   - Self-hosted, multi-agent workspace for a team of AI agents: group chat, shared task board, live VM takeover, native SOUL files. Built on Meta Muse.
-- 2026-12-12 · **GitHub LLM Discovery** · [Joker-x-dev/DeftHand](<https://github.com/Joker-x-dev/DeftHand>)
-  - An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.
-- 2026-12-12 · **GitHub LLM Discovery** · [deepfates/inky](<https://github.com/deepfates/inky>)
-  - Write with a base model, not a chatbot. A fast, local branching writer for Apple Silicon built for Thinking Machines' Inkling-2-Mini-Base.
-- 2026-12-11 · **GitHub LLM Discovery** · [51bodila/awesome-chatgpt-trading](<https://github.com/51bodila/awesome-chatgpt-trading>)
-  - Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
 
 ## Research papers (sample)
 
