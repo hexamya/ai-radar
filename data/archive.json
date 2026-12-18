@@ -1,5 +1,38 @@
 [
   {
+    "id": "4603ecd0bfff99931944d62c",
+    "title": "v0.40.24-rc2",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-18T01:35:11+00:00",
+    "description": "llama.cpp: version bump b13448 (#20648)",
+    "image_url": "https://avatars.githubusercontent.com/u/4033016?s=60&v=4",
+    "first_seen_at": "2026-12-18T02:09:45+00:00"
+  },
+  {
+    "id": "069dde50819744c0a6f0260f",
+    "title": "v0.40.24",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-18T01:20:09+00:00",
+    "description": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-18T02:09:45+00:00"
+  },
+  {
+    "id": "9acf4336e462fd990ba98104",
+    "title": "rust-v0.180.0-alpha.4",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-18T01:19:48+00:00",
+    "description": "Release 0.180.0-alpha.4",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
+    "first_seen_at": "2026-12-18T02:09:45+00:00"
+  },
+  {
     "id": "fdbc306787800d20483975eb",
     "title": "0.179.0",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.179.0",
@@ -2413,6 +2446,17 @@
     "page_metadata_checked": true
   },
   {
+    "id": "481ae8462127e8ae8210f8c5",
+    "title": "Rikinshah787/open-skydive",
+    "url": "https://github.com/Rikinshah787/open-skydive",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T21:10:35+00:00",
+    "stars_at_discovery": 33,
+    "description": "🪂 Talk to your computer now using your phone and watch it work. Open-source, real-time computer-use agent for macOS in Rust: live voice + screen video to Gemini Live / OpenAI Realtime, 42 ms on-device reflexes, any model (Ollama, OpenAI, Claude, Hermes, Qwen-VL), skills and MCP. An experimental open-source alternative to OpenAI Skydive for macOS.",
+    "first_seen_at": "2026-12-18T02:09:45+00:00"
+  },
+  {
     "id": "0bc13771c62be15038b9e553",
     "title": "v0.40.23",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
@@ -2536,6 +2580,17 @@
     "stars_at_discovery": 28,
     "description": "FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.",
     "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "abfd4c18e9ff09f18dea8037",
+    "title": "bytedance/Invariant-kernel",
+    "url": "https://github.com/bytedance/Invariant-kernel",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T06:34:28+00:00",
+    "stars_at_discovery": 28,
+    "description": "Fast and bitwise-consistent kernels for LLM reinforcement learning, training, and inference",
+    "first_seen_at": "2026-12-18T02:09:45+00:00"
   },
   {
     "id": "fcaa2bff0a6e5ca68b382867",
@@ -3221,6 +3276,17 @@
     "description": "Release 0.178.0-alpha.5",
     "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
     "first_seen_at": "2026-12-12T19:00:07+00:00"
+  },
+  {
+    "id": "e4d3e908d9aadf5e74b3be9c",
+    "title": "STARMEXXX/rip-gpt-6.3-astra",
+    "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-12T17:50:50+00:00",
+    "stars_at_discovery": 27,
+    "description": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.",
+    "first_seen_at": "2026-12-18T02:09:45+00:00"
   },
   {
     "id": "e3b26e5322bd2d5c0417106d",

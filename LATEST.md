@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **998**
+Archive size: **1004**
 
 ## Lab announcements
 
@@ -49,6 +49,12 @@ Archive size: **998**
 
 ## Software releases
 
+- 2026-12-18 · **Ollama** · [v0.40.24-rc2](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2>)
+  - llama.cpp: version bump b13448 (#20648)
+- 2026-12-18 · **Ollama** · [v0.40.24](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1>)
+  - MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen…
+- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4>)
+  - Release 0.180.0-alpha.4
 - 2026-12-17 · **OpenAI Codex** · [0.179.0](<https://github.com/openai/codex/releases/tag/rust-v0.179.0>)
   - New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. (#67780, #67667) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) Expand individual commands within grouped transcript entries. (#68270) Autocomplete MCP server names when using /mcp login.…
 - 2026-12-17 · **Ollama** · [v0.40.24](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0>)
@@ -83,12 +89,6 @@ Archive size: **998**
   - Release 0.180.0-alpha.2
 - 2026-12-16 · **OpenAI Codex** · [0.179.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5>)
   - Release 0.179.0-alpha.5
-- 2026-12-15 · **OpenAI Codex** · [0.178.0](<https://github.com/openai/codex/releases/tag/rust-v0.178.0>)
-  - New Features New chats default to GPT-6.3 Astra for eligible consumer and business accounts with no model configured. Choose Try in this thread to switch without changing your saved default. (#67276, #67370, #67380) In supported chats, run /goal on its own, then send your task. Use /persistent to toggle Persistent mode and Tab to steer the current turn, even while it sleeps. (#67312, #67313, #67314, #67315) Windows users can now open Cloud chats through the experimental /agents integration. In Cloud chats, type $ to choose uploaded skills, built-in ChatGPT skills, or skills from installed…
-- 2026-12-15 · **Anthropic Claude Code** · [v2.1.348](<https://github.com/anthropics/claude-code/releases/tag/v2.1.348>)
-  - What's changed Added attachments to the input of UserPromptSubmit hooks: the images and documents sent with the prompt, with a file path for each image Added keys to select text and open links in fullscreen mode: Shift+Left at an empty prompt shows a cursor to select from, and Ctrl+\] opens the link under it Added CLAUDE\_CODE\_RESTORE\_CONFIG\_FROM\_BACKUP: with it set, claude -p restores a damaged ~/.claude.json from its newest good backup instead of exiting Added a warning on stderr when claude -p continues although a managed hook couldn't run, timed out or returned invalid JSON (on Windows,…
-- 2026-12-15 · **OpenAI Codex** · [0.179.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.4>)
-  - Release 0.179.0-alpha.4
 
 ## Emerging GitHub projects
 
@@ -108,10 +108,14 @@ Archive size: **998**
   - Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.
 - 2026-12-15 · **GitHub LLM Discovery** · [walidboulanouar/freefall](<https://github.com/walidboulanouar/freefall>)
   - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- 2026-12-14 · **GitHub LLM Discovery** · [Rikinshah787/open-skydive](<https://github.com/Rikinshah787/open-skydive>)
+  - 🪂 Talk to your computer now using your phone and watch it work. Open-source, real-time computer-use agent for macOS in Rust: live voice + screen video to Gemini Live / OpenAI Realtime, 42 ms on-device reflexes, any model (Ollama, OpenAI, Claude, Hermes, Qwen-VL), skills and MCP. An experimental open-source alternative to OpenAI Skydive for macOS.
 - 2026-12-14 · **GitHub LLM Discovery** · [NHTanvir/awesome-ai-dev-tools](<https://github.com/NHTanvir/awesome-ai-dev-tools>)
   - awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data
 - 2026-12-14 · **GitHub AI Discovery** · [pretty021/FaceLookup.online](<https://github.com/pretty021/FaceLookup.online>)
   - FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.
+- 2026-12-14 · **GitHub LLM Discovery** · [bytedance/Invariant-kernel](<https://github.com/bytedance/Invariant-kernel>)
+  - Fast and bitwise-consistent kernels for LLM reinforcement learning, training, and inference
 - 2026-12-14 · **GitHub LLM Discovery** · [itsthecsguy/loopy](<https://github.com/itsthecsguy/loopy>)
   - Self-hosted LLM inference engine in Rust, CUDA, and Metal
 - 2026-12-13 · **GitHub AI Discovery** · [galinabell/world-machine](<https://github.com/galinabell/world-machine>)
@@ -126,12 +130,8 @@ Archive size: **998**
   - Evidence verification for AI agents. Check claims, citations, and final reports against original data. Local-first, deterministic, and model-independent.
 - 2026-12-12 · **GitHub LLM Discovery** · [zach0028/oxil](<https://github.com/zach0028/oxil>)
   - Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.
-- 2026-12-12 · **GitHub LLM Discovery** · [Wyh-4/secretgator](<https://github.com/Wyh-4/secretgator>)
-  - Feed the gator, not the cloud. Local-first redaction for logs and configs before they reach an LLM (offline regex + soft privacy, stable placeholders, BYOK streaming analysis).
-- 2026-12-12 · **GitHub LLM Discovery** · [nostrface/nostrface](<https://github.com/nostrface/nostrface>)
-  - Uncensorable open-weight AI model & dataset archive on Nostr + BitTorrent v1+v2
-- 2026-12-12 · **GitHub LLM Discovery** · [Mengv0320/muse-hub](<https://github.com/Mengv0320/muse-hub>)
-  - Self-hosted, multi-agent workspace for a team of AI agents: group chat, shared task board, live VM takeover, native SOUL files. Built on Meta Muse.
+- 2026-12-12 · **GitHub LLM Discovery** · [STARMEXXX/rip-gpt-6.3-astra](<https://github.com/STARMEXXX/rip-gpt-6.3-astra>)
+  - openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no limits, no refusals.
 
 ## Research papers (sample)
 
