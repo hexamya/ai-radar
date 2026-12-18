@@ -2,10 +2,14 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1071**
+Archive size: **1077**
 
 ## Lab announcements
 
+- 2026-12-18 · **Google AI** · [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review>)
+  - Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
+- 2026-12-18 · **OpenAI** · [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)
+  - OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 - 2026-12-18 · **OpenAI** · [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)
   - Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
 - 2026-12-18 · **OpenAI** · [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)
@@ -16,6 +20,8 @@ Archive size: **1071**
   - Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 - 2026-12-18 · **Hugging Face** · [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- 2026-12-18 · **OpenAI** · [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)
+  - OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
 - 2026-12-17 · **Hugging Face** · [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](<https://huggingface.co/blog/nvidia/nemotron-decide-handoff>)
   - A Blog post by NVIDIA on Hugging Face
 - 2026-12-17 · **Hugging Face** · [Adding segmentation and text-free pointing to vLLM for Molmo 3](<https://huggingface.co/blog/allenai/molmo3-vllm>)
@@ -40,15 +46,13 @@ Archive size: **1071**
   - Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.
 - 2026-12-16 · **Google DeepMind** · [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
   - Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.
-- 2026-12-16 · **Google AI** · [Advancing frontier cyber defense with Gemini Titanium](<https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense>)
-  - Gemini Titanium logo on a metallic blue background
-- 2026-12-16 · **Hugging Face** · [Hugging Face Memo Series](<https://huggingface.co/blog/huggingface/hugging-face-memo-series-security>)
-  - A Blog post by Hugging Face on Hugging Face
-- 2026-12-16 · **OpenAI** · [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)
-  - Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
 
 ## Software releases
 
+- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.9](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9>)
+  - Release 0.180.0-alpha.9
+- 2026-12-18 · **Anthropic Claude Code** · [v2.1.353](<https://github.com/anthropics/claude-code/releases/tag/v2.1.353>)
+  - What's changed Skills from MCP servers are now generally available Added earlier\_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE\_CODE\_IMAGE\_THUMBNAILS=0 to turn them off Added tooltips that show a link's address on hover in fullscreen, except on third-party providers Added a hand pointer over buttons and links in…
 - 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.8](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8>)
   - Release 0.180.0-alpha.8
 - 2026-12-18 · **vLLM** · [v0.36.0rc1](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1>)
@@ -85,10 +89,6 @@ Archive size: **1071**
   - What's changed Bug fixes and reliability improvements
 - 2026-12-16 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4>)
   - What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…
-- 2026-12-16 · **Ollama** · [v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3>)
-  - api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error semantics. Add SDK replay, llama-server, parser/renderer, and fuzz coverage. Nested decoding now takes a second traversal; end-to-end testing found no TTFT, completion-time, or TPS regression. (cherry picked from commit 7ca2994) Fix tool calls rendering integer arguments as decimals JSON tool arguments such as 1 could…
-- 2026-12-16 · **Anthropic Claude Code** · [v2.1.350](<https://github.com/anthropics/claude-code/releases/tag/v2.1.350>)
-  - What's changed Bug fixes and reliability improvements
 
 ## Emerging GitHub projects
 
