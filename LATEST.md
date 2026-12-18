@@ -2,12 +2,14 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1059**
+Archive size: **1066**
 
 ## Lab announcements
 
 - 2026-12-18 · **Hugging Face** · [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)
   - A Blog post by NVIDIA on Hugging Face
+- 2026-12-18 · **Hugging Face** · [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
+  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-17 · **Hugging Face** · [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](<https://huggingface.co/blog/nvidia/nemotron-decide-handoff>)
   - A Blog post by NVIDIA on Hugging Face
 - 2026-12-17 · **Hugging Face** · [Adding segmentation and text-free pointing to vLLM for Molmo 3](<https://huggingface.co/blog/allenai/molmo3-vllm>)
@@ -44,11 +46,15 @@ Archive size: **1059**
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-15 · **Google DeepMind** · [Lyria 4: Evolving music generation into co-production](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production>)
   - Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.
-- 2026-12-15 · **Hugging Face** · [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](<https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model>)
-  - A Blog post by NVIDIA on Hugging Face
 
 ## Software releases
 
+- 2026-12-18 · **vLLM** · [v0.36.0rc1](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1>)
+  - \[CI/Build\] Backport CUDA release runtime locks and torch backend sele…
+- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7>)
+  - Release 0.180.0-alpha.7
+- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6>)
+  - Release 0.180.0-alpha.6
 - 2026-12-18 · **Ollama** · [v0.40.24](<https://github.com/ollama/ollama/releases/tag/v0.40.24>)
   - MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen…
 - 2026-12-18 · **OpenAI Codex** · [0.180.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5>)
@@ -83,12 +89,6 @@ Archive size: **1059**
   - What's changed Bug fixes and reliability improvements
 - 2026-12-16 · **Anthropic Claude Code** · [v2.1.349](<https://github.com/anthropics/claude-code/releases/tag/v2.1.349>)
   - What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE\_CODE\_WEB\_SEARCH\_MODEL to choose the model that runs web searches and summarizes the results Fixed…
-- 2026-12-16 · **vLLM** · [proto-v0.7.0: vllm-proto 0.7.0](<https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0>)
-  - Tested against vLLM main at 1735c38 (#74864): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).
-- 2026-12-16 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2>)
-  - What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…
-- 2026-12-16 · **Ollama** · [v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1>)
-  - Score each System One question with a bidirectional Ministral read and use the checkpoint's label tokens. Reuse Llama weights and MLP layers without changing causal Llama attention or its cache behavior. Import the decision metadata and trained template for BF16 and mixed NVFP4 checkpoints. Preserve scalar-scaled E4M3 weights as MXFP8 with unit group scales and the original per-tensor multiplier.
 
 ## Emerging GitHub projects
 
@@ -96,6 +96,8 @@ Archive size: **1059**
   - PEAR-Go: Learning to Use Robots Efficiently
 - 2026-12-16 · **GitHub LLM Discovery** · [yanstd888/awesome-free-ai](<https://github.com/yanstd888/awesome-free-ai>)
   - Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.
+- 2026-12-16 · **GitHub LLM Discovery** · [willsshan/kaze](<https://github.com/willsshan/kaze>)
+  - A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.
 - 2026-12-15 · **GitHub LLM Discovery** · [TianyuCodings/NanoSkydive](<https://github.com/TianyuCodings/NanoSkydive>)
   - A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.
 - 2026-12-15 · **GitHub LLM Discovery** · [UniteDolphinDart/ai-youtube-shorts-generator](<https://github.com/UniteDolphinDart/ai-youtube-shorts-generator>)
@@ -104,12 +106,16 @@ Archive size: **1059**
   - Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.
 - 2026-12-15 · **GitHub LLM Discovery** · [AutonomOps/OpenDevv](<https://github.com/AutonomOps/OpenDevv>)
   - The open-source Personal AI Software Engineer.
+- 2026-12-15 · **GitHub LLM Discovery** · [morel-ai-lab/morel-flash](<https://github.com/morel-ai-lab/morel-flash>)
+  - Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.
 - 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/glide](<https://github.com/kendrekaran/glide>)
   - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
 - 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/freefall](<https://github.com/kendrekaran/freefall>)
   - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
 - 2026-12-15 · **GitHub LLM Discovery** · [Abhishek764/opensky](<https://github.com/Abhishek764/opensky>)
   - Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.
+- 2026-12-15 · **GitHub LLM Discovery** · [yyexee/stocks-agent](<https://github.com/yyexee/stocks-agent>)
+  - stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.
 - 2026-12-15 · **GitHub LLM Discovery** · [walidboulanouar/freefall](<https://github.com/walidboulanouar/freefall>)
   - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - 2026-12-14 · **GitHub LLM Discovery** · [Rikinshah787/open-skydive](<https://github.com/Rikinshah787/open-skydive>)
@@ -126,12 +132,6 @@ Archive size: **1059**
   - World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.
 - 2026-12-13 · **GitHub LLM Discovery** · [jian935/wb-token-attributor](<https://github.com/jian935/wb-token-attributor>)
   - 把一次任务的 token 花费拆成固定注入税、上下文携带与输出三层，定位插件、记忆与上下文水位各占多少，给出可复算的整改方案。
-- 2026-12-13 · **GitHub LLM Discovery** · [off-grid-ai/qwen4-phone](<https://github.com/off-grid-ai/qwen4-phone>)
-  - Turn the old Android phone in your drawer into your own private AI. Your coding agent sets up Qwen4-35B on it for you, and you can use it from anywhere. About 12 tokens a second on code on a 2020 phone, with no subscription and no cloud.
-- 2026-12-13 · **GitHub AI Discovery** · [dmoliveira/scikit-learn-in-rust](<https://github.com/dmoliveira/scikit-learn-in-rust>)
-  - Scikit-learn in Rust 🦀 \| A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.
-- 2026-12-13 · **GitHub LLM Discovery** · [longevitywxz/OmniAgent](<https://github.com/longevitywxz/OmniAgent>)
-  - Evidence verification for AI agents. Check claims, citations, and final reports against original data. Local-first, deterministic, and model-independent.
 
 ## Research papers (sample)
 

@@ -1,5 +1,38 @@
 [
   {
+    "id": "2628fdf97d94628e7889e7dd",
+    "title": "v0.36.0rc1",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-12-18T13:18:22+00:00",
+    "description": "[CI/Build] Backport CUDA release runtime locks and torch backend sele…",
+    "image_url": "https://avatars.githubusercontent.com/u/51931015?s=60&v=4",
+    "first_seen_at": "2026-12-18T14:55:10+00:00"
+  },
+  {
+    "id": "f897ccc678125540c9a476d2",
+    "title": "rust-v0.180.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-18T12:30:19+00:00",
+    "description": "Release 0.180.0-alpha.7",
+    "image_url": "https://avatars.githubusercontent.com/u/230027070?s=60&v=4",
+    "first_seen_at": "2026-12-18T14:55:10+00:00"
+  },
+  {
+    "id": "97a202c3112bb6587868fbbf",
+    "title": "rust-v0.180.0-alpha.6",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-18T11:00:59+00:00",
+    "description": "Release 0.180.0-alpha.6",
+    "image_url": "https://avatars.githubusercontent.com/u/230027070?s=60&v=4",
+    "first_seen_at": "2026-12-18T14:55:10+00:00"
+  },
+  {
     "id": "efb8eae1a318c68d6f5df4ea",
     "title": "v0.40.24",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
@@ -615,6 +648,18 @@
     "description": "Release 0.180.0-alpha.4",
     "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
     "first_seen_at": "2026-12-18T02:09:45+00:00"
+  },
+  {
+    "id": "69748ed582278ac19b50f77d",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
+    "image_url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+    "first_seen_at": "2026-12-18T14:55:10+00:00",
+    "page_metadata_checked": true
   },
   {
     "id": "fdbc306787800d20483975eb",
@@ -1496,6 +1541,17 @@
     "first_seen_at": "2026-12-16T14:41:33+00:00"
   },
   {
+    "id": "7accc10fe78b8d0e51dc37f5",
+    "title": "willsshan/kaze",
+    "url": "https://github.com/willsshan/kaze",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-16T06:59:20+00:00",
+    "stars_at_discovery": 83,
+    "description": "A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.",
+    "first_seen_at": "2026-12-18T14:55:10+00:00"
+  },
+  {
     "id": "9c7bb4d79a1a639c1ac1dcfb",
     "title": "v0.40.23",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
@@ -2331,6 +2387,17 @@
     "first_seen_at": "2026-12-16T03:26:51+00:00"
   },
   {
+    "id": "5540d9d1684d03fdde7fcac2",
+    "title": "morel-ai-lab/morel-flash",
+    "url": "https://github.com/morel-ai-lab/morel-flash",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T12:15:47+00:00",
+    "stars_at_discovery": 38,
+    "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
+    "first_seen_at": "2026-12-18T14:55:10+00:00"
+  },
+  {
     "id": "33f75fa8623c51b024d4cc1c",
     "title": "Gemini Decision 2: A frontier decision model",
     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
@@ -2397,6 +2464,17 @@
     "stars_at_discovery": 35,
     "description": "Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.",
     "first_seen_at": "2026-12-16T14:41:33+00:00"
+  },
+  {
+    "id": "feac4da893974367f831d0fc",
+    "title": "yyexee/stocks-agent",
+    "url": "https://github.com/yyexee/stocks-agent",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T06:09:53+00:00",
+    "stars_at_discovery": 103,
+    "description": "stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.",
+    "first_seen_at": "2026-12-18T14:55:10+00:00"
   },
   {
     "id": "297804c941d40c1c012f72d7",
