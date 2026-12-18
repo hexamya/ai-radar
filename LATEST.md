@@ -2,12 +2,18 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1066**
+Archive size: **1071**
 
 ## Lab announcements
 
+- 2026-12-18 · **OpenAI** · [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)
+  - Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
+- 2026-12-18 · **OpenAI** · [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)
+  - GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
 - 2026-12-18 · **Hugging Face** · [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)
   - A Blog post by NVIDIA on Hugging Face
+- 2026-12-18 · **OpenAI** · [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)
+  - Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 - 2026-12-18 · **Hugging Face** · [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-17 · **Hugging Face** · [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](<https://huggingface.co/blog/nvidia/nemotron-decide-handoff>)
@@ -40,15 +46,11 @@ Archive size: **1066**
   - A Blog post by Hugging Face on Hugging Face
 - 2026-12-16 · **OpenAI** · [How Deutsche Telekom turns conversation into connection](<https://openai.com/business/customer-stories/deutsche-telekom-iaw>)
   - Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.
-- 2026-12-16 · **OpenAI** · [How Brex is testing Daybreak to speed up security reviews](<https://openai.com/business/customer-stories/brex-daybreak-security-reviews>)
-  - Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.
-- 2026-12-16 · **Hugging Face** · [tokenizers v1.0.0: Faster. Correct. Everywhere.](<https://huggingface.co/blog/tokenizers-v1-release>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-15 · **Google DeepMind** · [Lyria 4: Evolving music generation into co-production](<https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production>)
-  - Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.
 
 ## Software releases
 
+- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.8](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8>)
+  - Release 0.180.0-alpha.8
 - 2026-12-18 · **vLLM** · [v0.36.0rc1](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1>)
   - \[CI/Build\] Backport CUDA release runtime locks and torch backend sele…
 - 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7>)
@@ -87,11 +89,11 @@ Archive size: **1066**
   - api: preserve nested tool argument order Preserve nested JSON object order when tool arguments are decoded, edited, and replayed in history. Found while testing inkling-2-mini, where ordering affects publisher-compatible prompts. Retain mutable values and existing scalar/error semantics. Add SDK replay, llama-server, parser/renderer, and fuzz coverage. Nested decoding now takes a second traversal; end-to-end testing found no TTFT, completion-time, or TPS regression. (cherry picked from commit 7ca2994) Fix tool calls rendering integer arguments as decimals JSON tool arguments such as 1 could…
 - 2026-12-16 · **Anthropic Claude Code** · [v2.1.350](<https://github.com/anthropics/claude-code/releases/tag/v2.1.350>)
   - What's changed Bug fixes and reliability improvements
-- 2026-12-16 · **Anthropic Claude Code** · [v2.1.349](<https://github.com/anthropics/claude-code/releases/tag/v2.1.349>)
-  - What's changed Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at https://github.com/anthropics/claude-code/issues Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn it off in /plugin Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call Added CLAUDE\_CODE\_WEB\_SEARCH\_MODEL to choose the model that runs web searches and summarizes the results Fixed…
 
 ## Emerging GitHub projects
 
+- 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
+  - Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.
 - 2026-12-16 · **GitHub LLM Discovery** · [czg1225/PEAR-Go](<https://github.com/czg1225/PEAR-Go>)
   - PEAR-Go: Learning to Use Robots Efficiently
 - 2026-12-16 · **GitHub LLM Discovery** · [yanstd888/awesome-free-ai](<https://github.com/yanstd888/awesome-free-ai>)
@@ -130,8 +132,6 @@ Archive size: **1066**
   - Self-hosted LLM inference engine in Rust, CUDA, and Metal
 - 2026-12-13 · **GitHub AI Discovery** · [galinabell/world-machine](<https://github.com/galinabell/world-machine>)
   - World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.
-- 2026-12-13 · **GitHub LLM Discovery** · [jian935/wb-token-attributor](<https://github.com/jian935/wb-token-attributor>)
-  - 把一次任务的 token 花费拆成固定注入税、上下文携带与输出三层，定位插件、记忆与上下文水位各占多少，给出可复算的整改方案。
 
 ## Research papers (sample)
 

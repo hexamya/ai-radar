@@ -1,5 +1,16 @@
 [
   {
+    "id": "9682c94f8f63c69d68f7d4e5",
+    "title": "rust-v0.180.0-alpha.8",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-18T17:57:32+00:00",
+    "description": "Release 0.180.0-alpha.8",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
+    "first_seen_at": "2026-12-18T19:20:37+00:00"
+  },
+  {
     "id": "2628fdf97d94628e7889e7dd",
     "title": "v0.36.0rc1",
     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
@@ -31,6 +42,30 @@
     "description": "Release 0.180.0-alpha.6",
     "image_url": "https://avatars.githubusercontent.com/u/230027070?s=60&v=4",
     "first_seen_at": "2026-12-18T14:55:10+00:00"
+  },
+  {
+    "id": "88243b2551bd3a7bd598ae39",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-18T19:20:37+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "59a3bc9939b05d6be576fd5b",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-18T08:00:00+00:00",
+    "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-18T19:20:37+00:00",
+    "page_metadata_checked": true
   },
   {
     "id": "efb8eae1a318c68d6f5df4ea",
@@ -650,6 +685,18 @@
     "first_seen_at": "2026-12-18T02:09:45+00:00"
   },
   {
+    "id": "d83a856607b58afde171dc27",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-18T19:20:37+00:00",
+    "page_metadata_checked": true
+  },
+  {
     "id": "69748ed582278ac19b50f77d",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -694,6 +741,17 @@
     "description": "What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597 mlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606 llama.cpp: version bump b13396 by @dhiltgen in #20602 build: update Go toolchain and dependencies by…",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-17T23:07:59+00:00"
+  },
+  {
+    "id": "c2ff0d03a13f860cdde30c0a",
+    "title": "ProtectorDevastate/gated-deltanet-llm-engine",
+    "url": "https://github.com/ProtectorDevastate/gated-deltanet-llm-engine",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-17T21:41:02+00:00",
+    "stars_at_discovery": 47,
+    "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.",
+    "first_seen_at": "2026-12-18T19:20:37+00:00"
   },
   {
     "id": "e9702929cb1d730afd8f1478",
