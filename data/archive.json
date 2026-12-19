@@ -11,6 +11,17 @@
     "first_seen_at": "2026-12-19T12:55:18+00:00"
   },
   {
+    "id": "bbb8c416511fd2aa7a013e36",
+    "title": "v0.40.25: Add muse-glimmer-1.5 (#20680)",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-19T07:55:59+00:00",
+    "description": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning budgets and tool history. Cover both layouts and compare rendered prompts with the publisher template.",
+    "image_url": "https://avatars.githubusercontent.com/u/75239?s=60&v=4",
+    "first_seen_at": "2026-12-19T20:22:14+00:00"
+  },
+  {
     "id": "5327395f433a4a6c07806d25",
     "title": "rust-v0.180.0-alpha.10",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
