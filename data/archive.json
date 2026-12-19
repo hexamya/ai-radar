@@ -1,5 +1,16 @@
 [
   {
+    "id": "5327395f433a4a6c07806d25",
+    "title": "rust-v0.180.0-alpha.10",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-19T06:57:06+00:00",
+    "description": "Release 0.180.0-alpha.10",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
+    "first_seen_at": "2026-12-19T06:59:00+00:00"
+  },
+  {
     "id": "e2067fa334bbfdc5f85c73a2",
     "title": "rust-v0.180.0-alpha.9",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
@@ -9,6 +20,17 @@
     "description": "Release 0.180.0-alpha.9",
     "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
     "first_seen_at": "2026-12-18T22:53:08+00:00"
+  },
+  {
+    "id": "e38d0191023de6092db45a38",
+    "title": "51bodila/multi-model-cheat-codes",
+    "url": "https://github.com/51bodila/multi-model-cheat-codes",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-18T21:47:39+00:00",
+    "stars_at_discovery": 31,
+    "description": "please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo",
+    "first_seen_at": "2026-12-19T06:59:00+00:00"
   },
   {
     "id": "4c4897cedac81cde56a78272",

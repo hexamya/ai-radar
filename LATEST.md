@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1082**
+Archive size: **1084**
 
 ## Lab announcements
 
@@ -49,6 +49,8 @@ Archive size: **1082**
 
 ## Software releases
 
+- 2026-12-19 · **OpenAI Codex** · [rust-v0.180.0-alpha.10](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10>)
+  - Release 0.180.0-alpha.10
 - 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.9](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9>)
   - Release 0.180.0-alpha.9
 - 2026-12-18 · **Anthropic Claude Code** · [v2.1.353](<https://github.com/anthropics/claude-code/releases/tag/v2.1.353>)
@@ -87,11 +89,11 @@ Archive size: **1082**
   - Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision "Our checkout is down." --ask "Is this urgent?" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. ollama run clef-2…
 - 2026-12-16 · **Anthropic Claude Code** · [v2.1.351](<https://github.com/anthropics/claude-code/releases/tag/v2.1.351>)
   - What's changed Bug fixes and reliability improvements
-- 2026-12-16 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4>)
-  - What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #16218 docs: adding Teams documentation by @anra8571 in #20395 docs: adding Audio capability page by @anra8571 in #20369 mlxrunner: Qwen MoE routed-expert Metal kernels by @dhiltgen in #20340 gemma4: support Nemotron Bolt by @pdevine in #20464 surface failed llama-server streams by @milennalim in #20107 mlxrunner: QSA…
 
 ## Emerging GitHub projects
 
+- 2026-12-18 · **GitHub LLM Discovery** · [51bodila/multi-model-cheat-codes](<https://github.com/51bodila/multi-model-cheat-codes>)
+  - please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo
 - 2026-12-18 · **GitHub LLM Discovery** · [actual-computer/actual-cpp](<https://github.com/actual-computer/actual-cpp>)
   - Actual's fork of llama.cpp: the engine in the Actual client
 - 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
@@ -130,8 +132,6 @@ Archive size: **1082**
   - 🪂 Talk to your computer now using your phone and watch it work. Open-source, real-time computer-use agent for macOS in Rust: live voice + screen video to Gemini Live / OpenAI Realtime, 42 ms on-device reflexes, any model (Ollama, OpenAI, Claude, Hermes, Qwen-VL), skills and MCP. An experimental open-source alternative to OpenAI Skydive for macOS.
 - 2026-12-14 · **GitHub LLM Discovery** · [NHTanvir/awesome-ai-dev-tools](<https://github.com/NHTanvir/awesome-ai-dev-tools>)
   - awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data
-- 2026-12-14 · **GitHub AI Discovery** · [pretty021/FaceLookup.online](<https://github.com/pretty021/FaceLookup.online>)
-  - FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.
 
 ## Research papers (sample)
 
