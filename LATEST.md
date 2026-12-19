@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1077**
+Archive size: **1082**
 
 ## Lab announcements
 
@@ -18,8 +18,12 @@ Archive size: **1077**
   - A Blog post by NVIDIA on Hugging Face
 - 2026-12-18 · **OpenAI** · [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)
   - Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
+- 2026-12-18 · **OpenAI** · [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)
+  - GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
 - 2026-12-18 · **Hugging Face** · [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
+- 2026-12-18 · **OpenAI** · [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)
+  - Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
 - 2026-12-18 · **OpenAI** · [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)
   - OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
 - 2026-12-17 · **Hugging Face** · [Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents](<https://huggingface.co/blog/nvidia/nemotron-decide-handoff>)
@@ -42,10 +46,6 @@ Archive size: **1077**
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 - 2026-12-17 · **Hugging Face** · [SmolSwarm: learning to collaborate through self-distillation](<https://huggingface.co/blog/smolswarm>)
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-16 · **Google DeepMind** · [Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1](<https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1>)
-  - Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.
-- 2026-12-16 · **Google DeepMind** · [Advancing frontier cyber defense with Gemini Titanium](<https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium>)
-  - Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.
 
 ## Software releases
 
@@ -92,10 +92,16 @@ Archive size: **1077**
 
 ## Emerging GitHub projects
 
+- 2026-12-18 · **GitHub LLM Discovery** · [actual-computer/actual-cpp](<https://github.com/actual-computer/actual-cpp>)
+  - Actual's fork of llama.cpp: the engine in the Actual client
 - 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
   - Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.
+- 2026-12-16 · **GitHub LLM Discovery** · [andrewmlu/parachute](<https://github.com/andrewmlu/parachute>)
+  - Parachute 🪂 Skydive for the rest of us. Up to 6x faster Chrome tasks with any model, from one CLI your agent can call.
 - 2026-12-16 · **GitHub LLM Discovery** · [czg1225/PEAR-Go](<https://github.com/czg1225/PEAR-Go>)
   - PEAR-Go: Learning to Use Robots Efficiently
+- 2026-12-16 · **GitHub LLM Discovery** · [StablEdge/StablEdge](<https://github.com/StablEdge/StablEdge>)
+  - StablEdge Me — desktop AI agent that connects directly to model APIs on your own machine. Fair Source (FSL-1.1-ALv2): each release becomes Apache-2.0 two years later.
 - 2026-12-16 · **GitHub LLM Discovery** · [yanstd888/awesome-free-ai](<https://github.com/yanstd888/awesome-free-ai>)
   - Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.
 - 2026-12-16 · **GitHub LLM Discovery** · [willsshan/kaze](<https://github.com/willsshan/kaze>)
@@ -126,12 +132,6 @@ Archive size: **1077**
   - awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data
 - 2026-12-14 · **GitHub AI Discovery** · [pretty021/FaceLookup.online](<https://github.com/pretty021/FaceLookup.online>)
   - FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology.
-- 2026-12-14 · **GitHub LLM Discovery** · [bytedance/Invariant-kernel](<https://github.com/bytedance/Invariant-kernel>)
-  - Fast and bitwise-consistent kernels for LLM reinforcement learning, training, and inference
-- 2026-12-14 · **GitHub LLM Discovery** · [itsthecsguy/loopy](<https://github.com/itsthecsguy/loopy>)
-  - Self-hosted LLM inference engine in Rust, CUDA, and Metal
-- 2026-12-13 · **GitHub AI Discovery** · [galinabell/world-machine](<https://github.com/galinabell/world-machine>)
-  - World Machine is a terrain generation tool used by environment artists and game studios, combining procedural erosion with a node-based workflow for building detailed landscapes on Windows.
 
 ## Research papers (sample)
 

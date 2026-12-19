@@ -22,6 +22,17 @@
     "first_seen_at": "2026-12-18T22:53:08+00:00"
   },
   {
+    "id": "f0490ce594c9a670e8019505",
+    "title": "actual-computer/actual-cpp",
+    "url": "https://github.com/actual-computer/actual-cpp",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-18T19:56:03+00:00",
+    "stars_at_discovery": 33,
+    "description": "Actual's fork of llama.cpp: the engine in the Actual client",
+    "first_seen_at": "2026-12-19T01:45:16+00:00"
+  },
+  {
     "id": "9682c94f8f63c69d68f7d4e5",
     "title": "rust-v0.180.0-alpha.8",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8",
@@ -742,6 +753,18 @@
     "page_metadata_checked": true
   },
   {
+    "id": "cafa28babd98a68fd2cb6f83",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-19T01:45:16+00:00",
+    "page_metadata_checked": true
+  },
+  {
     "id": "69748ed582278ac19b50f77d",
     "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
     "url": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -751,6 +774,18 @@
     "description": "We’re on a journey to advance and democratize artificial intelligence through open source and open science.",
     "image_url": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
     "first_seen_at": "2026-12-18T14:55:10+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "5bd559d3620895a8d14f1b8d",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-18T00:00:00+00:00",
+    "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-19T01:45:16+00:00",
     "page_metadata_checked": true
   },
   {
@@ -1577,6 +1612,17 @@
     "first_seen_at": "2026-12-16T22:21:07+00:00"
   },
   {
+    "id": "b596753afa05b9d32d649d2e",
+    "title": "andrewmlu/parachute",
+    "url": "https://github.com/andrewmlu/parachute",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-16T18:40:36+00:00",
+    "stars_at_discovery": 25,
+    "description": "Parachute 🪂 Skydive for the rest of us. Up to 6x faster Chrome tasks with any model, from one CLI your agent can call.",
+    "first_seen_at": "2026-12-19T01:45:16+00:00"
+  },
+  {
     "id": "a1e774bd9fee4b3c33515a10",
     "title": "v2.1.349",
     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
@@ -1632,6 +1678,17 @@
     "stars_at_discovery": 37,
     "description": "PEAR-Go: Learning to Use Robots Efficiently",
     "first_seen_at": "2026-12-18T08:06:19+00:00"
+  },
+  {
+    "id": "9fc79d0c413c181679620fe7",
+    "title": "StablEdge/StablEdge",
+    "url": "https://github.com/StablEdge/StablEdge",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-16T09:48:26+00:00",
+    "stars_at_discovery": 29,
+    "description": "StablEdge Me — desktop AI agent that connects directly to model APIs on your own machine. Fair Source (FSL-1.1-ALv2): each release becomes Apache-2.0 two years later.",
+    "first_seen_at": "2026-12-19T01:45:16+00:00"
   },
   {
     "id": "a6d15351f13a5e3dc15deb50",
