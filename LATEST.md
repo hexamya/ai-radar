@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1084**
+Archive size: **1085**
 
 ## Lab announcements
 
@@ -49,6 +49,8 @@ Archive size: **1084**
 
 ## Software releases
 
+- 2026-12-19 · **Ollama** · [v0.40.25](<https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0>)
+  - What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog: v0.40.24...v0.40.25-rc0
 - 2026-12-19 · **OpenAI Codex** · [rust-v0.180.0-alpha.10](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.10>)
   - Release 0.180.0-alpha.10
 - 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.9](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9>)
@@ -87,8 +89,6 @@ Archive size: **1084**
   - Release 0.179.0-alpha.5.1
 - 2026-12-17 · **Ollama** · [v0.40.23](<https://github.com/ollama/ollama/releases/tag/v0.40.23>)
   - Nemotron 3.5 Decision 8B NVIDIA's nemotron-3.5-decision is now supported locally in Ollama. It is NVIDIA's first open decision model. It takes text and returns choices, yes/no probabilities and scores for the questions you supply. It is a 7.2 GB download. ollama run nemotron-3.5-decision "Our checkout is down." --ask "Is this urgent?" Clef 2 Cloudflare's clef-2 is now supported locally in Ollama. It is a multimodal decision model built on Qwen4-35B-A3B. It reads text, JSON and images, and returns probabilities for the answers you allow. The default tag is a 35 GB download. ollama run clef-2…
-- 2026-12-16 · **Anthropic Claude Code** · [v2.1.351](<https://github.com/anthropics/claude-code/releases/tag/v2.1.351>)
-  - What's changed Bug fixes and reliability improvements
 
 ## Emerging GitHub projects
 
