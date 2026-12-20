@@ -1,5 +1,27 @@
 [
   {
+    "id": "9dd70d401ee60c488f1fa45b",
+    "title": "rust-v0.180.0-alpha.11",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-20T16:39:37+00:00",
+    "description": "Release 0.180.0-alpha.11",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
+    "first_seen_at": "2026-12-20T17:44:32+00:00"
+  },
+  {
+    "id": "86965e7c921ed47d1797739b",
+    "title": "zhu-j-faceonlive/Chotu-TTS",
+    "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-20T07:33:18+00:00",
+    "stars_at_discovery": 47,
+    "description": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
+    "first_seen_at": "2026-12-20T17:44:32+00:00"
+  },
+  {
     "id": "3296e724656c24b3bbd5c1db",
     "title": "Sudhendra/pretrain-index",
     "url": "https://github.com/Sudhendra/pretrain-index",
@@ -3465,6 +3487,39 @@
     "description": "Release 0.178.0-alpha.7",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "32bf3b89d222f2ace9078979",
+    "title": "getcheap-dev/get-cheap-claude",
+    "url": "https://github.com/getcheap-dev/get-cheap-claude",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T20:03:02+00:00",
+    "stars_at_discovery": 334,
+    "description": "Claude API 中转测评｜AI中转站分组对比",
+    "first_seen_at": "2026-12-20T17:44:32+00:00"
+  },
+  {
+    "id": "970e49732654a28a6e667996",
+    "title": "getcheap-dev/get-cheap-gpt",
+    "url": "https://github.com/getcheap-dev/get-cheap-gpt",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T20:02:57+00:00",
+    "stars_at_discovery": 319,
+    "description": "GPT / Codex 中转测评｜AI中转站七日走势与 API 价格",
+    "first_seen_at": "2026-12-20T17:44:32+00:00"
+  },
+  {
+    "id": "834905690c5776b4aa3b3c5e",
+    "title": "getcheap-dev/get-cheap-ai",
+    "url": "https://github.com/getcheap-dev/get-cheap-ai",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T20:02:52+00:00",
+    "stars_at_discovery": 333,
+    "description": "AI中转站推荐｜API中转站测评排行榜",
+    "first_seen_at": "2026-12-20T17:44:32+00:00"
   },
   {
     "id": "974ad9b2839a5e5f6e747d1b",

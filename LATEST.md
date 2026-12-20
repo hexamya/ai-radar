@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1095**
+Archive size: **1100**
 
 ## Lab announcements
 
@@ -49,6 +49,8 @@ Archive size: **1095**
 
 ## Software releases
 
+- 2026-12-20 · **OpenAI Codex** · [rust-v0.180.0-alpha.11](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11>)
+  - Release 0.180.0-alpha.11
 - 2026-12-19 · **Ollama** · [v0.40.25](<https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0>)
   - What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog: v0.40.24...v0.40.25-rc0
 - 2026-12-19 · **Ollama** · [v0.40.25: Add muse-glimmer-1.5 (#20680)](<https://github.com/ollama/ollama/releases/tag/v0.40.25>)
@@ -87,11 +89,11 @@ Archive size: **1095**
   - What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp\_\_github\_\_create\_pull\_request(repo:acme\*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options Added tabs to /diff for your session's repositories, such as one added with…
 - 2026-12-17 · **OpenAI Codex** · [rust-v0.180.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3>)
   - Release 0.180.0-alpha.3
-- 2026-12-17 · **OpenAI Codex** · [0.179.0-alpha.5.1](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1>)
-  - Release 0.179.0-alpha.5.1
 
 ## Emerging GitHub projects
 
+- 2026-12-20 · **GitHub LLM Discovery** · [zhu-j-faceonlive/Chotu-TTS](<https://github.com/zhu-j-faceonlive/Chotu-TTS>)
+  - One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.
 - 2026-12-19 · **GitHub LLM Discovery** · [Sudhendra/pretrain-index](<https://github.com/Sudhendra/pretrain-index>)
   - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
 - 2026-12-19 · **GitHub LLM Discovery** · [Naton1/printer](<https://github.com/Naton1/printer>)
@@ -130,8 +132,6 @@ Archive size: **1095**
   - Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.
 - 2026-12-15 · **GitHub LLM Discovery** · [AutonomOps/OpenDevv](<https://github.com/AutonomOps/OpenDevv>)
   - The open-source Personal AI Software Engineer.
-- 2026-12-15 · **GitHub LLM Discovery** · [Matieusz0/Commonplace](<https://github.com/Matieusz0/Commonplace>)
-  - Offline AI research assistant for Android. Answers from Wikipedia and other reference packs on the phone, with citations. Gemma 4 runs on the Pixel 10's Tensor…
 
 ## Research papers (sample)
 
