@@ -1,5 +1,27 @@
 [
   {
+    "id": "ea645de7e1a5cd7fc7f79b46",
+    "title": "rust-v0.180.0-alpha.13",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-20T23:30:54+00:00",
+    "description": "Release 0.180.0-alpha.13",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-20T23:51:55+00:00"
+  },
+  {
+    "id": "c3196fc1f88f06daef820b63",
+    "title": "0.180.0-alpha.12",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-20T22:34:52+00:00",
+    "description": "Release 0.180.0-alpha.12",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-20T23:51:55+00:00"
+  },
+  {
     "id": "9dd70d401ee60c488f1fa45b",
     "title": "rust-v0.180.0-alpha.11",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11",

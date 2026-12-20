@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1100**
+Archive size: **1102**
 
 ## Lab announcements
 
@@ -49,6 +49,10 @@ Archive size: **1100**
 
 ## Software releases
 
+- 2026-12-20 · **OpenAI Codex** · [rust-v0.180.0-alpha.13](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13>)
+  - Release 0.180.0-alpha.13
+- 2026-12-20 · **OpenAI Codex** · [0.180.0-alpha.12](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12>)
+  - Release 0.180.0-alpha.12
 - 2026-12-20 · **OpenAI Codex** · [rust-v0.180.0-alpha.11](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11>)
   - Release 0.180.0-alpha.11
 - 2026-12-19 · **Ollama** · [v0.40.25](<https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0>)
@@ -85,10 +89,6 @@ Archive size: **1100**
   - What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597 mlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606 llama.cpp: version bump b13396 by @dhiltgen in #20602 build: update Go toolchain and dependencies by…
 - 2026-12-17 · **OpenAI Codex** · [0.179.0-alpha.5.2](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2>)
   - Release 0.179.0-alpha.5.2
-- 2026-12-17 · **Anthropic Claude Code** · [v2.1.352](<https://github.com/anthropics/claude-code/releases/tag/v2.1.352>)
-  - What's changed Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp\_\_github\_\_create\_pull\_request(repo:acme\*) Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options Added tabs to /diff for your session's repositories, such as one added with…
-- 2026-12-17 · **OpenAI Codex** · [rust-v0.180.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.3>)
-  - Release 0.180.0-alpha.3
 
 ## Emerging GitHub projects
 
