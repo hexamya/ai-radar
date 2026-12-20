@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1092**
+Archive size: **1095**
 
 ## Lab announcements
 
@@ -92,6 +92,10 @@ Archive size: **1092**
 
 ## Emerging GitHub projects
 
+- 2026-12-19 · **GitHub LLM Discovery** · [Sudhendra/pretrain-index](<https://github.com/Sudhendra/pretrain-index>)
+  - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
+- 2026-12-19 · **GitHub LLM Discovery** · [Naton1/printer](<https://github.com/Naton1/printer>)
+  - Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.
 - 2026-12-18 · **GitHub LLM Discovery** · [51bodila/multi-model-cheat-codes](<https://github.com/51bodila/multi-model-cheat-codes>)
   - please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo
 - 2026-12-18 · **GitHub LLM Discovery** · [actual-computer/actual-cpp](<https://github.com/actual-computer/actual-cpp>)
@@ -104,6 +108,8 @@ Archive size: **1092**
   - Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex, Claude Code, Gemini Live, Ollama, local Apple Intelligence, and more.
 - 2026-12-17 · **GitHub LLM Discovery** · [a2sys-ai/agent-studio](<https://github.com/a2sys-ai/agent-studio>)
   - Open source software for improving AI agents
+- 2026-12-17 · **GitHub LLM Discovery** · [appergb/Qwen4-8G-Turbo](<https://github.com/appergb/Qwen4-8G-Turbo>)
+  - ⚡ 8GB VRAM Laptop -\> 186.67 tok/s Flagship 35B Uncensored Local AI Engine \| 1M Context · 99.80% Agent Prefix Cache · OpenAI-Compatible (Portable Release & Benchmarks; Full Source Coming Soon)
 - 2026-12-17 · **GitHub LLM Discovery** · [DLDX0528/muse-gateway](<https://github.com/DLDX0528/muse-gateway>)
   - 把 muse.ai 会话暴露成 OpenAI / Anthropic 兼容 API 的自托管接入包，开箱即用工具层（Cookie 转换、启动/自启、连通性验证）。
 - 2026-12-16 · **GitHub LLM Discovery** · [andrewmlu/parachute](<https://github.com/andrewmlu/parachute>)
@@ -126,12 +132,6 @@ Archive size: **1092**
   - The open-source Personal AI Software Engineer.
 - 2026-12-15 · **GitHub LLM Discovery** · [Matieusz0/Commonplace](<https://github.com/Matieusz0/Commonplace>)
   - Offline AI research assistant for Android. Answers from Wikipedia and other reference packs on the phone, with citations. Gemma 4 runs on the Pixel 10's Tensor…
-- 2026-12-15 · **GitHub LLM Discovery** · [morel-ai-lab/morel-flash](<https://github.com/morel-ai-lab/morel-flash>)
-  - Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.
-- 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/glide](<https://github.com/kendrekaran/glide>)
-  - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
-- 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/freefall](<https://github.com/kendrekaran/freefall>)
-  - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
 
 ## Research papers (sample)
 

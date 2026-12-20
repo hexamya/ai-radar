@@ -1,5 +1,27 @@
 [
   {
+    "id": "3296e724656c24b3bbd5c1db",
+    "title": "Sudhendra/pretrain-index",
+    "url": "https://github.com/Sudhendra/pretrain-index",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-19T21:14:14+00:00",
+    "stars_at_discovery": 173,
+    "description": "Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP",
+    "first_seen_at": "2026-12-20T13:13:55+00:00"
+  },
+  {
+    "id": "5ab65eefcd21f7aba4494b2a",
+    "title": "Naton1/printer",
+    "url": "https://github.com/Naton1/printer",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-19T18:49:12+00:00",
+    "stars_at_discovery": 38,
+    "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.",
+    "first_seen_at": "2026-12-20T13:13:55+00:00"
+  },
+  {
     "id": "3db5a452fa2a1039bf9808a0",
     "title": "v0.40.25",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
@@ -1573,6 +1595,17 @@
     "description": "arXiv:2612.25461v1 Announce Type: new Abstract: Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learning against a verifier of final answers, which scores only complete responses and must be built for each domain. We observe that the model can supervise itself: thinking that leaves its answer distribution unchanged cannot change its expected accuracy, so a frozen copy of the model can act as a teacher that tells, without reference answers, whether to think…",
     "image_url": null,
     "first_seen_at": "2026-12-17T08:47:03+00:00"
+  },
+  {
+    "id": "a66536c678a52904c9953fb5",
+    "title": "appergb/Qwen4-8G-Turbo",
+    "url": "https://github.com/appergb/Qwen4-8G-Turbo",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-17T04:54:20+00:00",
+    "stars_at_discovery": 29,
+    "description": "⚡ 8GB VRAM Laptop -> 186.67 tok/s Flagship 35B Uncensored Local AI Engine | 1M Context · 99.80% Agent Prefix Cache · OpenAI-Compatible (Portable Release & Benchmarks; Full Source Coming Soon)",
+    "first_seen_at": "2026-12-20T13:13:55+00:00"
   },
   {
     "id": "f13e8c8e5f4dfaa6c4f478d2",
