@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1086**
+Archive size: **1092**
 
 ## Lab announcements
 
@@ -98,6 +98,14 @@ Archive size: **1086**
   - Actual's fork of llama.cpp: the engine in the Actual client
 - 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
   - Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.
+- 2026-12-17 · **GitHub LLM Discovery** · [avilabss/bitty.cool](<https://github.com/avilabss/bitty.cool>)
+  - Bitty: a self-hosted assistant on your wrist, with a face made of LEDs. Wear OS, Hermes or OpenClaw, Claude Code, Codex and OpenChamber.
+- 2026-12-17 · **GitHub LLM Discovery** · [gvbytes/BlueSki](<https://github.com/gvbytes/BlueSki>)
+  - Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex, Claude Code, Gemini Live, Ollama, local Apple Intelligence, and more.
+- 2026-12-17 · **GitHub LLM Discovery** · [a2sys-ai/agent-studio](<https://github.com/a2sys-ai/agent-studio>)
+  - Open source software for improving AI agents
+- 2026-12-17 · **GitHub LLM Discovery** · [DLDX0528/muse-gateway](<https://github.com/DLDX0528/muse-gateway>)
+  - 把 muse.ai 会话暴露成 OpenAI / Anthropic 兼容 API 的自托管接入包，开箱即用工具层（Cookie 转换、启动/自启、连通性验证）。
 - 2026-12-16 · **GitHub LLM Discovery** · [andrewmlu/parachute](<https://github.com/andrewmlu/parachute>)
   - Parachute 🪂 Skydive for the rest of us. Up to 6x faster Chrome tasks with any model, from one CLI your agent can call.
 - 2026-12-16 · **GitHub LLM Discovery** · [czg1225/PEAR-Go](<https://github.com/czg1225/PEAR-Go>)
@@ -116,22 +124,14 @@ Archive size: **1086**
   - Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.
 - 2026-12-15 · **GitHub LLM Discovery** · [AutonomOps/OpenDevv](<https://github.com/AutonomOps/OpenDevv>)
   - The open-source Personal AI Software Engineer.
+- 2026-12-15 · **GitHub LLM Discovery** · [Matieusz0/Commonplace](<https://github.com/Matieusz0/Commonplace>)
+  - Offline AI research assistant for Android. Answers from Wikipedia and other reference packs on the phone, with citations. Gemma 4 runs on the Pixel 10's Tensor…
 - 2026-12-15 · **GitHub LLM Discovery** · [morel-ai-lab/morel-flash](<https://github.com/morel-ai-lab/morel-flash>)
   - Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.
 - 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/glide](<https://github.com/kendrekaran/glide>)
   - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
 - 2026-12-15 · **GitHub LLM Discovery** · [kendrekaran/freefall](<https://github.com/kendrekaran/freefall>)
   - Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.
-- 2026-12-15 · **GitHub LLM Discovery** · [Abhishek764/opensky](<https://github.com/Abhishek764/opensky>)
-  - Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, types and draws on screen. Windows, macOS, Linux.
-- 2026-12-15 · **GitHub LLM Discovery** · [yyexee/stocks-agent](<https://github.com/yyexee/stocks-agent>)
-  - stocks agent — a benchmark and leaderboard for LLM trading agents on US stocks, with news replayed by the minute it was published.
-- 2026-12-15 · **GitHub LLM Discovery** · [walidboulanouar/freefall](<https://github.com/walidboulanouar/freefall>)
-  - The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-- 2026-12-14 · **GitHub LLM Discovery** · [Rikinshah787/open-skydive](<https://github.com/Rikinshah787/open-skydive>)
-  - 🪂 Talk to your computer now using your phone and watch it work. Open-source, real-time computer-use agent for macOS in Rust: live voice + screen video to Gemini Live / OpenAI Realtime, 42 ms on-device reflexes, any model (Ollama, OpenAI, Claude, Hermes, Qwen-VL), skills and MCP. An experimental open-source alternative to OpenAI Skydive for macOS.
-- 2026-12-14 · **GitHub LLM Discovery** · [NHTanvir/awesome-ai-dev-tools](<https://github.com/NHTanvir/awesome-ai-dev-tools>)
-  - awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct links, licenses and freshness data
 
 ## Research papers (sample)
 

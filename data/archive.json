@@ -947,6 +947,17 @@
     "page_metadata_checked": true
   },
   {
+    "id": "1d883ee643d78d1ae09693b2",
+    "title": "avilabss/bitty.cool",
+    "url": "https://github.com/avilabss/bitty.cool",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-17T17:43:46+00:00",
+    "stars_at_discovery": 28,
+    "description": "Bitty: a self-hosted assistant on your wrist, with a face made of LEDs. Wear OS, Hermes or OpenClaw, Claude Code, Codex and OpenChamber.",
+    "first_seen_at": "2026-12-20T01:52:27+00:00"
+  },
+  {
     "id": "87588e29dd0215bb95082882",
     "title": "Global post-election report",
     "url": "https://openai.com/index/global-post-election-report",
@@ -981,6 +992,17 @@
     "first_seen_at": "2026-12-17T19:49:32+00:00"
   },
   {
+    "id": "4cf71ef8aa986ead988723d5",
+    "title": "gvbytes/BlueSki",
+    "url": "https://github.com/gvbytes/BlueSki",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-17T16:11:13+00:00",
+    "stars_at_discovery": 23,
+    "description": "Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex, Claude Code, Gemini Live, Ollama, local Apple Intelligence, and more.",
+    "first_seen_at": "2026-12-20T01:52:27+00:00"
+  },
+  {
     "id": "9c77a1b5e0b6291529fcce0b",
     "title": "What artists taught us about creative tools in 2026",
     "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
@@ -990,6 +1012,17 @@
     "description": "Scrolling collage of various artistic works",
     "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
     "first_seen_at": "2026-12-17T15:24:33+00:00"
+  },
+  {
+    "id": "0b0c13c923dd2fcda52f0e38",
+    "title": "a2sys-ai/agent-studio",
+    "url": "https://github.com/a2sys-ai/agent-studio",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-17T05:53:09+00:00",
+    "stars_at_discovery": 24,
+    "description": "Open source software for improving AI agents",
+    "first_seen_at": "2026-12-20T01:52:27+00:00"
   },
   {
     "id": "febb3a946964fb5bbde5fbc8",
@@ -1540,6 +1573,17 @@
     "description": "arXiv:2612.25461v1 Announce Type: new Abstract: Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learning against a verifier of final answers, which scores only complete responses and must be built for each domain. We observe that the model can supervise itself: thinking that leaves its answer distribution unchanged cannot change its expected accuracy, so a frozen copy of the model can act as a teacher that tells, without reference answers, whether to think…",
     "image_url": null,
     "first_seen_at": "2026-12-17T08:47:03+00:00"
+  },
+  {
+    "id": "f13e8c8e5f4dfaa6c4f478d2",
+    "title": "DLDX0528/muse-gateway",
+    "url": "https://github.com/DLDX0528/muse-gateway",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-17T03:42:02+00:00",
+    "stars_at_discovery": 23,
+    "description": "把 muse.ai 会话暴露成 OpenAI / Anthropic 兼容 API 的自托管接入包，开箱即用工具层（Cookie 转换、启动/自启、连通性验证）。",
+    "first_seen_at": "2026-12-20T01:52:27+00:00"
   },
   {
     "id": "9c8ba07d03f0283a4a1f6c70",
@@ -2603,6 +2647,17 @@
     "first_seen_at": "2026-12-16T03:26:51+00:00"
   },
   {
+    "id": "eadceb911ed2459b96dd56c8",
+    "title": "Matieusz0/Commonplace",
+    "url": "https://github.com/Matieusz0/Commonplace",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T13:32:34+00:00",
+    "stars_at_discovery": 29,
+    "description": "Offline AI research assistant for Android. Answers from Wikipedia and other reference packs on the phone, with citations. Gemma 4 runs on the Pixel 10's Tensor…",
+    "first_seen_at": "2026-12-20T01:52:27+00:00"
+  },
+  {
     "id": "5540d9d1684d03fdde7fcac2",
     "title": "morel-ai-lab/morel-flash",
     "url": "https://github.com/morel-ai-lab/morel-flash",
@@ -3446,6 +3501,17 @@
     "description": "Release 0.178.0-alpha.6",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-15T07:59:02+00:00"
+  },
+  {
+    "id": "b3f3f4185abb2e7d634ee8d9",
+    "title": "viczx1/viczx-sculpt",
+    "url": "https://github.com/viczx1/viczx-sculpt",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-14T16:38:06+00:00",
+    "stars_at_discovery": 22,
+    "description": "Text-to-3D modelling engine for AI agents: scripts become textured, rigged glTF models. MCP server, no GPU, 5 MB, Rust.",
+    "first_seen_at": "2026-12-20T01:52:27+00:00"
   },
   {
     "id": "9dcabe1af8f92ce6a265da0d",
