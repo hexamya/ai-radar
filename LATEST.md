@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1102**
+Archive size: **1104**
 
 ## Lab announcements
 
@@ -49,6 +49,8 @@ Archive size: **1102**
 
 ## Software releases
 
+- 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.14](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14>)
+  - Release 0.180.0-alpha.14
 - 2026-12-20 · **OpenAI Codex** · [rust-v0.180.0-alpha.13](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13>)
   - Release 0.180.0-alpha.13
 - 2026-12-20 · **OpenAI Codex** · [0.180.0-alpha.12](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12>)
@@ -87,13 +89,13 @@ Archive size: **1102**
   - New Features Press Ctrl+X then o to hide both sidebars and focus on the conversation without losing your draft. (#68006) Use Vim-style motions to copy transcript text and press Enter to open links in select mode. (#67780, #67667) Pin Cloud tasks in the agents overview, with device-local pins available when shared sections are unavailable. (#68016, #68029) Open files and reveal them in your desktop file manager from the TUI sidebar on macOS and Linux. (#68082, #68294) Expand individual commands within grouped transcript entries. (#68270) Autocomplete MCP server names when using /mcp login.…
 - 2026-12-17 · **Ollama** · [v0.40.24](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0>)
   - What's Changed Pi: use the Ollama plugin by @hoyyeva in #19798 openai: preserve numeric constraints in Responses tool schemas by @Sampsonyu in #20564 openai: resolve tool names from preceding calls by @milennalim in #20587 discover: include macOS swap-outs in memory pressure by @Lanqiao-Luca in #19897 model/parsers: return unparsed qwen tool calls as content without tools by @jaingaurav in #20597 mlxrunner: evaluate persistent cache state during pipelined decoding by @jayd609 in #20606 llama.cpp: version bump b13396 by @dhiltgen in #20602 build: update Go toolchain and dependencies by…
-- 2026-12-17 · **OpenAI Codex** · [0.179.0-alpha.5.2](<https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.2>)
-  - Release 0.179.0-alpha.5.2
 
 ## Emerging GitHub projects
 
 - 2026-12-20 · **GitHub LLM Discovery** · [zhu-j-faceonlive/Chotu-TTS](<https://github.com/zhu-j-faceonlive/Chotu-TTS>)
   - One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.
+- 2026-12-20 · **GitHub LLM Discovery** · [darkfibr/blackadder](<https://github.com/darkfibr/blackadder>)
+  - BLACKADDER — Bare-metal C++17 + Vulkan 1.2 LLM engine for AMD RDNA2/Mesa RADV (AGPL-3.0 fork of 1picassoai/orochi). Run Meta Muse-Glimmer-1.5 (30B) at 441 tok/s prefill, 61.5 tok/s (--spec), 512K exact VRAM KV on 16 GB RX 6800 XT.
 - 2026-12-19 · **GitHub LLM Discovery** · [Sudhendra/pretrain-index](<https://github.com/Sudhendra/pretrain-index>)
   - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
 - 2026-12-19 · **GitHub LLM Discovery** · [Naton1/printer](<https://github.com/Naton1/printer>)
@@ -130,8 +132,6 @@ Archive size: **1102**
   - AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content creators and social media marketers use it to repurpose podcasts, highlight key moments, and scale vertical video publishing efficiently.
 - 2026-12-15 · **GitHub LLM Discovery** · [NitpickCode/Nitpick](<https://github.com/NitpickCode/Nitpick>)
   - Free, open-source AI code reviewer that catches real bugs and security leaks—with zero nitpicks.
-- 2026-12-15 · **GitHub LLM Discovery** · [AutonomOps/OpenDevv](<https://github.com/AutonomOps/OpenDevv>)
-  - The open-source Personal AI Software Engineer.
 
 ## Research papers (sample)
 

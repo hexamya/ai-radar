@@ -1,5 +1,16 @@
 [
   {
+    "id": "16a126252463b422a55b2184",
+    "title": "rust-v0.180.0-alpha.14",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-21T01:45:50+00:00",
+    "description": "Release 0.180.0-alpha.14",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-21T02:44:17+00:00"
+  },
+  {
     "id": "ea645de7e1a5cd7fc7f79b46",
     "title": "rust-v0.180.0-alpha.13",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
@@ -42,6 +53,17 @@
     "stars_at_discovery": 47,
     "description": "One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.",
     "first_seen_at": "2026-12-20T17:44:32+00:00"
+  },
+  {
+    "id": "796fd108220f1310adb65238",
+    "title": "darkfibr/blackadder",
+    "url": "https://github.com/darkfibr/blackadder",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-20T01:25:51+00:00",
+    "stars_at_discovery": 34,
+    "description": "BLACKADDER — Bare-metal C++17 + Vulkan 1.2 LLM engine for AMD RDNA2/Mesa RADV (AGPL-3.0 fork of 1picassoai/orochi). Run Meta Muse-Glimmer-1.5 (30B) at 441 tok/s prefill, 61.5 tok/s (--spec), 512K exact VRAM KV on 16 GB RX 6800 XT.",
+    "first_seen_at": "2026-12-21T02:44:17+00:00"
   },
   {
     "id": "3296e724656c24b3bbd5c1db",
