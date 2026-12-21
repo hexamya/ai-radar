@@ -2,10 +2,20 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1158**
+Archive size: **1170**
 
 ## Lab announcements
 
+- 2026-12-21 · **Hugging Face** · [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](<https://huggingface.co/blog/LiquidAI/lfm3-dflash2>)
+  - A Blog post by Liquid AI on Hugging Face
+- 2026-12-21 · **Hugging Face** · [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](<https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck>)
+  - A Blog post by NVIDIA on Hugging Face
+- 2026-12-21 · **OpenAI** · [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)
+  - OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
+- 2026-12-21 · **OpenAI** · [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)
+  - In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
+- 2026-12-21 · **OpenAI** · [The next generation of game development](<https://openai.com/index/next-generation-game-development>)
+  - OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
 - 2026-12-18 · **Google AI** · [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review>)
   - Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
 - 2026-12-18 · **OpenAI** · [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)
@@ -36,19 +46,13 @@ Archive size: **1158**
   - OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
 - 2026-12-17 · **Google AI** · [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app>)
   - The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.
-- 2026-12-17 · **Google AI** · [Introducing EmbeddingGemma for Biomedicine](<https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed>)
-  - EmbeddingGemma for Biomedicine
-- 2026-12-17 · **Google AI** · [What artists taught us about creative tools in 2026](<https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026>)
-  - Scrolling collage of various artistic works
-- 2026-12-17 · **OpenAI** · [PerfectTed is making AI everyone’s advantage](<https://openai.com/business/customer-stories/perfectted>)
-  - Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.
-- 2026-12-17 · **Hugging Face** · [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](<https://huggingface.co/blog/mapping-evaluation-ecosystem>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-17 · **Hugging Face** · [SmolSwarm: learning to collaborate through self-distillation](<https://huggingface.co/blog/smolswarm>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 
 ## Software releases
 
+- 2026-12-21 · **OpenAI Codex** · [0.180.0-alpha.18](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18>)
+  - Release 0.180.0-alpha.18
+- 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.17](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17>)
+  - Release 0.180.0-alpha.17
 - 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.16](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16>)
   - Release 0.180.0-alpha.16
 - 2026-12-21 · **OpenAI Codex** · [0.180.0-alpha.15](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15>)
@@ -85,15 +89,15 @@ Archive size: **1158**
   - Release 0.180.0-alpha.5
 - 2026-12-18 · **Ollama** · [v0.40.24-rc2](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2>)
   - llama.cpp: version bump b13448 (#20648)
-- 2026-12-18 · **Ollama** · [v0.40.24](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1>)
-  - MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen…
-- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.4>)
-  - Release 0.180.0-alpha.4
 
 ## Emerging GitHub projects
 
+- 2026-12-21 · **GitHub LLM Discovery** · [kyronelabs/kyrone](<https://github.com/kyronelabs/kyrone>)
+  - The touchstone for AI models: checks that the model behind an AI API is the one you pay for. Verdicts on Robinhood Chain.
 - 2026-12-21 · **GitHub LLM Discovery** · [henryk149/langchain-ai-sdk-kit](<https://github.com/henryk149/langchain-ai-sdk-kit>)
   - AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.
+- 2026-12-20 · **GitHub LLM Discovery** · [RNA4219/NemoSand](<https://github.com/RNA4219/NemoSand>)
+  - Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -\> NemoChonk-Nano-95B)
 - 2026-12-20 · **GitHub LLM Discovery** · [zhu-j-faceonlive/Chotu-TTS](<https://github.com/zhu-j-faceonlive/Chotu-TTS>)
   - One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.
 - 2026-12-20 · **GitHub LLM Discovery** · [darkfibr/blackadder](<https://github.com/darkfibr/blackadder>)
@@ -108,6 +112,8 @@ Archive size: **1158**
   - Actual's fork of llama.cpp: the engine in the Actual client
 - 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
   - Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.
+- 2026-12-17 · **GitHub LLM Discovery** · [ftooling/fcode](<https://github.com/ftooling/fcode>)
+  - Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm
 - 2026-12-17 · **GitHub LLM Discovery** · [avilabss/bitty.cool](<https://github.com/avilabss/bitty.cool>)
   - Bitty: a self-hosted assistant on your wrist, with a face made of LEDs. Wear OS, Hermes or OpenClaw, Claude Code, Codex and OpenChamber.
 - 2026-12-17 · **GitHub LLM Discovery** · [gvbytes/BlueSki](<https://github.com/gvbytes/BlueSki>)
@@ -126,12 +132,6 @@ Archive size: **1158**
   - StablEdge Me — desktop AI agent that connects directly to model APIs on your own machine. Fair Source (FSL-1.1-ALv2): each release becomes Apache-2.0 two years later.
 - 2026-12-16 · **GitHub LLM Discovery** · [yanstd888/awesome-free-ai](<https://github.com/yanstd888/awesome-free-ai>)
   - Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.
-- 2026-12-16 · **GitHub LLM Discovery** · [willsshan/kaze](<https://github.com/willsshan/kaze>)
-  - A personal agent that knows you — everything it remembers is plain Markdown in your own notes folder.
-- 2026-12-15 · **GitHub LLM Discovery** · [TianyuCodings/NanoSkydive](<https://github.com/TianyuCodings/NanoSkydive>)
-  - A nano Skydive for macOS and Linux: two off-the-shelf vision models and one tiny loop that drive your desktop, a web page or a robot arm. ~900 lines, no app, no training.
-- 2026-12-15 · **GitHub LLM Discovery** · [UniteDolphinDart/ai-youtube-shorts-generator](<https://github.com/UniteDolphinDart/ai-youtube-shorts-generator>)
-  - AI YouTube Shorts Generator is an automated video creation tool that transforms long-form videos, scripts, or prompts into vertical short-form clips with dynamic captions and scene cuts. Content creators and social media marketers use it to repurpose podcasts, highlight key moments, and scale vertical video publishing efficiently.
 
 ## Research papers (sample)
 

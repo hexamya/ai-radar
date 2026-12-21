@@ -1,5 +1,74 @@
 [
   {
+    "id": "67626c11204e8ab4f9dea6b1",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-21T18:12:39+00:00",
+    "description": "A Blog post by Liquid AI on Hugging Face",
+    "image_url": null,
+    "first_seen_at": "2026-12-21T19:26:17+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "1ec0a743002eb2569dc2b913",
+    "title": "0.180.0-alpha.18",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-21T18:08:57+00:00",
+    "description": "Release 0.180.0-alpha.18",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-21T19:26:17+00:00"
+  },
+  {
+    "id": "52890464b930b8e67fe19c59",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-21T17:08:49+00:00",
+    "description": "A Blog post by NVIDIA on Hugging Face",
+    "image_url": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+    "first_seen_at": "2026-12-21T19:26:17+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "9935b53850acd7226995d226",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-21T14:00:00+00:00",
+    "description": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "image_url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+    "first_seen_at": "2026-12-21T19:26:17+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "7782e5227b7177b9904bff65",
+    "title": "rust-v0.180.0-alpha.17",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-21T11:25:26+00:00",
+    "description": "Release 0.180.0-alpha.17",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-21T19:26:17+00:00"
+  },
+  {
+    "id": "79eb423756f5b8ad23954527",
+    "title": "kyronelabs/kyrone",
+    "url": "https://github.com/kyronelabs/kyrone",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-21T10:57:11+00:00",
+    "stars_at_discovery": 52,
+    "description": "The touchstone for AI models: checks that the model behind an AI API is the one you pay for. Verdicts on Robinhood Chain.",
+    "first_seen_at": "2026-12-21T19:26:17+00:00"
+  },
+  {
     "id": "e7baa4b8ec71e1869c2711e6",
     "title": "rust-v0.180.0-alpha.16",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16",
@@ -31,6 +100,30 @@
     "description": "Release 0.180.0-alpha.15",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-21T09:41:51+00:00"
+  },
+  {
+    "id": "446ffdd3202a17c57ae8693b",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-21T06:00:00+00:00",
+    "description": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-21T19:26:17+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "7686e777aa8296aa1571d7e9",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-21T05:44:00+00:00",
+    "description": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-21T19:26:17+00:00",
+    "page_metadata_checked": true
   },
   {
     "id": "fe374b38fa429f7eafd6afe4",
@@ -614,6 +707,17 @@
     "description": "Release 0.180.0-alpha.12",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-20T23:51:55+00:00"
+  },
+  {
+    "id": "d19c52bc9df50b588be900aa",
+    "title": "RNA4219/NemoSand",
+    "url": "https://github.com/RNA4219/NemoSand",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-20T22:17:08+00:00",
+    "stars_at_discovery": 93,
+    "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
+    "first_seen_at": "2026-12-21T19:26:17+00:00"
   },
   {
     "id": "9dd70d401ee60c488f1fa45b",
@@ -1559,6 +1663,17 @@
     "stars_at_discovery": 47,
     "description": "Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.",
     "first_seen_at": "2026-12-18T19:20:37+00:00"
+  },
+  {
+    "id": "6a3fe99e219302a031cce367",
+    "title": "ftooling/fcode",
+    "url": "https://github.com/ftooling/fcode",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-17T20:32:54+00:00",
+    "stars_at_discovery": 202,
+    "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+    "first_seen_at": "2026-12-21T19:26:17+00:00"
   },
   {
     "id": "e9702929cb1d730afd8f1478",
@@ -3360,6 +3475,28 @@
     "stars_at_discovery": 38,
     "description": "Open linear-time language model research by MoreL AI / 墨理AI — delta-rule matrix memory + decay gating + half sliding-window attention.",
     "first_seen_at": "2026-12-18T14:55:10+00:00"
+  },
+  {
+    "id": "3686d17afe9be7cec80a08d1",
+    "title": "lucss76/FaustBot-Llm-Vtuber",
+    "url": "https://github.com/lucss76/FaustBot-Llm-Vtuber",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T11:54:36+00:00",
+    "stars_at_discovery": 43,
+    "description": "FaustBot 是一个 AI 驱动的 Vtuber / 桌面伙伴。",
+    "first_seen_at": "2026-12-21T19:26:17+00:00"
+  },
+  {
+    "id": "30829f9ba1ae909c006a879b",
+    "title": "Nomad183/Ai-Manus",
+    "url": "https://github.com/Nomad183/Ai-Manus",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T11:30:36+00:00",
+    "stars_at_discovery": 45,
+    "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment",
+    "first_seen_at": "2026-12-21T19:26:17+00:00"
   },
   {
     "id": "33f75fa8623c51b024d4cc1c",
