@@ -2,12 +2,16 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1247**
+Archive size: **1255**
 
 ## Lab announcements
 
+- 2026-12-22 · **OpenAI** · [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)
+  - Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 - 2026-12-22 · **Google DeepMind** · [Bringing real-time security oversight to AI agents](<https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents>)
   - An early assessment of Google DeepMind’s built-in security oversight agent.
+- 2026-12-22 · **OpenAI** · [An update on OpenAI’s approach to safety cases](<https://openai.com/index/openai-safety-cases-update>)
+  - OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.
 - 2026-12-22 · **OpenAI** · [Opening an OpenAI Office in Canada](<https://openai.com/index/opening-an-openai-office-in-canada>)
   - OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.
 - 2026-12-21 · **Hugging Face** · [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](<https://huggingface.co/blog/LiquidAI/lfm3-dflash2>)
@@ -42,13 +46,17 @@ Archive size: **1247**
   - GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
 - 2026-12-18 · **Hugging Face** · [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
   - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
-- 2026-12-18 · **OpenAI** · [How a small wealth firm puts ChatGPT, Codex, and dots to work](<https://openai.com/business/customer-stories/abundance-wealth-counselors>)
-  - Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.
-- 2026-12-18 · **OpenAI** · [From better models to faster inference with Etched](<https://openai.com/index/faster-inference-with-etched>)
-  - OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.
 
 ## Software releases
 
+- 2026-12-22 · **OpenAI Codex** · [0.181.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1>)
+  - Release 0.181.0-alpha.1
+- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.29](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29>)
+  - Release 0.180.0-alpha.29
+- 2026-12-22 · **Anthropic Claude Code** · [v2.1.356](<https://github.com/anthropics/claude-code/releases/tag/v2.1.356>)
+  - What's changed Bug fixes and reliability improvements
+- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.28](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28>)
+  - Release 0.180.0-alpha.28
 - 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.27](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27>)
   - Release 0.180.0-alpha.27
 - 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.26](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26>)
@@ -81,14 +89,6 @@ Archive size: **1247**
   - Release 0.180.0-alpha.15
 - 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.14](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14>)
   - Release 0.180.0-alpha.14
-- 2026-12-20 · **OpenAI Codex** · [rust-v0.180.0-alpha.13](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13>)
-  - Release 0.180.0-alpha.13
-- 2026-12-20 · **OpenAI Codex** · [0.180.0-alpha.12](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.12>)
-  - Release 0.180.0-alpha.12
-- 2026-12-20 · **OpenAI Codex** · [rust-v0.180.0-alpha.11](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.11>)
-  - Release 0.180.0-alpha.11
-- 2026-12-19 · **Ollama** · [v0.40.25](<https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0>)
-  - What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner: tokenize message text that spells a control token as text by @jaingaurav in #20661 llama.cpp: version bump b13494 by @pdevine in #20676 Add muse-glimmer-1.5 by @pdevine in #20680 Full Changelog: v0.40.24...v0.40.25-rc0
 
 ## Emerging GitHub projects
 
@@ -124,14 +124,14 @@ Archive size: **1247**
   - Actual's fork of llama.cpp: the engine in the Actual client
 - 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
   - Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.
+- 2026-12-17 · **GitHub LLM Discovery** · [flufy3d/MemKernel](<https://github.com/flufy3d/MemKernel>)
+  - Memory as an operating system. Fixed-byte memory for frontier LLM agents.
 - 2026-12-17 · **GitHub LLM Discovery** · [ftooling/fcode](<https://github.com/ftooling/fcode>)
   - Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm
 - 2026-12-17 · **GitHub LLM Discovery** · [avilabss/bitty.cool](<https://github.com/avilabss/bitty.cool>)
   - Bitty: a self-hosted assistant on your wrist, with a face made of LEDs. Wear OS, Hermes or OpenClaw, Claude Code, Codex and OpenChamber.
 - 2026-12-17 · **GitHub LLM Discovery** · [gvbytes/BlueSki](<https://github.com/gvbytes/BlueSki>)
   - Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex, Claude Code, Gemini Live, Ollama, local Apple Intelligence, and more.
-- 2026-12-17 · **GitHub LLM Discovery** · [a2sys-ai/agent-studio](<https://github.com/a2sys-ai/agent-studio>)
-  - Open source software for improving AI agents
 
 ## Research papers (sample)
 
