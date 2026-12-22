@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1182**
+Archive size: **1190**
 
 ## Lab announcements
 
@@ -49,6 +49,16 @@ Archive size: **1182**
 
 ## Software releases
 
+- 2026-12-22 · **OpenAI Codex** · [rust-v0.180.0-alpha.24](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24>)
+  - Release 0.180.0-alpha.24
+- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.23](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23>)
+  - Release 0.180.0-alpha.23
+- 2026-12-22 · **Anthropic Claude Code** · [v2.1.355](<https://github.com/anthropics/claude-code/releases/tag/v2.1.355>)
+  - What's changed Bug fixes and reliability improvements
+- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.22](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22>)
+  - Release 0.180.0-alpha.22
+- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.21](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21>)
+  - Release 0.180.0-alpha.21
 - 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.20](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20>)
   - Release 0.180.0-alpha.20
 - 2026-12-21 · **OpenAI Codex** · [0.180.0-alpha.19](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19>)
@@ -79,16 +89,6 @@ Archive size: **1182**
   - Release 0.180.0-alpha.10
 - 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.9](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9>)
   - Release 0.180.0-alpha.9
-- 2026-12-18 · **Anthropic Claude Code** · [v2.1.353](<https://github.com/anthropics/claude-code/releases/tag/v2.1.353>)
-  - What's changed Skills from MCP servers are now generally available Added earlier\_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE\_CODE\_IMAGE\_THUMBNAILS=0 to turn them off Added tooltips that show a link's address on hover in fullscreen, except on third-party providers Added a hand pointer over buttons and links in…
-- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.8](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.8>)
-  - Release 0.180.0-alpha.8
-- 2026-12-18 · **vLLM** · [v0.36.0rc1](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1>)
-  - \[CI/Build\] Backport CUDA release runtime locks and torch backend sele…
-- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.7>)
-  - Release 0.180.0-alpha.7
-- 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6>)
-  - Release 0.180.0-alpha.6
 
 ## Emerging GitHub projects
 
@@ -114,6 +114,8 @@ Archive size: **1182**
   - Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.
 - 2026-12-18 · **GitHub LLM Discovery** · [51bodila/multi-model-cheat-codes](<https://github.com/51bodila/multi-model-cheat-codes>)
   - please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo
+- 2026-12-18 · **GitHub LLM Discovery** · [biomklfasery/decepticon](<https://github.com/biomklfasery/decepticon>)
+  - decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.
 - 2026-12-18 · **GitHub LLM Discovery** · [actual-computer/actual-cpp](<https://github.com/actual-computer/actual-cpp>)
   - Actual's fork of llama.cpp: the engine in the Actual client
 - 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
@@ -130,8 +132,6 @@ Archive size: **1182**
   - ⚡ 8GB VRAM Laptop -\> 186.67 tok/s Flagship 35B Uncensored Local AI Engine \| 1M Context · 99.80% Agent Prefix Cache · OpenAI-Compatible (Portable Release & Benchmarks; Full Source Coming Soon)
 - 2026-12-17 · **GitHub LLM Discovery** · [DLDX0528/muse-gateway](<https://github.com/DLDX0528/muse-gateway>)
   - 把 muse.ai 会话暴露成 OpenAI / Anthropic 兼容 API 的自托管接入包，开箱即用工具层（Cookie 转换、启动/自启、连通性验证）。
-- 2026-12-16 · **GitHub LLM Discovery** · [andrewmlu/parachute](<https://github.com/andrewmlu/parachute>)
-  - Parachute 🪂 Skydive for the rest of us. Up to 6x faster Chrome tasks with any model, from one CLI your agent can call.
 
 ## Research papers (sample)
 

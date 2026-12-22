@@ -1,5 +1,60 @@
 [
   {
+    "id": "8a972916752952311662bb67",
+    "title": "rust-v0.180.0-alpha.24",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-22T07:37:09+00:00",
+    "description": "Release 0.180.0-alpha.24",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
+  },
+  {
+    "id": "694afa7f542a14270271ce89",
+    "title": "0.180.0-alpha.23",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-22T07:26:42+00:00",
+    "description": "Release 0.180.0-alpha.23",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
+  },
+  {
+    "id": "8fbd812baa4231aec6664716",
+    "title": "v2.1.355",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.355",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-22T05:55:45+00:00",
+    "description": "What's changed Bug fixes and reliability improvements",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
+  },
+  {
+    "id": "310ac3ea23b9ad43f577b18a",
+    "title": "0.180.0-alpha.22",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-22T05:18:53+00:00",
+    "description": "Release 0.180.0-alpha.22",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
+  },
+  {
+    "id": "09afe14ecdd0f99a3c2bd51f",
+    "title": "0.180.0-alpha.21",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-22T03:51:01+00:00",
+    "description": "Release 0.180.0-alpha.21",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
+  },
+  {
     "id": "440ec67ab568f41fb29e4646",
     "title": "0.180.0-alpha.20",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20",
@@ -940,6 +995,17 @@
     "description": "What's changed Skills from MCP servers are now generally available Added earlier_results to claude -p --output-format json: the answers of earlier turns, when background work starts another turn Added ctrl+x d to deny a blocked site or command and go on to the next prompt Added image thumbnails to the fullscreen transcript in Ghostty and kitty, except on third-party providers; click to enlarge, or set CLAUDE_CODE_IMAGE_THUMBNAILS=0 to turn them off Added tooltips that show a link's address on hover in fullscreen, except on third-party providers Added a hand pointer over buttons and links in…",
     "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
     "first_seen_at": "2026-12-18T22:53:08+00:00"
+  },
+  {
+    "id": "28929771efd43c4ca264a32f",
+    "title": "biomklfasery/decepticon",
+    "url": "https://github.com/biomklfasery/decepticon",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-18T20:07:57+00:00",
+    "stars_at_discovery": 393,
+    "description": "decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
   },
   {
     "id": "f0490ce594c9a670e8019505",
@@ -2643,6 +2709,17 @@
     "first_seen_at": "2026-12-16T22:21:07+00:00"
   },
   {
+    "id": "68a3ccc43df942ad98dfd075",
+    "title": "rohitrppatil9188/ferrous-llm",
+    "url": "https://github.com/rohitrppatil9188/ferrous-llm",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-16T15:15:43+00:00",
+    "stars_at_discovery": 48,
+    "description": "From-scratch pure Rust (0 crates) + custom CUDA PTX + AVX-512 LLM & sparse MoE inference engine — 3x-6x faster than llama.cpp & Ollama on 4 GB VRAM laptops",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
+  },
+  {
     "id": "b274f631b75044d1dbb70e34",
     "title": "Hugging Face Memo Series",
     "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
@@ -2697,6 +2774,17 @@
     "description": "Tested against vLLM main at 1735c38 (#74864): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
     "image_url": "https://avatars.githubusercontent.com/u/25862682?s=60&v=4",
     "first_seen_at": "2026-12-16T14:41:33+00:00"
+  },
+  {
+    "id": "82e10199610c014b5af6fcb3",
+    "title": "yushu-ing/MacOverseas",
+    "url": "https://github.com/yushu-ing/MacOverseas",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-16T07:40:07+00:00",
+    "stars_at_discovery": 1330,
+    "description": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Maps & iCloud Private Relay on China/Global Mac (Liquid Glass · 中文/日本語/EN)",
+    "first_seen_at": "2026-12-22T07:56:08+00:00"
   },
   {
     "id": "7accc10fe78b8d0e51dc37f5",
