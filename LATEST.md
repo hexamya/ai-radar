@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1170**
+Archive size: **1182**
 
 ## Lab announcements
 
@@ -10,12 +10,18 @@ Archive size: **1170**
   - A Blog post by Liquid AI on Hugging Face
 - 2026-12-21 · **Hugging Face** · [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](<https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck>)
   - A Blog post by NVIDIA on Hugging Face
+- 2026-12-21 · **Google AI** · [70 of our most helpful tips and prompts of 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026>)
+  - Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.
 - 2026-12-21 · **OpenAI** · [Introducing OpenAI Voyager](<https://openai.com/index/voyager>)
   - OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.
 - 2026-12-21 · **OpenAI** · [GPT-Ada helps physicists make progress on decades-old problems](<https://openai.com/index/gpt-ada-physics>)
   - In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.
 - 2026-12-21 · **OpenAI** · [The next generation of game development](<https://openai.com/index/next-generation-game-development>)
   - OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.
+- 2026-12-21 · **OpenAI** · [Hebbia gets the right answer in 40% fewer steps with GPT-6.3](<https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra>)
+  - With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.
+- 2026-12-21 · **OpenAI** · [Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](<https://openai.com/index/introducing-gpt-6-2-cyber>)
+  - Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
 - 2026-12-18 · **Google AI** · [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review>)
   - Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
 - 2026-12-18 · **OpenAI** · [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)
@@ -40,15 +46,15 @@ Archive size: **1170**
   - A Blog post by NVIDIA on Hugging Face
 - 2026-12-17 · **Hugging Face** · [Adding segmentation and text-free pointing to vLLM for Molmo 3](<https://huggingface.co/blog/allenai/molmo3-vllm>)
   - A Blog post by Ai2 on Hugging Face
-- 2026-12-17 · **Hugging Face** · [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](<https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2>)
-  - A Blog post by IBM Granite on Hugging Face
-- 2026-12-17 · **OpenAI** · [Global post-election report](<https://openai.com/index/global-post-election-report>)
-  - OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.
-- 2026-12-17 · **Google AI** · [Try the new Google Finance app on iOS for real-time market data and instant insights.](<https://blog.google/products-and-platforms/products/search/google-finance-ios-app>)
-  - The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.
 
 ## Software releases
 
+- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.20](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20>)
+  - Release 0.180.0-alpha.20
+- 2026-12-21 · **OpenAI Codex** · [0.180.0-alpha.19](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19>)
+  - Release 0.180.0-alpha.19
+- 2026-12-21 · **Anthropic Claude Code** · [v2.1.354](<https://github.com/anthropics/claude-code/releases/tag/v2.1.354>)
+  - What's changed Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5 Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't…
 - 2026-12-21 · **OpenAI Codex** · [0.180.0-alpha.18](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.18>)
   - Release 0.180.0-alpha.18
 - 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.17](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17>)
@@ -83,15 +89,13 @@ Archive size: **1170**
   - Release 0.180.0-alpha.7
 - 2026-12-18 · **OpenAI Codex** · [rust-v0.180.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.6>)
   - Release 0.180.0-alpha.6
-- 2026-12-18 · **Ollama** · [v0.40.24](<https://github.com/ollama/ollama/releases/tag/v0.40.24>)
-  - MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome extension. Setup steps are on the model page. What's Changed Clef 2 now runs on Windows and Linux by @dhiltgen in #20602 ollama launch pi now sets up Pi through the Ollama plugin by @hoyyeva in #19798 More reliable tool calling through the OpenAI-compatible API by @Sampsonyu in #20564 and @milennalim in #20587 Qwen…
-- 2026-12-18 · **OpenAI Codex** · [0.180.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.5>)
-  - Release 0.180.0-alpha.5
-- 2026-12-18 · **Ollama** · [v0.40.24-rc2](<https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2>)
-  - llama.cpp: version bump b13448 (#20648)
 
 ## Emerging GitHub projects
 
+- 2026-12-21 · **GitHub LLM Discovery** · [GenesysBrainLLD/brain\_core](<https://github.com/GenesysBrainLLD/brain_core>)
+  - Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.
+- 2026-12-21 · **GitHub LLM Discovery** · [Limbo0x01/osm](<https://github.com/Limbo0x01/osm>)
+  - The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.
 - 2026-12-21 · **GitHub LLM Discovery** · [kyronelabs/kyrone](<https://github.com/kyronelabs/kyrone>)
   - The touchstone for AI models: checks that the model behind an AI API is the one you pay for. Verdicts on Robinhood Chain.
 - 2026-12-21 · **GitHub LLM Discovery** · [henryk149/langchain-ai-sdk-kit](<https://github.com/henryk149/langchain-ai-sdk-kit>)
@@ -106,6 +110,8 @@ Archive size: **1170**
   - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
 - 2026-12-19 · **GitHub LLM Discovery** · [Naton1/printer](<https://github.com/Naton1/printer>)
   - Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.
+- 2026-12-19 · **GitHub LLM Discovery** · [AliceArchiveX/CausalElastic-750B](<https://github.com/AliceArchiveX/CausalElastic-750B>)
+  - Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.
 - 2026-12-18 · **GitHub LLM Discovery** · [51bodila/multi-model-cheat-codes](<https://github.com/51bodila/multi-model-cheat-codes>)
   - please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo
 - 2026-12-18 · **GitHub LLM Discovery** · [actual-computer/actual-cpp](<https://github.com/actual-computer/actual-cpp>)
@@ -126,12 +132,6 @@ Archive size: **1170**
   - 把 muse.ai 会话暴露成 OpenAI / Anthropic 兼容 API 的自托管接入包，开箱即用工具层（Cookie 转换、启动/自启、连通性验证）。
 - 2026-12-16 · **GitHub LLM Discovery** · [andrewmlu/parachute](<https://github.com/andrewmlu/parachute>)
   - Parachute 🪂 Skydive for the rest of us. Up to 6x faster Chrome tasks with any model, from one CLI your agent can call.
-- 2026-12-16 · **GitHub LLM Discovery** · [czg1225/PEAR-Go](<https://github.com/czg1225/PEAR-Go>)
-  - PEAR-Go: Learning to Use Robots Efficiently
-- 2026-12-16 · **GitHub LLM Discovery** · [StablEdge/StablEdge](<https://github.com/StablEdge/StablEdge>)
-  - StablEdge Me — desktop AI agent that connects directly to model APIs on your own machine. Fair Source (FSL-1.1-ALv2): each release becomes Apache-2.0 two years later.
-- 2026-12-16 · **GitHub LLM Discovery** · [yanstd888/awesome-free-ai](<https://github.com/yanstd888/awesome-free-ai>)
-  - Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API.
 
 ## Research papers (sample)
 

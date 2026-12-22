@@ -1,5 +1,38 @@
 [
   {
+    "id": "440ec67ab568f41fb29e4646",
+    "title": "0.180.0-alpha.20",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-22T01:34:50+00:00",
+    "description": "Release 0.180.0-alpha.20",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
+  },
+  {
+    "id": "c131f6a61fb79df76bfe7d5e",
+    "title": "0.180.0-alpha.19",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.19",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-21T21:06:42+00:00",
+    "description": "Release 0.180.0-alpha.19",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
+  },
+  {
+    "id": "1609549fe24c1d29c73b18f6",
+    "title": "v2.1.354",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-21T19:35:06+00:00",
+    "description": "What's changed Added Claude Opus 5.6 (claude-opus-5-6), now the default Opus model on most plans and providers — 1M context, $4/$20 per Mtok Added Claude Sonnet 5.6 (claude-sonnet-5-6), now the default Sonnet model on most plans and providers — 1M context, $2/$10 per Mtok Changed Opus 5.5 and Sonnet 5.5 picks saved to your account to move to 5.6 (on Enterprise, once an admin allows it); model IDs in settings stay. To go back, use /model claude-opus-5-5 Changed effort to start at medium on Opus 5.6 and Sonnet 5.6: a level or auto-compact window you saved for Opus 5.5 or Sonnet 5.5 doesn't…",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
+  },
+  {
     "id": "67626c11204e8ab4f9dea6b1",
     "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
     "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -35,6 +68,28 @@
     "page_metadata_checked": true
   },
   {
+    "id": "bb105f9d52c7f103606bc9f1",
+    "title": "GenesysBrainLLD/brain_core",
+    "url": "https://github.com/GenesysBrainLLD/brain_core",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-21T16:34:15+00:00",
+    "stars_at_discovery": 50,
+    "description": "Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
+  },
+  {
+    "id": "f4ae65540302e79dac62dbcb",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-21T16:00:00+00:00",
+    "description": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
+  },
+  {
     "id": "9935b53850acd7226995d226",
     "title": "Introducing OpenAI Voyager",
     "url": "https://openai.com/index/voyager",
@@ -56,6 +111,17 @@
     "description": "Release 0.180.0-alpha.17",
     "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
     "first_seen_at": "2026-12-21T19:26:17+00:00"
+  },
+  {
+    "id": "7b7b20ab21fc9e46d3866a11",
+    "title": "Limbo0x01/osm",
+    "url": "https://github.com/Limbo0x01/osm",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-21T11:06:27+00:00",
+    "stars_at_discovery": 53,
+    "description": "The terminal AI agent for bug bounty, pentesting and CTF. Sandboxed commands, any model (local or API), flags proven from real output, learns from its wins. Pure Go, zero dependencies.",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
   },
   {
     "id": "79eb423756f5b8ad23954527",
@@ -687,6 +753,30 @@
     "first_seen_at": "2026-12-21T02:44:17+00:00"
   },
   {
+    "id": "8d12fe1fc95325c9ac779a82",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "description": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-22T01:41:17+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "7bcfd617ed679f324479c874",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-21T00:00:00+00:00",
+    "description": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-22T01:41:17+00:00",
+    "page_metadata_checked": true
+  },
+  {
     "id": "ea645de7e1a5cd7fc7f79b46",
     "title": "rust-v0.180.0-alpha.13",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.13",
@@ -806,6 +896,17 @@
     "description": "Release 0.180.0-alpha.10",
     "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
     "first_seen_at": "2026-12-19T06:59:00+00:00"
+  },
+  {
+    "id": "90c4f10e0cd358f393e4c13f",
+    "title": "AliceArchiveX/CausalElastic-750B",
+    "url": "https://github.com/AliceArchiveX/CausalElastic-750B",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-19T04:53:30+00:00",
+    "stars_at_discovery": 45,
+    "description": "Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
   },
   {
     "id": "e2067fa334bbfdc5f85c73a2",
@@ -3486,6 +3587,28 @@
     "stars_at_discovery": 43,
     "description": "FaustBot 是一个 AI 驱动的 Vtuber / 桌面伙伴。",
     "first_seen_at": "2026-12-21T19:26:17+00:00"
+  },
+  {
+    "id": "b99d89b1e6aee38499418f61",
+    "title": "jm4teo26/Ai-Manus",
+    "url": "https://github.com/jm4teo26/Ai-Manus",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T11:34:28+00:00",
+    "stars_at_discovery": 41,
+    "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
+  },
+  {
+    "id": "276b303a3762046f63e37d13",
+    "title": "kzari/Ai-Manus",
+    "url": "https://github.com/kzari/Ai-Manus",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-15T11:34:06+00:00",
+    "stars_at_discovery": 41,
+    "description": "AI Manus is a general-purpose AI Agent system that supports running various tools and operations in a sandbox environment",
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
   },
   {
     "id": "30829f9ba1ae909c006a879b",
@@ -6911,6 +7034,17 @@
     "image_url": "https://huggingface.co/blog/assets/phonon-15-languages/thumbnail.png",
     "first_seen_at": "2026-12-10T21:21:12+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "cb335a570ca5c6d21bff245f",
+    "title": "Firmware Vulnerability Research With Codex",
+    "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-10T00:00:00+00:00",
+    "description": "Learn how security teams use Codex to inspect firmware binaries, trace reachable attack paths, and validate findings on devices they’re authorized to test.",
+    "image_url": null,
+    "first_seen_at": "2026-12-22T01:41:17+00:00"
   },
   {
     "id": "361e2de483d07cc468862547",
