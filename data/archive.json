@@ -1,5 +1,38 @@
 [
   {
+    "id": "2324c99fbc2c3962d2560e89",
+    "title": "0.181.0-alpha.9",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-23T13:08:12+00:00",
+    "description": "Release 0.181.0-alpha.9",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-23T14:16:41+00:00"
+  },
+  {
+    "id": "fd450cbcafb8c765b8814d86",
+    "title": "0.181.0-alpha.8",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-23T11:16:36+00:00",
+    "description": "Release 0.181.0-alpha.8",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-23T14:16:41+00:00"
+  },
+  {
+    "id": "2e45f0397c3c008fca8e9c65",
+    "title": "0.181.0-alpha.7",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-23T09:22:29+00:00",
+    "description": "Release 0.181.0-alpha.7",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-23T14:16:41+00:00"
+  },
+  {
     "id": "da55052173c24ddbbd0cfb79",
     "title": "0.181.0-alpha.6",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6",
@@ -2243,6 +2276,17 @@
     "first_seen_at": "2026-12-23T00:50:17+00:00"
   },
   {
+    "id": "5d355610951cfca897c93d9c",
+    "title": "panaversity/learn-ai-vs-ai-cybersecurity",
+    "url": "https://github.com/panaversity/learn-ai-vs-ai-cybersecurity",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-20T07:36:12+00:00",
+    "stars_at_discovery": 15,
+    "description": "Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — network, servers, identity, email, cloud and its AI systems. 37 steps, your own lab only. Prepares for Cisco CCNA, CompTIA SecAI+ and Panaversity's PCCD-F. Only AI can defend against AI.",
+    "first_seen_at": "2026-12-23T14:16:41+00:00"
+  },
+  {
     "id": "86965e7c921ed47d1797739b",
     "title": "zhu-j-faceonlive/Chotu-TTS",
     "url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
@@ -2285,6 +2329,17 @@
     "stars_at_discovery": 38,
     "description": "Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.",
     "first_seen_at": "2026-12-20T13:13:55+00:00"
+  },
+  {
+    "id": "d7cc5c63f6e0eb0722a32511",
+    "title": "laolarou726/Pawsh",
+    "url": "https://github.com/laolarou726/Pawsh",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-19T11:35:48+00:00",
+    "stars_at_discovery": 35,
+    "description": "Cross-platform GPU-accelerated terminal emulator and pure-Rust SSH client built with Rust + GPUI 0.3 with many advanced features.",
+    "first_seen_at": "2026-12-23T14:16:41+00:00"
   },
   {
     "id": "3db5a452fa2a1039bf9808a0",
@@ -2406,6 +2461,17 @@
     "description": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
     "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp",
     "first_seen_at": "2026-12-18T22:53:08+00:00"
+  },
+  {
+    "id": "b685f8359f0e5cfb81c34e09",
+    "title": "Wyh-4/enterprise-rag-platform",
+    "url": "https://github.com/Wyh-4/enterprise-rag-platform",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-18T14:15:08+00:00",
+    "stars_at_discovery": 36,
+    "description": "私有化多模态 RAG 知识库平台：FastAPI 服务端 + Vue3 Web + Electron EXE，PDF/Word/Excel/PPT/图片 OCR 入库、混合检索、流式问答，Docker+Caddy 一键部署，全程通信加密。",
+    "first_seen_at": "2026-12-23T14:16:41+00:00"
   },
   {
     "id": "2628fdf97d94628e7889e7dd",

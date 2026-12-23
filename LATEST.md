@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1316**
+Archive size: **1322**
 
 ## Lab announcements
 
@@ -49,6 +49,12 @@ Archive size: **1316**
 
 ## Software releases
 
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.9](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9>)
+  - Release 0.181.0-alpha.9
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.8](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8>)
+  - Release 0.181.0-alpha.8
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7>)
+  - Release 0.181.0-alpha.7
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6>)
   - Release 0.181.0-alpha.6
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5>)
@@ -83,12 +89,6 @@ Archive size: **1316**
   - Release 0.180.0-alpha.23
 - 2026-12-22 · **Anthropic Claude Code** · [v2.1.355](<https://github.com/anthropics/claude-code/releases/tag/v2.1.355>)
   - What's changed Bug fixes and reliability improvements
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.22](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.22>)
-  - Release 0.180.0-alpha.22
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.21](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21>)
-  - Release 0.180.0-alpha.21
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.20](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.20>)
-  - Release 0.180.0-alpha.20
 
 ## Emerging GitHub projects
 
@@ -114,6 +114,8 @@ Archive size: **1316**
   - Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -\> NemoChonk-Nano-95B)
 - 2026-12-20 · **GitHub LLM Discovery** · [thom-heinrich/piratecontextprotocol](<https://github.com/thom-heinrich/piratecontextprotocol>)
   - A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.
+- 2026-12-20 · **GitHub AI Discovery** · [panaversity/learn-ai-vs-ai-cybersecurity](<https://github.com/panaversity/learn-ai-vs-ai-cybersecurity>)
+  - Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — network, servers, identity, email, cloud and its AI systems. 37 steps, your own lab only. Prepares for Cisco CCNA, CompTIA SecAI+ and Panaversity's PCCD-F. Only AI can defend against AI.
 - 2026-12-20 · **GitHub LLM Discovery** · [zhu-j-faceonlive/Chotu-TTS](<https://github.com/zhu-j-faceonlive/Chotu-TTS>)
   - One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.
 - 2026-12-20 · **GitHub LLM Discovery** · [darkfibr/blackadder](<https://github.com/darkfibr/blackadder>)
@@ -122,16 +124,14 @@ Archive size: **1316**
   - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
 - 2026-12-19 · **GitHub LLM Discovery** · [Naton1/printer](<https://github.com/Naton1/printer>)
   - Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.
+- 2026-12-19 · **GitHub LLM Discovery** · [laolarou726/Pawsh](<https://github.com/laolarou726/Pawsh>)
+  - Cross-platform GPU-accelerated terminal emulator and pure-Rust SSH client built with Rust + GPUI 0.3 with many advanced features.
 - 2026-12-19 · **GitHub LLM Discovery** · [AliceArchiveX/CausalElastic-750B](<https://github.com/AliceArchiveX/CausalElastic-750B>)
   - Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.
 - 2026-12-18 · **GitHub LLM Discovery** · [51bodila/multi-model-cheat-codes](<https://github.com/51bodila/multi-model-cheat-codes>)
   - please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo
 - 2026-12-18 · **GitHub LLM Discovery** · [biomklfasery/decepticon](<https://github.com/biomklfasery/decepticon>)
   - decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.
-- 2026-12-18 · **GitHub LLM Discovery** · [actual-computer/actual-cpp](<https://github.com/actual-computer/actual-cpp>)
-  - Actual's fork of llama.cpp: the engine in the Actual client
-- 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
-  - Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.
 
 ## Research papers (sample)
 
