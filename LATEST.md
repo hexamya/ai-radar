@@ -2,10 +2,12 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1322**
+Archive size: **1329**
 
 ## Lab announcements
 
+- 2026-12-23 · **OpenAI** · [Animating worlds](<https://openai.com/index/animating-worlds>)
+  - A deeper preview of how artists can use AI to create and refine fully editable animations.
 - 2026-12-22 · **OpenAI** · [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)
   - Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 - 2026-12-22 · **Google DeepMind** · [Bringing real-time security oversight to AI agents](<https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents>)
@@ -44,11 +46,13 @@ Archive size: **1322**
   - Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 - 2026-12-18 · **OpenAI** · [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)
   - GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
-- 2026-12-18 · **Hugging Face** · [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](<https://huggingface.co/blog/qwen4-harness-adapters>)
-  - We’re on a journey to advance and democratize artificial intelligence through open source and open science.
 
 ## Software releases
 
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.11](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11>)
+  - Release 0.181.0-alpha.11
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.10](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10>)
+  - Release 0.181.0-alpha.10
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.9](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9>)
   - Release 0.181.0-alpha.9
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.8](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8>)
@@ -85,13 +89,17 @@ Archive size: **1322**
   - Release 0.180.0-alpha.25
 - 2026-12-22 · **OpenAI Codex** · [rust-v0.180.0-alpha.24](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24>)
   - Release 0.180.0-alpha.24
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.23](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.23>)
-  - Release 0.180.0-alpha.23
-- 2026-12-22 · **Anthropic Claude Code** · [v2.1.355](<https://github.com/anthropics/claude-code/releases/tag/v2.1.355>)
-  - What's changed Bug fixes and reliability improvements
 
 ## Emerging GitHub projects
 
+- 2026-12-22 · **GitHub AI Discovery** · [marina-kaya2000/litserve](<https://github.com/marina-kaya2000/litserve>)
+  - LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.
+- 2026-12-22 · **GitHub AI Discovery** · [coolriversync/mirascope](<https://github.com/coolriversync/mirascope>)
+  - Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows and Linux.
+- 2026-12-22 · **GitHub LLM Discovery** · [erfanzar/inferrax](<https://github.com/erfanzar/inferrax>)
+  - Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
+- 2026-12-22 · **GitHub AI Discovery** · [pixelgood8656/devika](<https://github.com/pixelgood8656/devika>)
+  - For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and executes on your machine.
 - 2026-12-22 · **GitHub LLM Discovery** · [valvo2999/claude-jailbreak](<https://github.com/valvo2999/claude-jailbreak>)
   - A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
 - 2026-12-22 · **GitHub LLM Discovery** · [quanliew28/baremetal.llm](<https://github.com/quanliew28/baremetal.llm>)
@@ -124,14 +132,6 @@ Archive size: **1322**
   - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
 - 2026-12-19 · **GitHub LLM Discovery** · [Naton1/printer](<https://github.com/Naton1/printer>)
   - Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.
-- 2026-12-19 · **GitHub LLM Discovery** · [laolarou726/Pawsh](<https://github.com/laolarou726/Pawsh>)
-  - Cross-platform GPU-accelerated terminal emulator and pure-Rust SSH client built with Rust + GPUI 0.3 with many advanced features.
-- 2026-12-19 · **GitHub LLM Discovery** · [AliceArchiveX/CausalElastic-750B](<https://github.com/AliceArchiveX/CausalElastic-750B>)
-  - Run the official DeepSeek-V4.1-Flash-1214 (748B / 475 GB) directly on consumer Windows PCs from 8 GB VRAM + 32 GB RAM — no 1–2 bit GGUF, 0 GB extra disk, 4.4–7.2 tok/s decode.
-- 2026-12-18 · **GitHub LLM Discovery** · [51bodila/multi-model-cheat-codes](<https://github.com/51bodila/multi-model-cheat-codes>)
-  - please stop running 1 model on every task. multi-model agents - best stack of 2027: the top Claude, GPT or Gemini model is the brain, cheaper ones do the work - as the labs' engineers recommend, using my repo
-- 2026-12-18 · **GitHub LLM Discovery** · [biomklfasery/decepticon](<https://github.com/biomklfasery/decepticon>)
-  - decepticon: an autonomous AI red-team agent that orchestrates the full pentest workflow with LangGraph — planning, recon, verification and a reviewable evidence chain.
 
 ## Research papers (sample)
 
