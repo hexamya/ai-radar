@@ -1,5 +1,38 @@
 [
   {
+    "id": "f29c069af95f93164a8f6517",
+    "title": "0.181.0-alpha.3",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-23T00:09:55+00:00",
+    "description": "Release 0.181.0-alpha.3",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-23T00:50:17+00:00"
+  },
+  {
+    "id": "8b68d78a2e1131b365ffb226",
+    "title": "rust-v0.180.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-23T00:05:39+00:00",
+    "description": "Release 0.180.0",
+    "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
+    "first_seen_at": "2026-12-23T00:50:17+00:00"
+  },
+  {
+    "id": "32e3365aed1489f0080b7482",
+    "title": "0.181.0-alpha.2",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-22T22:36:25+00:00",
+    "description": "Release 0.181.0-alpha.2",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-23T00:50:17+00:00"
+  },
+  {
     "id": "26092782a5c3b6ce42d3e580",
     "title": "0.181.0-alpha.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
@@ -32,6 +65,17 @@
     "image_url": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
     "first_seen_at": "2026-12-22T20:54:34+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "4c9d6d2184905ad630a75cf5",
+    "title": "valvo2999/claude-jailbreak",
+    "url": "https://github.com/valvo2999/claude-jailbreak",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-22T18:53:35+00:00",
+    "stars_at_discovery": 52,
+    "description": "A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.",
+    "first_seen_at": "2026-12-23T00:50:17+00:00"
   },
   {
     "id": "bb45041cbcc5558b91ce0b84",
@@ -706,6 +750,17 @@
     "first_seen_at": "2026-12-22T15:24:05+00:00"
   },
   {
+    "id": "8871aa0833f7e90bde57420c",
+    "title": "quanliew28/baremetal.llm",
+    "url": "https://github.com/quanliew28/baremetal.llm",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-22T03:59:04+00:00",
+    "stars_at_discovery": 43,
+    "description": "We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.",
+    "first_seen_at": "2026-12-23T00:50:17+00:00"
+  },
+  {
     "id": "09afe14ecdd0f99a3c2bd51f",
     "title": "0.180.0-alpha.21",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.21",
@@ -726,6 +781,17 @@
     "description": "Release 0.180.0-alpha.20",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-22T01:41:17+00:00"
+  },
+  {
+    "id": "71502a4134528ef82f7330a8",
+    "title": "aktor-lab/weight-xray",
+    "url": "https://github.com/aktor-lab/weight-xray",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-22T01:18:16+00:00",
+    "stars_at_discovery": 76,
+    "description": "Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)",
+    "first_seen_at": "2026-12-23T00:50:17+00:00"
   },
   {
     "id": "f0d10c2831494cc6f6aca051",
@@ -1570,6 +1636,17 @@
     "description": "Release 0.180.0-alpha.11",
     "image_url": "https://avatars.githubusercontent.com/u/315518412?s=60&v=4",
     "first_seen_at": "2026-12-20T17:44:32+00:00"
+  },
+  {
+    "id": "11df0ce18fa42d2abb1b0c50",
+    "title": "thom-heinrich/piratecontextprotocol",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-20T12:23:43+00:00",
+    "stars_at_discovery": 162,
+    "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.",
+    "first_seen_at": "2026-12-23T00:50:17+00:00"
   },
   {
     "id": "86965e7c921ed47d1797739b",

@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1255**
+Archive size: **1262**
 
 ## Lab announcements
 
@@ -49,6 +49,12 @@ Archive size: **1255**
 
 ## Software releases
 
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3>)
+  - Release 0.181.0-alpha.3
+- 2026-12-23 · **OpenAI Codex** · [rust-v0.180.0](<https://github.com/openai/codex/releases/tag/rust-v0.180.0>)
+  - Release 0.180.0
+- 2026-12-22 · **OpenAI Codex** · [0.181.0-alpha.2](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2>)
+  - Release 0.181.0-alpha.2
 - 2026-12-22 · **OpenAI Codex** · [0.181.0-alpha.1](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1>)
   - Release 0.181.0-alpha.1
 - 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.29](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29>)
@@ -83,15 +89,15 @@ Archive size: **1255**
   - Release 0.180.0-alpha.18
 - 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.17](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.17>)
   - Release 0.180.0-alpha.17
-- 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.16](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.16>)
-  - Release 0.180.0-alpha.16
-- 2026-12-21 · **OpenAI Codex** · [0.180.0-alpha.15](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.15>)
-  - Release 0.180.0-alpha.15
-- 2026-12-21 · **OpenAI Codex** · [rust-v0.180.0-alpha.14](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.14>)
-  - Release 0.180.0-alpha.14
 
 ## Emerging GitHub projects
 
+- 2026-12-22 · **GitHub LLM Discovery** · [valvo2999/claude-jailbreak](<https://github.com/valvo2999/claude-jailbreak>)
+  - A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
+- 2026-12-22 · **GitHub LLM Discovery** · [quanliew28/baremetal.llm](<https://github.com/quanliew28/baremetal.llm>)
+  - We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.
+- 2026-12-22 · **GitHub LLM Discovery** · [aktor-lab/weight-xray](<https://github.com/aktor-lab/weight-xray>)
+  - Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)
 - 2026-12-21 · **GitHub LLM Discovery** · [musadosmeme/Project-Genesis](<https://github.com/musadosmeme/Project-Genesis>)
   - Artificial-life lab built for GPT-Ada: the model writes the laws of physics, evolution does the rest. Digital organisms with heritable DNA and evolvable neural brains hunt, school and learn to flee.
 - 2026-12-21 · **GitHub LLM Discovery** · [GenesysBrainLLD/brain\_core](<https://github.com/GenesysBrainLLD/brain_core>)
@@ -106,6 +112,8 @@ Archive size: **1255**
   - AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.
 - 2026-12-20 · **GitHub LLM Discovery** · [RNA4219/NemoSand](<https://github.com/RNA4219/NemoSand>)
   - Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -\> NemoChonk-Nano-95B)
+- 2026-12-20 · **GitHub LLM Discovery** · [thom-heinrich/piratecontextprotocol](<https://github.com/thom-heinrich/piratecontextprotocol>)
+  - A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.
 - 2026-12-20 · **GitHub LLM Discovery** · [zhu-j-faceonlive/Chotu-TTS](<https://github.com/zhu-j-faceonlive/Chotu-TTS>)
   - One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.
 - 2026-12-20 · **GitHub LLM Discovery** · [darkfibr/blackadder](<https://github.com/darkfibr/blackadder>)
@@ -124,14 +132,6 @@ Archive size: **1255**
   - Actual's fork of llama.cpp: the engine in the Actual client
 - 2026-12-17 · **GitHub LLM Discovery** · [ProtectorDevastate/gated-deltanet-llm-engine](<https://github.com/ProtectorDevastate/gated-deltanet-llm-engine>)
   - Gated DeltaNet LLM Engine is a linear-attention sequence engine that updates a fixed recurrent state with delta-rule edits and decay gates to cut long-context compute and KV-cache cost. AI researchers and LLM engineers use it to scale long-context training and inference efficiently alongside full-attention layers.
-- 2026-12-17 · **GitHub LLM Discovery** · [flufy3d/MemKernel](<https://github.com/flufy3d/MemKernel>)
-  - Memory as an operating system. Fixed-byte memory for frontier LLM agents.
-- 2026-12-17 · **GitHub LLM Discovery** · [ftooling/fcode](<https://github.com/ftooling/fcode>)
-  - Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm
-- 2026-12-17 · **GitHub LLM Discovery** · [avilabss/bitty.cool](<https://github.com/avilabss/bitty.cool>)
-  - Bitty: a self-hosted assistant on your wrist, with a face made of LEDs. Wear OS, Hermes or OpenClaw, Claude Code, Codex and OpenChamber.
-- 2026-12-17 · **GitHub LLM Discovery** · [gvbytes/BlueSki](<https://github.com/gvbytes/BlueSki>)
-  - Free, open-source macOS alternative to OpenAI's Skydive, built natively in Swift and Rust. Works with Antigravity, Codex, Claude Code, Gemini Live, Ollama, local Apple Intelligence, and more.
 
 ## Research papers (sample)
 
