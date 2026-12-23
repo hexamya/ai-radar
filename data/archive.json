@@ -1,5 +1,27 @@
 [
   {
+    "id": "c6c4fc66e11ef4b3c08bed28",
+    "title": "0.181.0-alpha.13",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-23T23:48:49+00:00",
+    "description": "Release 0.181.0-alpha.13",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-23T23:56:19+00:00"
+  },
+  {
+    "id": "6c0bbecd2084b7d70776960d",
+    "title": "0.181.0-alpha.12",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-23T21:22:12+00:00",
+    "description": "Release 0.181.0-alpha.12",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-23T23:56:19+00:00"
+  },
+  {
     "id": "9903d1ce94151d5104f349db",
     "title": "0.181.0-alpha.11",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11",
@@ -2330,6 +2352,17 @@
     "stars_at_discovery": 93,
     "description": "Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -> NemoChonk-Nano-95B)",
     "first_seen_at": "2026-12-21T19:26:17+00:00"
+  },
+  {
+    "id": "83b4b3b0a71b560abcbcffec",
+    "title": "ProjectDMX/BigRabbit",
+    "url": "https://github.com/ProjectDMX/BigRabbit",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-20T18:23:58+00:00",
+    "stars_at_discovery": 34,
+    "description": "Open-source inference engine for running multiple AI agents in parallel on a single consumer GPU, with built-in white-box safety monitoring.",
+    "first_seen_at": "2026-12-23T23:56:19+00:00"
   },
   {
     "id": "9dd70d401ee60c488f1fa45b",

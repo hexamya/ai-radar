@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1329**
+Archive size: **1332**
 
 ## Lab announcements
 
@@ -49,6 +49,10 @@ Archive size: **1329**
 
 ## Software releases
 
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.13](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13>)
+  - Release 0.181.0-alpha.13
+- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.12](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12>)
+  - Release 0.181.0-alpha.12
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.11](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11>)
   - Release 0.181.0-alpha.11
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.10](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10>)
@@ -85,10 +89,6 @@ Archive size: **1329**
   - Release 0.180.0-alpha.27
 - 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.26](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26>)
   - Release 0.180.0-alpha.26
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.25](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.25>)
-  - Release 0.180.0-alpha.25
-- 2026-12-22 · **OpenAI Codex** · [rust-v0.180.0-alpha.24](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.24>)
-  - Release 0.180.0-alpha.24
 
 ## Emerging GitHub projects
 
@@ -120,6 +120,8 @@ Archive size: **1329**
   - AI engineering Agent Skills for Vercel AI SDK v4, LangChain, LangGraph, RAG pipelines, hybrid vector search, and local LLM orchestration.
 - 2026-12-20 · **GitHub LLM Discovery** · [RNA4219/NemoSand](<https://github.com/RNA4219/NemoSand>)
   - Zero-copy cross-tokenizer, cross-architecture Conditional Memory (Engram) grafting onto frozen LLMs (DeepSeek-V4.1 196.6B Engram -\> NemoChonk-Nano-95B)
+- 2026-12-20 · **GitHub LLM Discovery** · [ProjectDMX/BigRabbit](<https://github.com/ProjectDMX/BigRabbit>)
+  - Open-source inference engine for running multiple AI agents in parallel on a single consumer GPU, with built-in white-box safety monitoring.
 - 2026-12-20 · **GitHub LLM Discovery** · [thom-heinrich/piratecontextprotocol](<https://github.com/thom-heinrich/piratecontextprotocol>)
   - A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.
 - 2026-12-20 · **GitHub AI Discovery** · [panaversity/learn-ai-vs-ai-cybersecurity](<https://github.com/panaversity/learn-ai-vs-ai-cybersecurity>)
@@ -130,8 +132,6 @@ Archive size: **1329**
   - BLACKADDER — Bare-metal C++17 + Vulkan 1.2 LLM engine for AMD RDNA2/Mesa RADV (AGPL-3.0 fork of 1picassoai/orochi). Run Meta Muse-Glimmer-1.5 (30B) at 441 tok/s prefill, 61.5 tok/s (--spec), 512K exact VRAM KV on 16 GB RX 6800 XT.
 - 2026-12-19 · **GitHub LLM Discovery** · [Sudhendra/pretrain-index](<https://github.com/Sudhendra/pretrain-index>)
   - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
-- 2026-12-19 · **GitHub LLM Discovery** · [Naton1/printer](<https://github.com/Naton1/printer>)
-  - Self-hosted runtime for long-lived, autonomous LLM trading agents, each with its own memory, risk limits, and position book, plus background monitoring and reviews. Records every agent run, tool call, and order, viewable in a web dashboard. Supports paper and live trading in stocks, options, crypto, and prediction markets.
 
 ## Research papers (sample)
 
