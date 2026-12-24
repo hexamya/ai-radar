@@ -2,12 +2,14 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1332**
+Archive size: **1342**
 
 ## Lab announcements
 
 - 2026-12-23 · **OpenAI** · [Animating worlds](<https://openai.com/index/animating-worlds>)
   - A deeper preview of how artists can use AI to create and refine fully editable animations.
+- 2026-12-23 · **OpenAI** · [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)
+  - OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
 - 2026-12-22 · **OpenAI** · [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](<https://openai.com/index/chatgpt-financial-services-updates>)
   - Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.
 - 2026-12-22 · **Google DeepMind** · [Bringing real-time security oversight to AI agents](<https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents>)
@@ -44,11 +46,17 @@ Archive size: **1332**
   - A Blog post by NVIDIA on Hugging Face
 - 2026-12-18 · **OpenAI** · [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)
   - Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
-- 2026-12-18 · **OpenAI** · [Qodo reviews code 1.5x as fast with 50% fewer tokens](<https://openai.com/business/customer-stories/qodo>)
-  - GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.
 
 ## Software releases
 
+- 2026-12-24 · **Anthropic Claude Code** · [v2.1.358](<https://github.com/anthropics/claude-code/releases/tag/v2.1.358>)
+  - What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf \*, instead of asking or refusing
+- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.15](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15>)
+  - Release 0.181.0-alpha.15
+- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.14](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14>)
+  - Release 0.181.0-alpha.14
+- 2026-12-24 · **Ollama** · [v0.40.26-rc0](<https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0>)
+  - parsers: new improved version of Muse Glimmer tool calling (#20855)
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.13](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13>)
   - Release 0.181.0-alpha.13
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.12](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12>)
@@ -81,17 +89,15 @@ Archive size: **1332**
   - Release 0.181.0-alpha.1
 - 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.29](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.29>)
   - Release 0.180.0-alpha.29
-- 2026-12-22 · **Anthropic Claude Code** · [v2.1.356](<https://github.com/anthropics/claude-code/releases/tag/v2.1.356>)
-  - What's changed Bug fixes and reliability improvements
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.28](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.28>)
-  - Release 0.180.0-alpha.28
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.27](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.27>)
-  - Release 0.180.0-alpha.27
-- 2026-12-22 · **OpenAI Codex** · [0.180.0-alpha.26](<https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.26>)
-  - Release 0.180.0-alpha.26
 
 ## Emerging GitHub projects
 
+- 2026-12-23 · **GitHub LLM Discovery** · [mingzi206-gh/AetherHub](<https://github.com/mingzi206-gh/AetherHub>)
+  - Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.
+- 2026-12-23 · **GitHub LLM Discovery** · [Fliplabink/fliplab](<https://github.com/Fliplabink/fliplab>)
+  - Marketplace for AI inference: GPU miners serve open-weight models, back their work with a stake, and are checked by samples.
+- 2026-12-23 · **GitHub LLM Discovery** · [haggair/agentic-ai-course](<https://github.com/haggair/agentic-ai-course>)
+  - Lecture slides for the course 'Agentic AI: From First Principles to Production', based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937). CC BY-SA 4.0.
 - 2026-12-22 · **GitHub AI Discovery** · [marina-kaya2000/litserve](<https://github.com/marina-kaya2000/litserve>)
   - LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.
 - 2026-12-22 · **GitHub AI Discovery** · [coolriversync/mirascope](<https://github.com/coolriversync/mirascope>)
@@ -126,12 +132,6 @@ Archive size: **1332**
   - A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do.
 - 2026-12-20 · **GitHub AI Discovery** · [panaversity/learn-ai-vs-ai-cybersecurity](<https://github.com/panaversity/learn-ai-vs-ai-cybersecurity>)
   - Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — network, servers, identity, email, cloud and its AI systems. 37 steps, your own lab only. Prepares for Cisco CCNA, CompTIA SecAI+ and Panaversity's PCCD-F. Only AI can defend against AI.
-- 2026-12-20 · **GitHub LLM Discovery** · [zhu-j-faceonlive/Chotu-TTS](<https://github.com/zhu-j-faceonlive/Chotu-TTS>)
-  - One-megabyte streaming text-to-speech (TTS). Runs ~100x real time on a single CPU core, offline, in Python or in the browser via ONNX + WebAssembly. Built for LLM voice agents and edge devices.
-- 2026-12-20 · **GitHub LLM Discovery** · [darkfibr/blackadder](<https://github.com/darkfibr/blackadder>)
-  - BLACKADDER — Bare-metal C++17 + Vulkan 1.2 LLM engine for AMD RDNA2/Mesa RADV (AGPL-3.0 fork of 1picassoai/orochi). Run Meta Muse-Glimmer-1.5 (30B) at 441 tok/s prefill, 61.5 tok/s (--spec), 512K exact VRAM KV on 16 GB RX 6800 XT.
-- 2026-12-19 · **GitHub LLM Discovery** · [Sudhendra/pretrain-index](<https://github.com/Sudhendra/pretrain-index>)
-  - Markdown-first pre-training knowledge base & lite-graph: 332 specs, 1,343 edges, 24 frontier lab fleets, 750 live-verified sources, REST/Scalar API & MCP
 
 ## Research papers (sample)
 

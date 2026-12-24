@@ -1,5 +1,49 @@
 [
   {
+    "id": "cf480c31f40ebb2847beaf1b",
+    "title": "v2.1.358",
+    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.358",
+    "source": "Anthropic Claude Code",
+    "kind": "release",
+    "published_at": "2026-12-24T03:55:01+00:00",
+    "description": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
+    "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
+  },
+  {
+    "id": "6845db9e014556338a2b2483",
+    "title": "0.181.0-alpha.15",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-24T03:38:00+00:00",
+    "description": "Release 0.181.0-alpha.15",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
+  },
+  {
+    "id": "09352137d5064cb0485f1528",
+    "title": "0.181.0-alpha.14",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-24T01:44:05+00:00",
+    "description": "Release 0.181.0-alpha.14",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
+  },
+  {
+    "id": "b4cbb8037e3b6e4807b6ceb9",
+    "title": "v0.40.26-rc0",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-24T01:23:21+00:00",
+    "description": "parsers: new improved version of Muse Glimmer tool calling (#20855)",
+    "image_url": "https://avatars.githubusercontent.com/u/251292?s=60&v=4",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
+  },
+  {
     "id": "c6c4fc66e11ef4b3c08bed28",
     "title": "0.181.0-alpha.13",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13",
@@ -55,6 +99,17 @@
     "first_seen_at": "2026-12-23T14:16:41+00:00"
   },
   {
+    "id": "1e63d5ebba06203f25bfa754",
+    "title": "mingzi206-gh/AetherHub",
+    "url": "https://github.com/mingzi206-gh/AetherHub",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T11:25:45+00:00",
+    "stars_at_discovery": 28,
+    "description": "Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
+  },
+  {
     "id": "fd450cbcafb8c765b8814d86",
     "title": "0.181.0-alpha.8",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8",
@@ -64,6 +119,17 @@
     "description": "Release 0.181.0-alpha.8",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-23T14:16:41+00:00"
+  },
+  {
+    "id": "dc32d15ba08b0ee1ced5eceb",
+    "title": "Fliplabink/fliplab",
+    "url": "https://github.com/Fliplabink/fliplab",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T11:12:08+00:00",
+    "stars_at_discovery": 29,
+    "description": "Marketplace for AI inference: GPU miners serve open-weight models, back their work with a stake, and are checked by samples.",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "2e45f0397c3c008fca8e9c65",
@@ -86,6 +152,17 @@
     "description": "Release 0.181.0-alpha.6",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-23T06:37:50+00:00"
+  },
+  {
+    "id": "c02479d296cc0795d6f2f1a1",
+    "title": "haggair/agentic-ai-course",
+    "url": "https://github.com/haggair/agentic-ai-course",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T06:22:57+00:00",
+    "stars_at_discovery": 27,
+    "description": "Lecture slides for the course 'Agentic AI: From First Principles to Production', based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937). CC BY-SA 4.0.",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "f9c97c9dd315a1f34404c73d",
@@ -702,6 +779,18 @@
     "description": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
     "image_url": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
     "first_seen_at": "2026-12-23T19:58:47+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "4fab33da78714cc20d4d123f",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI",
+    "kind": "news",
+    "published_at": "2026-12-23T00:00:00+00:00",
+    "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+    "first_seen_at": "2026-12-24T03:58:38+00:00",
     "page_metadata_checked": true
   },
   {
@@ -2497,6 +2586,17 @@
     "first_seen_at": "2026-12-22T01:41:17+00:00"
   },
   {
+    "id": "8a0efd9f0ffcad57aa6f9210",
+    "title": "akademikecerdasanbuatan/ARTEX-INDONESIA",
+    "url": "https://github.com/akademikecerdasanbuatan/ARTEX-INDONESIA",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-18T23:43:03+00:00",
+    "stars_at_discovery": 18,
+    "description": "Platform pentest berbasis agen AI yang terotorisasi & teregulasi untuk sektor jasa keuangan di Indonesia dan di awasi oleh OJK/BI/BSSN — orchestration, not autonomy; tanpa kode eksploitasi.",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
+  },
+  {
     "id": "e2067fa334bbfdc5f85c73a2",
     "title": "rust-v0.180.0-alpha.9",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0-alpha.9",
@@ -2550,6 +2650,17 @@
     "stars_at_discovery": 33,
     "description": "Actual's fork of llama.cpp: the engine in the Actual client",
     "first_seen_at": "2026-12-19T01:45:16+00:00"
+  },
+  {
+    "id": "cb1cd6a9b3c5ddf9b7eb5827",
+    "title": "ManiraM-1/spacejump",
+    "url": "https://github.com/ManiraM-1/spacejump",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-18T18:06:20+00:00",
+    "stars_at_discovery": 32,
+    "description": "Voice-controlled AI agent for Android. Say what you want, and it taps, types and scrolls your phone for you in real time. An open-source Android take on OpenAI's Skydive.",
+    "first_seen_at": "2026-12-24T03:58:38+00:00"
   },
   {
     "id": "9682c94f8f63c69d68f7d4e5",
