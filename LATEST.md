@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1402**
+Archive size: **1407**
 
 ## Lab announcements
 
@@ -49,6 +49,12 @@ Archive size: **1402**
 
 ## Software releases
 
+- 2026-12-24 · **OpenAI Codex** · [rust-v0.181.0-alpha.18](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18>)
+  - Release 0.181.0-alpha.18
+- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.17](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17>)
+  - Release 0.181.0-alpha.17
+- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.16](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16>)
+  - Release 0.181.0-alpha.16
 - 2026-12-24 · **vLLM** · [v0.36.0rc2](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2>)
   - \[Bugfix\]\[MiniMax-M3\] Chunk eager vision tower forward to bound peak a…
 - 2026-12-24 · **Ollama** · [v0.40.26](<https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1>)
@@ -83,12 +89,6 @@ Archive size: **1402**
   - Release 0.181.0-alpha.4
 - 2026-12-23 · **Anthropic Claude Code** · [v2.1.357](<https://github.com/anthropics/claude-code/releases/tag/v2.1.357>)
   - What's changed Bug fixes and reliability improvements
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.3](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.3>)
-  - Release 0.181.0-alpha.3
-- 2026-12-23 · **OpenAI Codex** · [rust-v0.180.0](<https://github.com/openai/codex/releases/tag/rust-v0.180.0>)
-  - Release 0.180.0
-- 2026-12-22 · **OpenAI Codex** · [0.181.0-alpha.2](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.2>)
-  - Release 0.181.0-alpha.2
 
 ## Emerging GitHub projects
 
@@ -104,6 +104,8 @@ Archive size: **1402**
   - 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。
 - 2026-12-23 · **GitHub LLM Discovery** · [khang99kl/antigravity-pojia](<https://github.com/khang99kl/antigravity-pojia>)
   - Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。
+- 2026-12-23 · **GitHub AI Discovery** · [Tech-Side-Quest/phantom](<https://github.com/Tech-Side-Quest/phantom>)
+  - Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.
 - 2026-12-23 · **GitHub LLM Discovery** · [mingzi206-gh/AetherHub](<https://github.com/mingzi206-gh/AetherHub>)
   - Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.
 - 2026-12-23 · **GitHub LLM Discovery** · [Fliplabink/fliplab](<https://github.com/Fliplabink/fliplab>)
@@ -120,6 +122,8 @@ Archive size: **1402**
   - For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and executes on your machine.
 - 2026-12-22 · **GitHub LLM Discovery** · [valvo2999/claude-jailbreak](<https://github.com/valvo2999/claude-jailbreak>)
   - A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
+- 2026-12-22 · **GitHub LLM Discovery** · [cscsearching/ai-api-price-calculator](<https://github.com/cscsearching/ai-api-price-calculator>)
+  - AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。
 - 2026-12-22 · **GitHub LLM Discovery** · [Mukicheung/SymHost](<https://github.com/Mukicheung/SymHost>)
   - Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Local SQLite FTS5 Memory · 个人 AI 系统：AI 小镇多机与随身总控、三栏并发工作台与跨模型长期记忆库
 - 2026-12-22 · **GitHub LLM Discovery** · [quanliew28/baremetal.llm](<https://github.com/quanliew28/baremetal.llm>)
@@ -128,10 +132,6 @@ Archive size: **1402**
   - Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)
 - 2026-12-21 · **GitHub LLM Discovery** · [musadosmeme/Project-Genesis](<https://github.com/musadosmeme/Project-Genesis>)
   - Artificial-life lab built for GPT-Ada: the model writes the laws of physics, evolution does the rest. Digital organisms with heritable DNA and evolvable neural brains hunt, school and learn to flee.
-- 2026-12-21 · **GitHub LLM Discovery** · [GenesysBrainLLD/brain\_core](<https://github.com/GenesysBrainLLD/brain_core>)
-  - Private memory infrastructure for AI agents and applications. Share knowledge across agents with fine-grained access control, traceable sources, and built-in data masking.
-- 2026-12-21 · **GitHub LLM Discovery** · [OpenSourceAds/developer-spotlight](<https://github.com/OpenSourceAds/developer-spotlight>)
-  - Free open-source gallery & daily leaderboard of GitHub profile READMEs. AI judges every profile on new categories each day: verdicts, README screenshots, badges. Join with one PR.
 
 ## Research papers (sample)
 

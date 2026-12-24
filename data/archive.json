@@ -1,5 +1,38 @@
 [
   {
+    "id": "b85430b53cf6ab157cda7809",
+    "title": "rust-v0.181.0-alpha.18",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-24T16:55:44+00:00",
+    "description": "Release 0.181.0-alpha.18",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-24T17:41:01+00:00"
+  },
+  {
+    "id": "ca696ea036bb5d4f584d4304",
+    "title": "0.181.0-alpha.17",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-24T16:38:21+00:00",
+    "description": "Release 0.181.0-alpha.17",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-24T17:41:01+00:00"
+  },
+  {
+    "id": "f1acd6f1e37c8b44939a54e1",
+    "title": "0.181.0-alpha.16",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-24T14:59:09+00:00",
+    "description": "Release 0.181.0-alpha.16",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-24T17:41:01+00:00"
+  },
+  {
     "id": "56b91f1252eb4aa97be0ad75",
     "title": "v0.36.0rc2",
     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
@@ -724,6 +757,17 @@
     "description": "Release 0.181.0-alpha.10",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-23T19:58:47+00:00"
+  },
+  {
+    "id": "7ad411058112bf9aef0aebbc",
+    "title": "Tech-Side-Quest/phantom",
+    "url": "https://github.com/Tech-Side-Quest/phantom",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T16:22:06+00:00",
+    "stars_at_discovery": 17,
+    "description": "Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.",
+    "first_seen_at": "2026-12-24T17:41:01+00:00"
   },
   {
     "id": "2324c99fbc2c3962d2560e89",
@@ -1552,6 +1596,17 @@
     "description": "Release 0.180.0-alpha.28",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-22T20:54:34+00:00"
+  },
+  {
+    "id": "3ac79505aa06ca360ee0f84f",
+    "title": "cscsearching/ai-api-price-calculator",
+    "url": "https://github.com/cscsearching/ai-api-price-calculator",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-22T17:31:02+00:00",
+    "stars_at_discovery": 113,
+    "description": "AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。",
+    "first_seen_at": "2026-12-24T17:41:01+00:00"
   },
   {
     "id": "1f79eeb937c10e17d4ec8a6f",
