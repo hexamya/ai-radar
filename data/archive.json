@@ -1,5 +1,27 @@
 [
   {
+    "id": "ef6d24433fd1899acf5632c9",
+    "title": "v0.40.26",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-24T22:08:46+00:00",
+    "description": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-24T22:11:37+00:00"
+  },
+  {
+    "id": "3afa1613c012c0c9ec3d80d0",
+    "title": "rust-v0.181.0-alpha.19",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-24T21:06:28+00:00",
+    "description": "Release 0.181.0-alpha.19",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-24T22:11:37+00:00"
+  },
+  {
     "id": "b85430b53cf6ab157cda7809",
     "title": "rust-v0.181.0-alpha.18",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
@@ -31,6 +53,17 @@
     "description": "Release 0.181.0-alpha.16",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-24T17:41:01+00:00"
+  },
+  {
+    "id": "e6bc67d4a912a55b525b3904",
+    "title": "vixhal-baraiya/microgpt-blood",
+    "url": "https://github.com/vixhal-baraiya/microgpt-blood",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-24T14:17:46+00:00",
+    "stars_at_discovery": 45,
+    "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
+    "first_seen_at": "2026-12-24T22:11:37+00:00"
   },
   {
     "id": "56b91f1252eb4aa97be0ad75",
@@ -735,6 +768,17 @@
     "description": "Release 0.181.0-alpha.12",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-23T23:56:19+00:00"
+  },
+  {
+    "id": "9ace835ab786a7e4c5178673",
+    "title": "taylorsegell/hermes-inlay",
+    "url": "https://github.com/taylorsegell/hermes-inlay",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T20:02:55+00:00",
+    "stars_at_discovery": 41,
+    "description": "A Hermes Desktop plugin that draws charts, tables, metrics and short forms inside chat replies.",
+    "first_seen_at": "2026-12-24T22:11:37+00:00"
   },
   {
     "id": "9903d1ce94151d5104f349db",

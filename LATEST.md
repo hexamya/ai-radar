@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1407**
+Archive size: **1411**
 
 ## Lab announcements
 
@@ -49,6 +49,10 @@ Archive size: **1407**
 
 ## Software releases
 
+- 2026-12-24 · **Ollama** · [v0.40.26](<https://github.com/ollama/ollama/releases/tag/v0.40.26>)
+  - What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…
+- 2026-12-24 · **OpenAI Codex** · [rust-v0.181.0-alpha.19](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19>)
+  - Release 0.181.0-alpha.19
 - 2026-12-24 · **OpenAI Codex** · [rust-v0.181.0-alpha.18](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18>)
   - Release 0.181.0-alpha.18
 - 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.17](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17>)
@@ -85,13 +89,11 @@ Archive size: **1407**
   - Release 0.181.0-alpha.6
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5>)
   - Release 0.181.0-alpha.5
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.4](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.4>)
-  - Release 0.181.0-alpha.4
-- 2026-12-23 · **Anthropic Claude Code** · [v2.1.357](<https://github.com/anthropics/claude-code/releases/tag/v2.1.357>)
-  - What's changed Bug fixes and reliability improvements
 
 ## Emerging GitHub projects
 
+- 2026-12-24 · **GitHub AI Discovery** · [vixhal-baraiya/microgpt-blood](<https://github.com/vixhal-baraiya/microgpt-blood>)
+  - The most atomic way to train and inference a GPT in pure, dependency-free Blood
 - 2026-12-23 · **GitHub LLM Discovery** · [hawerjamon/gpt-pojia](<https://github.com/hawerjamon/gpt-pojia>)
   - GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
 - 2026-12-23 · **GitHub LLM Discovery** · [binkljinokef/claude-pojia](<https://github.com/binkljinokef/claude-pojia>)
@@ -104,6 +106,8 @@ Archive size: **1407**
   - 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。
 - 2026-12-23 · **GitHub LLM Discovery** · [khang99kl/antigravity-pojia](<https://github.com/khang99kl/antigravity-pojia>)
   - Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。
+- 2026-12-23 · **GitHub LLM Discovery** · [taylorsegell/hermes-inlay](<https://github.com/taylorsegell/hermes-inlay>)
+  - A Hermes Desktop plugin that draws charts, tables, metrics and short forms inside chat replies.
 - 2026-12-23 · **GitHub AI Discovery** · [Tech-Side-Quest/phantom](<https://github.com/Tech-Side-Quest/phantom>)
   - Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.
 - 2026-12-23 · **GitHub LLM Discovery** · [mingzi206-gh/AetherHub](<https://github.com/mingzi206-gh/AetherHub>)
@@ -128,10 +132,6 @@ Archive size: **1407**
   - Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Local SQLite FTS5 Memory · 个人 AI 系统：AI 小镇多机与随身总控、三栏并发工作台与跨模型长期记忆库
 - 2026-12-22 · **GitHub LLM Discovery** · [quanliew28/baremetal.llm](<https://github.com/quanliew28/baremetal.llm>)
   - We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.
-- 2026-12-22 · **GitHub LLM Discovery** · [aktor-lab/weight-xray](<https://github.com/aktor-lab/weight-xray>)
-  - Find and safely delete dead neurons in open-weight LLMs without downloading full shards (MIT, Aktor Lab)
-- 2026-12-21 · **GitHub LLM Discovery** · [musadosmeme/Project-Genesis](<https://github.com/musadosmeme/Project-Genesis>)
-  - Artificial-life lab built for GPT-Ada: the model writes the laws of physics, evolution does the rest. Digital organisms with heritable DNA and evolvable neural brains hunt, school and learn to flee.
 
 ## Research papers (sample)
 
