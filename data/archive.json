@@ -1,5 +1,38 @@
 [
   {
+    "id": "6794cfcb43300559e4944e3d",
+    "title": "0.181.0-alpha.21",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-25T01:50:48+00:00",
+    "description": "Release 0.181.0-alpha.21",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-25T02:30:17+00:00"
+  },
+  {
+    "id": "fbb87431ed7a57d98eeb9e5e",
+    "title": "0.181.0-alpha.20",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-25T00:00:40+00:00",
+    "description": "Release 0.181.0-alpha.20",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-25T02:30:17+00:00"
+  },
+  {
+    "id": "c65fdced01abb5267a566f1d",
+    "title": "v0.36.0",
+    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+    "source": "vLLM",
+    "kind": "release",
+    "published_at": "2026-12-24T22:26:14+00:00",
+    "description": "[CI/Build] Mirror release images to the Hugging Face container regist…",
+    "image_url": "https://avatars.githubusercontent.com/u/30755778?s=60&v=4",
+    "first_seen_at": "2026-12-25T02:30:17+00:00"
+  },
+  {
     "id": "ef6d24433fd1899acf5632c9",
     "title": "v0.40.26",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",

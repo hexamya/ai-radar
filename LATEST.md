@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1411**
+Archive size: **1414**
 
 ## Lab announcements
 
@@ -49,6 +49,12 @@ Archive size: **1411**
 
 ## Software releases
 
+- 2026-12-25 · **OpenAI Codex** · [0.181.0-alpha.21](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21>)
+  - Release 0.181.0-alpha.21
+- 2026-12-25 · **OpenAI Codex** · [0.181.0-alpha.20](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.20>)
+  - Release 0.181.0-alpha.20
+- 2026-12-24 · **vLLM** · [v0.36.0](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0>)
+  - \[CI/Build\] Mirror release images to the Hugging Face container regist…
 - 2026-12-24 · **Ollama** · [v0.40.26](<https://github.com/ollama/ollama/releases/tag/v0.40.26>)
   - What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…
 - 2026-12-24 · **OpenAI Codex** · [rust-v0.181.0-alpha.19](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19>)
@@ -83,12 +89,6 @@ Archive size: **1411**
   - Release 0.181.0-alpha.9
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.8](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.8>)
   - Release 0.181.0-alpha.8
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.7](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.7>)
-  - Release 0.181.0-alpha.7
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.6](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.6>)
-  - Release 0.181.0-alpha.6
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.5](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.5>)
-  - Release 0.181.0-alpha.5
 
 ## Emerging GitHub projects
 
