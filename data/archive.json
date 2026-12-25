@@ -3829,6 +3829,17 @@
     "first_seen_at": "2026-12-23T00:50:17+00:00"
   },
   {
+    "id": "189405d5ba4c1ac25bf7fd09",
+    "title": "svviitzerland/nginr",
+    "url": "https://github.com/svviitzerland/nginr",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-20T08:15:10+00:00",
+    "stars_at_discovery": 48,
+    "description": "Fast as nginx. Easy as Caddy. Secure for web and AI. A web server, reverse proxy, load balancer and AI gateway in Rust.",
+    "first_seen_at": "2026-12-25T16:41:25+00:00"
+  },
+  {
     "id": "5d355610951cfca897c93d9c",
     "title": "panaversity/learn-ai-vs-ai-cybersecurity",
     "url": "https://github.com/panaversity/learn-ai-vs-ai-cybersecurity",
