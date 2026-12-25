@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1466**
+Archive size: **1470**
 
 ## Lab announcements
 
@@ -92,6 +92,14 @@ Archive size: **1466**
 
 ## Emerging GitHub projects
 
+- 2026-12-25 · **GitHub LLM Discovery** · [farrashaykar/AnywhereMCP](<https://github.com/farrashaykar/AnywhereMCP>)
+  - A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.
+- 2026-12-25 · **GitHub AI Discovery** · [moysesinsan23/clickup-full-bajaren](<https://github.com/moysesinsan23/clickup-full-bajaren>)
+  - Connect AI assistants to ClickUp and call API operations through a local MCP server.
+- 2026-12-25 · **GitHub LLM Discovery** · [Heman10x-NGU/llama.blood](<https://github.com/Heman10x-NGU/llama.blood>)
+  - Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)
+- 2026-12-25 · **GitHub LLM Discovery** · [wellmade-play/deepseek-jailbreak-proxy](<https://github.com/wellmade-play/deepseek-jailbreak-proxy>)
+  - OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.
 - 2026-12-24 · **GitHub AI Discovery** · [vixhal-baraiya/microgpt-blood](<https://github.com/vixhal-baraiya/microgpt-blood>)
   - The most atomic way to train and inference a GPT in pure, dependency-free Blood
 - 2026-12-23 · **GitHub LLM Discovery** · [hawerjamon/gpt-pojia](<https://github.com/hawerjamon/gpt-pojia>)
@@ -124,14 +132,6 @@ Archive size: **1466**
   - Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
 - 2026-12-22 · **GitHub AI Discovery** · [pixelgood8656/devika](<https://github.com/pixelgood8656/devika>)
   - For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and executes on your machine.
-- 2026-12-22 · **GitHub LLM Discovery** · [valvo2999/claude-jailbreak](<https://github.com/valvo2999/claude-jailbreak>)
-  - A responsible educational guide to Claude, Claude Skills, agent skills, AI jailbreaks, prompt injection, LLM security, red teaming, and safer AI use.
-- 2026-12-22 · **GitHub LLM Discovery** · [cscsearching/ai-api-price-calculator](<https://github.com/cscsearching/ai-api-price-calculator>)
-  - AI API 中转站推荐与测评｜Claude Code 和 Codex 中转站哪个好？按模型查 GPT、Claude、Gemini、DeepSeek 中转站排名，对比可用率、首字延迟和 API 价格。便宜中转站能省多少钱？结合 Token 单价、缓存和重试成本做中转站比价。附 AI 中转站排行榜、中转站检测记录表、实测月报和离线费用计算器。
-- 2026-12-22 · **GitHub LLM Discovery** · [Mukicheung/SymHost](<https://github.com/Mukicheung/SymHost>)
-  - Your Personal AI Operating System: AI Town Desktop & iOS 26 Liquid Glass Cockpit, 3-Pane Concurrent Agent Workbench & Local SQLite FTS5 Memory · 个人 AI 系统：AI 小镇多机与随身总控、三栏并发工作台与跨模型长期记忆库
-- 2026-12-22 · **GitHub LLM Discovery** · [quanliew28/baremetal.llm](<https://github.com/quanliew28/baremetal.llm>)
-  - We deleted the operating system and the phone still runs an LLM. 🔥 No Linux. No Android. Just a Rust kernel that boots a POCO F3 straight into Qwen3.5. Also runs in QEMU, as an Android app and on your computer.
 
 ## Research papers (sample)
 

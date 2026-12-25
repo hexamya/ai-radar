@@ -1,5 +1,49 @@
 [
   {
+    "id": "665579fa7487e75b4c76710f",
+    "title": "farrashaykar/AnywhereMCP",
+    "url": "https://github.com/farrashaykar/AnywhereMCP",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-25T19:17:23+00:00",
+    "stars_at_discovery": 100,
+    "description": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.",
+    "first_seen_at": "2026-12-25T21:35:33+00:00"
+  },
+  {
+    "id": "505b575b8c9296c12171d110",
+    "title": "moysesinsan23/clickup-full-bajaren",
+    "url": "https://github.com/moysesinsan23/clickup-full-bajaren",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-25T15:53:48+00:00",
+    "stars_at_discovery": 81,
+    "description": "Connect AI assistants to ClickUp and call API operations through a local MCP server.",
+    "first_seen_at": "2026-12-25T21:35:33+00:00"
+  },
+  {
+    "id": "79457cfd428a49edd994dd64",
+    "title": "Heman10x-NGU/llama.blood",
+    "url": "https://github.com/Heman10x-NGU/llama.blood",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-25T12:11:51+00:00",
+    "stars_at_discovery": 46,
+    "description": "Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)",
+    "first_seen_at": "2026-12-25T21:35:33+00:00"
+  },
+  {
+    "id": "a8a900a248434b4f46e6e32b",
+    "title": "wellmade-play/deepseek-jailbreak-proxy",
+    "url": "https://github.com/wellmade-play/deepseek-jailbreak-proxy",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-25T09:04:29+00:00",
+    "stars_at_discovery": 51,
+    "description": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.",
+    "first_seen_at": "2026-12-25T21:35:33+00:00"
+  },
+  {
     "id": "f4a325a1a09b48ea3d43aa0d",
     "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
     "url": "https://arxiv.org/abs/2612.39937",
