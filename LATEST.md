@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1472**
+Archive size: **1474**
 
 ## Lab announcements
 
@@ -49,6 +49,8 @@ Archive size: **1472**
 
 ## Software releases
 
+- 2026-12-26 · **OpenAI Codex** · [0.181.0-alpha.23](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23>)
+  - Release 0.181.0-alpha.23
 - 2026-12-25 · **OpenAI Codex** · [0.181.0-alpha.22](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22>)
   - Release 0.181.0-alpha.22
 - 2026-12-25 · **OpenAI Codex** · [0.181.0-alpha.21](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21>)
@@ -87,8 +89,6 @@ Archive size: **1472**
   - Release 0.181.0-alpha.11
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.10](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10>)
   - Release 0.181.0-alpha.10
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.9](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.9>)
-  - Release 0.181.0-alpha.9
 
 ## Emerging GitHub projects
 
