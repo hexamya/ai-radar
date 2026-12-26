@@ -2224,6 +2224,17 @@
     "first_seen_at": "2026-12-23T00:50:17+00:00"
   },
   {
+    "id": "1f8062464da27d018297d0b7",
+    "title": "CyberTofue/Superintelligence-1",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-22T21:48:18+00:00",
+    "stars_at_discovery": 136,
+    "description": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "first_seen_at": "2026-12-26T18:59:00+00:00"
+  },
+  {
     "id": "26092782a5c3b6ce42d3e580",
     "title": "0.181.0-alpha.1",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.1",
