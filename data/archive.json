@@ -3120,6 +3120,17 @@
     "first_seen_at": "2026-12-22T01:41:17+00:00"
   },
   {
+    "id": "17e4a27e472b06e6f1e0cc5c",
+    "title": "oktin-labs/oktin",
+    "url": "https://github.com/oktin-labs/oktin",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-21T15:13:28+00:00",
+    "stars_at_discovery": 48,
+    "description": "Headless LLM inference engine (Rust runtime + native GPU kernels) — 1.13 MiB, direct SafeTensors, private by default.",
+    "first_seen_at": "2026-12-26T07:47:44+00:00"
+  },
+  {
     "id": "9935b53850acd7226995d226",
     "title": "Introducing OpenAI Voyager",
     "url": "https://openai.com/index/voyager",
