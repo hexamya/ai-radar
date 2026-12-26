@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1475**
+Archive size: **1476**
 
 ## Lab announcements
 
@@ -102,6 +102,8 @@ Archive size: **1475**
   - OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.
 - 2026-12-24 · **GitHub AI Discovery** · [vixhal-baraiya/microgpt-blood](<https://github.com/vixhal-baraiya/microgpt-blood>)
   - The most atomic way to train and inference a GPT in pure, dependency-free Blood
+- 2026-12-24 · **GitHub LLM Discovery** · [Rover1218/nova-1b](<https://github.com/Rover1218/nova-1b>)
+  - Nova-1B: a 1B code + chat language model trained from scratch on free Kaggle and Colab compute. Code, notebooks and the full story.
 - 2026-12-23 · **GitHub LLM Discovery** · [hawerjamon/gpt-pojia](<https://github.com/hawerjamon/gpt-pojia>)
   - GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
 - 2026-12-23 · **GitHub LLM Discovery** · [binkljinokef/claude-pojia](<https://github.com/binkljinokef/claude-pojia>)
@@ -130,8 +132,6 @@ Archive size: **1475**
   - Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows and Linux.
 - 2026-12-22 · **GitHub LLM Discovery** · [erfanzar/inferrax](<https://github.com/erfanzar/inferrax>)
   - Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
-- 2026-12-22 · **GitHub AI Discovery** · [pixelgood8656/devika](<https://github.com/pixelgood8656/devika>)
-  - For developers who want a local AI coding agent, Devika runs on Windows and breaks natural language tasks into steps it plans, writes, and executes on your machine.
 
 ## Research papers (sample)
 

@@ -726,6 +726,17 @@
     "first_seen_at": "2026-12-24T11:09:08+00:00"
   },
   {
+    "id": "590e467774f463a0455bdfb6",
+    "title": "Rover1218/nova-1b",
+    "url": "https://github.com/Rover1218/nova-1b",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-24T05:44:13+00:00",
+    "stars_at_discovery": 56,
+    "description": "Nova-1B: a 1B code + chat language model trained from scratch on free Kaggle and Colab compute. Code, notebooks and the full story.",
+    "first_seen_at": "2026-12-26T22:37:16+00:00"
+  },
+  {
     "id": "f4aa21de27acdcec41ef321e",
     "title": "v0.40.26",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
