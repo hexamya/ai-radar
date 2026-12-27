@@ -1,5 +1,27 @@
 [
   {
+    "id": "bced184c3a253ec41c9d4cfa",
+    "title": "rust-v0.181.0-alpha.25",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T01:41:38+00:00",
+    "description": "Release 0.181.0-alpha.25",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-27T01:52:20+00:00"
+  },
+  {
+    "id": "9c7c312deb2028d06cf18851",
+    "title": "0.181.0-alpha.24",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T01:14:50+00:00",
+    "description": "Release 0.181.0-alpha.24",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-27T01:52:20+00:00"
+  },
+  {
     "id": "cf9494b597a39fd6ec1a991f",
     "title": "0.181.0-alpha.23",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",
@@ -9,6 +31,17 @@
     "description": "Release 0.181.0-alpha.23",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-26T14:27:56+00:00"
+  },
+  {
+    "id": "be701e0c8231fd5d3303e261",
+    "title": "SachekDenis/SpinorMind",
+    "url": "https://github.com/SachekDenis/SpinorMind",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-25T20:01:52+00:00",
+    "stars_at_discovery": 43,
+    "description": "Spinor Fields Are All Attention Needed: Unified field-theoretic LLM architecture, 5 formal theorems, and live 1,038,504-token (1M) 35B MoE inference in 5.6 GB laptop RAM / >1,000 tok/s RTX 4080",
+    "first_seen_at": "2026-12-27T01:52:20+00:00"
   },
   {
     "id": "665579fa7487e75b4c76710f",

@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1476**
+Archive size: **1479**
 
 ## Lab announcements
 
@@ -49,6 +49,10 @@ Archive size: **1476**
 
 ## Software releases
 
+- 2026-12-27 · **OpenAI Codex** · [rust-v0.181.0-alpha.25](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25>)
+  - Release 0.181.0-alpha.25
+- 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.24](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24>)
+  - Release 0.181.0-alpha.24
 - 2026-12-26 · **OpenAI Codex** · [0.181.0-alpha.23](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23>)
   - Release 0.181.0-alpha.23
 - 2026-12-25 · **OpenAI Codex** · [0.181.0-alpha.22](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.22>)
@@ -85,13 +89,11 @@ Archive size: **1476**
   - Release 0.181.0-alpha.13
 - 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.12](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12>)
   - Release 0.181.0-alpha.12
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.11](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.11>)
-  - Release 0.181.0-alpha.11
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.10](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.10>)
-  - Release 0.181.0-alpha.10
 
 ## Emerging GitHub projects
 
+- 2026-12-25 · **GitHub LLM Discovery** · [SachekDenis/SpinorMind](<https://github.com/SachekDenis/SpinorMind>)
+  - Spinor Fields Are All Attention Needed: Unified field-theoretic LLM architecture, 5 formal theorems, and live 1,038,504-token (1M) 35B MoE inference in 5.6 GB laptop RAM / \>1,000 tok/s RTX 4080
 - 2026-12-25 · **GitHub LLM Discovery** · [farrashaykar/AnywhereMCP](<https://github.com/farrashaykar/AnywhereMCP>)
   - A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.
 - 2026-12-25 · **GitHub AI Discovery** · [moysesinsan23/clickup-full-bajaren](<https://github.com/moysesinsan23/clickup-full-bajaren>)
@@ -130,8 +132,6 @@ Archive size: **1476**
   - LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.
 - 2026-12-22 · **GitHub AI Discovery** · [coolriversync/mirascope](<https://github.com/coolriversync/mirascope>)
   - Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows and Linux.
-- 2026-12-22 · **GitHub LLM Discovery** · [erfanzar/inferrax](<https://github.com/erfanzar/inferrax>)
-  - Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM
 
 ## Research papers (sample)
 
