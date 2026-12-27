@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1479**
+Archive size: **1482**
 
 ## Lab announcements
 
@@ -49,6 +49,12 @@ Archive size: **1479**
 
 ## Software releases
 
+- 2026-12-27 · **OpenAI Codex** · [rust-v0.181.0-alpha.28](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28>)
+  - Release 0.181.0-alpha.28
+- 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.27](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27>)
+  - Release 0.181.0-alpha.27
+- 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.26](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26>)
+  - Release 0.181.0-alpha.26
 - 2026-12-27 · **OpenAI Codex** · [rust-v0.181.0-alpha.25](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25>)
   - Release 0.181.0-alpha.25
 - 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.24](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.24>)
@@ -83,12 +89,6 @@ Archive size: **1479**
   - Release 0.181.0-alpha.15
 - 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.14](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14>)
   - Release 0.181.0-alpha.14
-- 2026-12-24 · **Ollama** · [v0.40.26-rc0](<https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0>)
-  - parsers: new improved version of Muse Glimmer tool calling (#20855)
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.13](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.13>)
-  - Release 0.181.0-alpha.13
-- 2026-12-23 · **OpenAI Codex** · [0.181.0-alpha.12](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.12>)
-  - Release 0.181.0-alpha.12
 
 ## Emerging GitHub projects
 

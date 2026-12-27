@@ -1,5 +1,38 @@
 [
   {
+    "id": "9fb040c4a18a390d77ea730a",
+    "title": "rust-v0.181.0-alpha.28",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T07:00:49+00:00",
+    "description": "Release 0.181.0-alpha.28",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-27T07:51:49+00:00"
+  },
+  {
+    "id": "2a4fe77fd5fa9a05d1f7a5cc",
+    "title": "0.181.0-alpha.27",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T06:40:01+00:00",
+    "description": "Release 0.181.0-alpha.27",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-27T07:51:49+00:00"
+  },
+  {
+    "id": "42f1ba3a72098c4a953fe794",
+    "title": "0.181.0-alpha.26",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.26",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T04:57:17+00:00",
+    "description": "Release 0.181.0-alpha.26",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-27T07:51:49+00:00"
+  },
+  {
     "id": "bced184c3a253ec41c9d4cfa",
     "title": "rust-v0.181.0-alpha.25",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.25",
