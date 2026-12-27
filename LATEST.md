@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1486**
+Archive size: **1489**
 
 ## Lab announcements
 
@@ -49,6 +49,10 @@ Archive size: **1486**
 
 ## Software releases
 
+- 2026-12-27 · **OpenAI Codex** · [rust-v0.181.0-alpha.32](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32>)
+  - Release 0.181.0-alpha.32
+- 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.31](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31>)
+  - Release 0.181.0-alpha.31
 - 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.30](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30>)
   - Release 0.181.0-alpha.30
 - 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.29](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29>)
@@ -85,13 +89,11 @@ Archive size: **1486**
   - Release 0.181.0-alpha.16
 - 2026-12-24 · **vLLM** · [v0.36.0rc2](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2>)
   - \[Bugfix\]\[MiniMax-M3\] Chunk eager vision tower forward to bound peak a…
-- 2026-12-24 · **Ollama** · [v0.40.26](<https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1>)
-  - What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…
-- 2026-12-24 · **Anthropic Claude Code** · [v2.1.358](<https://github.com/anthropics/claude-code/releases/tag/v2.1.358>)
-  - What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf \*, instead of asking or refusing
 
 ## Emerging GitHub projects
 
+- 2026-12-26 · **GitHub LLM Discovery** · [alesha-pro/Tundra](<https://github.com/alesha-pro/Tundra>)
+  - Ampere-first LLM inference engine.
 - 2026-12-25 · **GitHub LLM Discovery** · [SachekDenis/SpinorMind](<https://github.com/SachekDenis/SpinorMind>)
   - Spinor Fields Are All Attention Needed: Unified field-theoretic LLM architecture, 5 formal theorems, and live 1,038,504-token (1M) 35B MoE inference in 5.6 GB laptop RAM / \>1,000 tok/s RTX 4080
 - 2026-12-25 · **GitHub LLM Discovery** · [farrashaykar/AnywhereMCP](<https://github.com/farrashaykar/AnywhereMCP>)
@@ -130,8 +132,6 @@ Archive size: **1486**
   - Lecture slides for the course 'Agentic AI: From First Principles to Production', based on The Hitchhiker's Guide to Agentic AI (arXiv:2606.24937). CC BY-SA 4.0.
 - 2026-12-22 · **GitHub AI Discovery** · [marina-kaya2000/litserve](<https://github.com/marina-kaya2000/litserve>)
   - LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint.
-- 2026-12-22 · **GitHub AI Discovery** · [coolriversync/mirascope](<https://github.com/coolriversync/mirascope>)
-  - Mirascope gives developers a Python toolkit for building LLM applications, with prompt templating and structured response parsing that work the same on Windows and Linux.
 
 ## Research papers (sample)
 

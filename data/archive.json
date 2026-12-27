@@ -1,5 +1,27 @@
 [
   {
+    "id": "4325d4e9d4ae5224ac5f327a",
+    "title": "rust-v0.181.0-alpha.32",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T19:07:39+00:00",
+    "description": "Release 0.181.0-alpha.32",
+    "image_url": "https://avatars.githubusercontent.com/u/14957082?s=60&v=4",
+    "first_seen_at": "2026-12-27T19:13:21+00:00"
+  },
+  {
+    "id": "1586da95983c3f9ad6728c54",
+    "title": "0.181.0-alpha.31",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T18:48:35+00:00",
+    "description": "Release 0.181.0-alpha.31",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-27T19:13:21+00:00"
+  },
+  {
     "id": "626a9cf1fa76876d35b8ec4f",
     "title": "Dedicated cryptanalysis safeguards for Gemini",
     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
@@ -98,6 +120,17 @@
     "description": "Release 0.181.0-alpha.23",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-26T14:27:56+00:00"
+  },
+  {
+    "id": "3caedc49245203b785554aec",
+    "title": "alesha-pro/Tundra",
+    "url": "https://github.com/alesha-pro/Tundra",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T08:00:49+00:00",
+    "stars_at_discovery": 79,
+    "description": "Ampere-first LLM inference engine.",
+    "first_seen_at": "2026-12-27T19:13:21+00:00"
   },
   {
     "id": "be701e0c8231fd5d3303e261",
