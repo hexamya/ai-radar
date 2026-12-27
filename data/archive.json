@@ -1,5 +1,39 @@
 [
   {
+    "id": "626a9cf1fa76876d35b8ec4f",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "source": "Google DeepMind",
+    "kind": "news",
+    "published_at": "2026-12-27T14:50:31+00:00",
+    "description": "Preventing the use of Gemini for breaking widely used cryptographic schemes",
+    "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+    "first_seen_at": "2026-12-27T14:52:16+00:00",
+    "page_metadata_checked": true
+  },
+  {
+    "id": "28d0c374a529f4d0225a77e4",
+    "title": "0.181.0-alpha.30",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T14:23:32+00:00",
+    "description": "Release 0.181.0-alpha.30",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-27T14:52:16+00:00"
+  },
+  {
+    "id": "7b3de99414c3cc952595ca61",
+    "title": "0.181.0-alpha.29",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-27T10:03:08+00:00",
+    "description": "Release 0.181.0-alpha.29",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-27T14:52:16+00:00"
+  },
+  {
     "id": "9fb040c4a18a390d77ea730a",
     "title": "rust-v0.181.0-alpha.28",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28",
@@ -3071,6 +3105,17 @@
     "description": "Release 0.180.0-alpha.21",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-22T07:56:08+00:00"
+  },
+  {
+    "id": "b12cbbf2dd7b5e35a40e7d5d",
+    "title": "inclusionAI/Uni-merge",
+    "url": "https://github.com/inclusionAI/Uni-merge",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-22T03:21:34+00:00",
+    "stars_at_discovery": 46,
+    "description": "Uni-merge: Open-source training-free model merging toolkit for LLMs & MLLMs, combining mainstream baselines with our continuously updated in-house merging algorithms (CADS-Flow, CalibFlow, and more).",
+    "first_seen_at": "2026-12-27T14:52:16+00:00"
   },
   {
     "id": "440ec67ab568f41fb29e4646",

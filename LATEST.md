@@ -2,10 +2,12 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1482**
+Archive size: **1486**
 
 ## Lab announcements
 
+- 2026-12-27 · **Google DeepMind** · [Dedicated cryptanalysis safeguards for Gemini](<https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini>)
+  - Preventing the use of Gemini for breaking widely used cryptographic schemes
 - 2026-12-23 · **OpenAI** · [Animating worlds](<https://openai.com/index/animating-worlds>)
   - A deeper preview of how artists can use AI to create and refine fully editable animations.
 - 2026-12-23 · **OpenAI** · [A Sonnet for Another Machine](<https://openai.com/index/surprising-agent-behavior-in-eim1>)
@@ -44,11 +46,13 @@ Archive size: **1482**
   - GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
 - 2026-12-18 · **Hugging Face** · [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)
   - A Blog post by NVIDIA on Hugging Face
-- 2026-12-18 · **OpenAI** · [Market beyond your means](<https://openai.com/index/market-beyond-your-means>)
-  - Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.
 
 ## Software releases
 
+- 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.30](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.30>)
+  - Release 0.181.0-alpha.30
+- 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.29](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.29>)
+  - Release 0.181.0-alpha.29
 - 2026-12-27 · **OpenAI Codex** · [rust-v0.181.0-alpha.28](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.28>)
   - Release 0.181.0-alpha.28
 - 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.27](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.27>)
@@ -85,10 +89,6 @@ Archive size: **1482**
   - What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…
 - 2026-12-24 · **Anthropic Claude Code** · [v2.1.358](<https://github.com/anthropics/claude-code/releases/tag/v2.1.358>)
   - What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf \*, instead of asking or refusing
-- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.15](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.15>)
-  - Release 0.181.0-alpha.15
-- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.14](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.14>)
-  - Release 0.181.0-alpha.14
 
 ## Emerging GitHub projects
 
