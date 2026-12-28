@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1493**
+Archive size: **1499**
 
 ## Lab announcements
 
@@ -49,6 +49,8 @@ Archive size: **1493**
 
 ## Software releases
 
+- 2026-12-28 · **OpenAI Codex** · [0.181.0-alpha.33](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33>)
+  - Release 0.181.0-alpha.33
 - 2026-12-27 · **OpenAI Codex** · [rust-v0.181.0-alpha.32](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32>)
   - Release 0.181.0-alpha.32
 - 2026-12-27 · **OpenAI Codex** · [0.181.0-alpha.31](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.31>)
@@ -87,11 +89,19 @@ Archive size: **1493**
   - Release 0.181.0-alpha.17
 - 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.16](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16>)
   - Release 0.181.0-alpha.16
-- 2026-12-24 · **vLLM** · [v0.36.0rc2](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2>)
-  - \[Bugfix\]\[MiniMax-M3\] Chunk eager vision tower forward to bound peak a…
 
 ## Emerging GitHub projects
 
+- 2026-12-26 · **GitHub LLM Discovery** · [hawerjamon/graphify](<https://github.com/hawerjamon/graphify>)
+  - What is graphify?
+- 2026-12-26 · **GitHub LLM Discovery** · [binkljinokef/anthropics-skills](<https://github.com/binkljinokef/anthropics-skills>)
+  - What are Agent Skills?
+- 2026-12-26 · **GitHub LLM Discovery** · [joranemla/system-prompts-ai-tools](<https://github.com/joranemla/system-prompts-ai-tools>)
+  - What is this archive?
+- 2026-12-26 · **GitHub LLM Discovery** · [zeeekh35k/agent-browser](<https://github.com/zeeekh35k/agent-browser>)
+  - What is agent-browser?
+- 2026-12-26 · **GitHub LLM Discovery** · [yyexee/pyrit](<https://github.com/yyexee/pyrit>)
+  - What is PyRIT?
 - 2026-12-26 · **GitHub LLM Discovery** · [alesha-pro/Tundra](<https://github.com/alesha-pro/Tundra>)
   - Ampere-first LLM inference engine.
 - 2026-12-25 · **GitHub LLM Discovery** · [SachekDenis/SpinorMind](<https://github.com/SachekDenis/SpinorMind>)
@@ -122,16 +132,6 @@ Archive size: **1493**
   - deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
 - 2026-12-23 · **GitHub LLM Discovery** · [yyexee/fanzhongli-pojia](<https://github.com/yyexee/fanzhongli-pojia>)
   - 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。
-- 2026-12-23 · **GitHub LLM Discovery** · [khang99kl/antigravity-pojia](<https://github.com/khang99kl/antigravity-pojia>)
-  - Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。
-- 2026-12-23 · **GitHub LLM Discovery** · [taylorsegell/hermes-inlay](<https://github.com/taylorsegell/hermes-inlay>)
-  - A Hermes Desktop plugin that draws charts, tables, metrics and short forms inside chat replies.
-- 2026-12-23 · **GitHub AI Discovery** · [Tech-Side-Quest/phantom](<https://github.com/Tech-Side-Quest/phantom>)
-  - Control what you hear. An experimental local audio-visual AI system for isolating selected speakers from overlapping conversations. Tech Side Quest EP.005.
-- 2026-12-23 · **GitHub LLM Discovery** · [mingzi206-gh/AetherHub](<https://github.com/mingzi206-gh/AetherHub>)
-  - Cross-platform AI compute orchestrator, universal multi-engine model deployer (llama.cpp, Strata, vLLM), unified OpenAI/Anthropic/Responses /v1 gateway, and local MCP server.
-- 2026-12-23 · **GitHub LLM Discovery** · [Fliplabink/fliplab](<https://github.com/Fliplabink/fliplab>)
-  - Marketplace for AI inference: GPU miners serve open-weight models, back their work with a stake, and are checked by samples.
 
 ## Research papers (sample)
 

@@ -1,5 +1,16 @@
 [
   {
+    "id": "3f31ccf034caa3c059b7454f",
+    "title": "0.181.0-alpha.33",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-28T07:01:10+00:00",
+    "description": "Release 0.181.0-alpha.33",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-28T10:03:24+00:00"
+  },
+  {
     "id": "4325d4e9d4ae5224ac5f327a",
     "title": "rust-v0.181.0-alpha.32",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
@@ -109,6 +120,61 @@
     "description": "Release 0.181.0-alpha.24",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-27T01:52:20+00:00"
+  },
+  {
+    "id": "cca88c815fa2c7a66b793bff",
+    "title": "hawerjamon/graphify",
+    "url": "https://github.com/hawerjamon/graphify",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T20:20:47+00:00",
+    "stars_at_discovery": 209,
+    "description": "What is graphify?",
+    "first_seen_at": "2026-12-28T10:03:24+00:00"
+  },
+  {
+    "id": "178c6a4809d3aa842276908e",
+    "title": "binkljinokef/anthropics-skills",
+    "url": "https://github.com/binkljinokef/anthropics-skills",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T20:20:26+00:00",
+    "stars_at_discovery": 207,
+    "description": "What are Agent Skills?",
+    "first_seen_at": "2026-12-28T10:03:24+00:00"
+  },
+  {
+    "id": "6756405e9fbdc5c75e7f1302",
+    "title": "joranemla/system-prompts-ai-tools",
+    "url": "https://github.com/joranemla/system-prompts-ai-tools",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T20:20:05+00:00",
+    "stars_at_discovery": 206,
+    "description": "What is this archive?",
+    "first_seen_at": "2026-12-28T10:03:24+00:00"
+  },
+  {
+    "id": "d3279f6069533a97f019e34c",
+    "title": "zeeekh35k/agent-browser",
+    "url": "https://github.com/zeeekh35k/agent-browser",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T20:19:17+00:00",
+    "stars_at_discovery": 207,
+    "description": "What is agent-browser?",
+    "first_seen_at": "2026-12-28T10:03:24+00:00"
+  },
+  {
+    "id": "98027c9b822b643ebf1aa05d",
+    "title": "yyexee/pyrit",
+    "url": "https://github.com/yyexee/pyrit",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T20:18:58+00:00",
+    "stars_at_discovery": 207,
+    "description": "What is PyRIT?",
+    "first_seen_at": "2026-12-28T10:03:24+00:00"
   },
   {
     "id": "cf9494b597a39fd6ec1a991f",
