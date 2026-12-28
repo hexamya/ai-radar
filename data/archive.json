@@ -1,5 +1,27 @@
 [
   {
+    "id": "76e1e44733a6187380640c54",
+    "title": "0.181.0-alpha.34",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34",
+    "source": "OpenAI Codex",
+    "kind": "release",
+    "published_at": "2026-12-28T18:03:38+00:00",
+    "description": "Release 0.181.0-alpha.34",
+    "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
+    "first_seen_at": "2026-12-28T20:43:15+00:00"
+  },
+  {
+    "id": "2962f1a0774c099d51eb5fc6",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-28T16:00:00+00:00",
+    "description": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp",
+    "first_seen_at": "2026-12-28T20:43:15+00:00"
+  },
+  {
     "id": "3f31ccf034caa3c059b7454f",
     "title": "0.181.0-alpha.33",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
@@ -197,6 +219,17 @@
     "stars_at_discovery": 79,
     "description": "Ampere-first LLM inference engine.",
     "first_seen_at": "2026-12-27T19:13:21+00:00"
+  },
+  {
+    "id": "b8a621d76833d809629a5a72",
+    "title": "PRoX2011/PRoX-AI",
+    "url": "https://github.com/PRoX2011/PRoX-AI",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T07:15:29+00:00",
+    "stars_at_discovery": 103,
+    "description": "Training and inference codebase for small LLMs trained from scratch",
+    "first_seen_at": "2026-12-28T20:43:15+00:00"
   },
   {
     "id": "be701e0c8231fd5d3303e261",

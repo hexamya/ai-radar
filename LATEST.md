@@ -2,10 +2,12 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1499**
+Archive size: **1502**
 
 ## Lab announcements
 
+- 2026-12-28 · **Google AI** · [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027>)
+  - Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
 - 2026-12-27 · **Google DeepMind** · [Dedicated cryptanalysis safeguards for Gemini](<https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini>)
   - Preventing the use of Gemini for breaking widely used cryptographic schemes
 - 2026-12-23 · **OpenAI** · [Animating worlds](<https://openai.com/index/animating-worlds>)
@@ -44,11 +46,11 @@ Archive size: **1499**
   - Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
 - 2026-12-18 · **OpenAI** · [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)
   - GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
-- 2026-12-18 · **Hugging Face** · [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](<https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts>)
-  - A Blog post by NVIDIA on Hugging Face
 
 ## Software releases
 
+- 2026-12-28 · **OpenAI Codex** · [0.181.0-alpha.34](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34>)
+  - Release 0.181.0-alpha.34
 - 2026-12-28 · **OpenAI Codex** · [0.181.0-alpha.33](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33>)
   - Release 0.181.0-alpha.33
 - 2026-12-27 · **OpenAI Codex** · [rust-v0.181.0-alpha.32](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32>)
@@ -87,8 +89,6 @@ Archive size: **1499**
   - Release 0.181.0-alpha.18
 - 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.17](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17>)
   - Release 0.181.0-alpha.17
-- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.16](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.16>)
-  - Release 0.181.0-alpha.16
 
 ## Emerging GitHub projects
 
@@ -104,6 +104,8 @@ Archive size: **1499**
   - What is PyRIT?
 - 2026-12-26 · **GitHub LLM Discovery** · [alesha-pro/Tundra](<https://github.com/alesha-pro/Tundra>)
   - Ampere-first LLM inference engine.
+- 2026-12-26 · **GitHub LLM Discovery** · [PRoX2011/PRoX-AI](<https://github.com/PRoX2011/PRoX-AI>)
+  - Training and inference codebase for small LLMs trained from scratch
 - 2026-12-25 · **GitHub LLM Discovery** · [SachekDenis/SpinorMind](<https://github.com/SachekDenis/SpinorMind>)
   - Spinor Fields Are All Attention Needed: Unified field-theoretic LLM architecture, 5 formal theorems, and live 1,038,504-token (1M) 35B MoE inference in 5.6 GB laptop RAM / \>1,000 tok/s RTX 4080
 - 2026-12-25 · **GitHub LLM Discovery** · [farrashaykar/AnywhereMCP](<https://github.com/farrashaykar/AnywhereMCP>)
@@ -130,8 +132,6 @@ Archive size: **1499**
   - DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。
 - 2026-12-23 · **GitHub LLM Discovery** · [zeeekh35k/deepseek-pojia](<https://github.com/zeeekh35k/deepseek-pojia>)
   - deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。
-- 2026-12-23 · **GitHub LLM Discovery** · [yyexee/fanzhongli-pojia](<https://github.com/yyexee/fanzhongli-pojia>)
-  - 反重力破甲：反重力破甲提示词 + 规则技能、IDE 等长补丁 + 模型后端改道、CLI 面板与一键回滚，v4.2.0，自测 100% 通过。
 
 ## Research papers (sample)
 
