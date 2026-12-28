@@ -804,6 +804,17 @@
     "first_seen_at": "2026-12-24T22:11:37+00:00"
   },
   {
+    "id": "fcf0dcf6f82b980e38b01b2e",
+    "title": "fonoster/answr",
+    "url": "https://github.com/fonoster/answr",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-24T20:31:37+00:00",
+    "stars_at_discovery": 47,
+    "description": "Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call.",
+    "first_seen_at": "2026-12-28T02:27:11+00:00"
+  },
+  {
     "id": "b85430b53cf6ab157cda7809",
     "title": "rust-v0.181.0-alpha.18",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18",
@@ -1495,6 +1506,17 @@
     "stars_at_discovery": 186,
     "description": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
     "first_seen_at": "2026-12-24T11:09:08+00:00"
+  },
+  {
+    "id": "3fa93ab1a56dc3651fe8ff5e",
+    "title": "binkljinokef/codex-prompts",
+    "url": "https://github.com/binkljinokef/codex-prompts",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T22:16:06+00:00",
+    "stars_at_discovery": 219,
+    "description": "A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets",
+    "first_seen_at": "2026-12-28T02:27:11+00:00"
   },
   {
     "id": "1fd6fdb1b8e499f4d532657e",
@@ -2243,6 +2265,17 @@
     "description": "Release 0.181.0-alpha.5",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-23T06:37:50+00:00"
+  },
+  {
+    "id": "3c2c4bf1abaf19fdf80cc2eb",
+    "title": "sherwinvishesh/bungee",
+    "url": "https://github.com/sherwinvishesh/bungee",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T04:07:08+00:00",
+    "stars_at_discovery": 87,
+    "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. macOS and Linux.",
+    "first_seen_at": "2026-12-28T02:27:11+00:00"
   },
   {
     "id": "f171dcc57f91fda55cb26bdd",
