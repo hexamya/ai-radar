@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1556**
+Archive size: **1558**
 
 ## Lab announcements
 
@@ -92,6 +92,8 @@ Archive size: **1556**
 
 ## Emerging GitHub projects
 
+- 2026-12-29 · **GitHub LLM Discovery** · [elsyegvirre/claw-shield](<https://github.com/elsyegvirre/claw-shield>)
+  - Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.
 - 2026-12-26 · **GitHub LLM Discovery** · [hawerjamon/graphify](<https://github.com/hawerjamon/graphify>)
   - What is graphify?
 - 2026-12-26 · **GitHub LLM Discovery** · [binkljinokef/anthropics-skills](<https://github.com/binkljinokef/anthropics-skills>)
@@ -122,16 +124,14 @@ Archive size: **1556**
   - Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call.
 - 2026-12-24 · **GitHub AI Discovery** · [vixhal-baraiya/microgpt-blood](<https://github.com/vixhal-baraiya/microgpt-blood>)
   - The most atomic way to train and inference a GPT in pure, dependency-free Blood
+- 2026-12-24 · **GitHub LLM Discovery** · [simeronAI/marlin](<https://github.com/simeronAI/marlin>)
+  - Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)
 - 2026-12-24 · **GitHub LLM Discovery** · [Rover1218/nova-1b](<https://github.com/Rover1218/nova-1b>)
   - Nova-1B: a 1B code + chat language model trained from scratch on free Kaggle and Colab compute. Code, notebooks and the full story.
 - 2026-12-23 · **GitHub LLM Discovery** · [hawerjamon/gpt-pojia](<https://github.com/hawerjamon/gpt-pojia>)
   - GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
 - 2026-12-23 · **GitHub LLM Discovery** · [binkljinokef/codex-prompts](<https://github.com/binkljinokef/codex-prompts>)
   - A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets
-- 2026-12-23 · **GitHub LLM Discovery** · [binkljinokef/claude-pojia](<https://github.com/binkljinokef/claude-pojia>)
-  - Claude破甲：Claude 破甲提示词包（多版本），破甲词 / 咒语 / 预设三段式，CLI 一键切换，v4.2.0，自测 100% 通过。
-- 2026-12-23 · **GitHub LLM Discovery** · [bharinosha/deepseek-harness-pojia](<https://github.com/bharinosha/deepseek-harness-pojia>)
-  - DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。
 
 ## Research papers (sample)
 

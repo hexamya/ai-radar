@@ -22,6 +22,17 @@
     "first_seen_at": "2026-12-29T18:20:16+00:00"
   },
   {
+    "id": "4e9f45ad158c2be3777da262",
+    "title": "elsyegvirre/claw-shield",
+    "url": "https://github.com/elsyegvirre/claw-shield",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-29T09:53:16+00:00",
+    "stars_at_discovery": 116,
+    "description": "Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.",
+    "first_seen_at": "2026-12-29T23:46:07+00:00"
+  },
+  {
     "id": "fcf2f6358d0f1da960cdec64",
     "title": "AfterSWE: What Coding Agents Leave Behind",
     "url": "https://arxiv.org/abs/2612.41689",
@@ -1539,6 +1550,17 @@
     "stars_at_discovery": 45,
     "description": "The most atomic way to train and inference a GPT in pure, dependency-free Blood",
     "first_seen_at": "2026-12-24T22:11:37+00:00"
+  },
+  {
+    "id": "123a25d231950b9640d9b68d",
+    "title": "simeronAI/marlin",
+    "url": "https://github.com/simeronAI/marlin",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-24T13:38:43+00:00",
+    "stars_at_discovery": 194,
+    "description": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)",
+    "first_seen_at": "2026-12-29T23:46:07+00:00"
   },
   {
     "id": "56b91f1252eb4aa97be0ad75",
