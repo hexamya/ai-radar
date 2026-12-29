@@ -1,5 +1,27 @@
 [
   {
+    "id": "e69ef195ac7c92080dfb1493",
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-29T15:00:00+00:00",
+    "description": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+    "first_seen_at": "2026-12-29T18:20:16+00:00"
+  },
+  {
+    "id": "cfa353ab78cfbcc42a2257a4",
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+    "source": "Google AI",
+    "kind": "news",
+    "published_at": "2026-12-29T15:00:00+00:00",
+    "description": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+    "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
+    "first_seen_at": "2026-12-29T18:20:16+00:00"
+  },
+  {
     "id": "fcf2f6358d0f1da960cdec64",
     "title": "AfterSWE: What Coding Agents Leave Behind",
     "url": "https://arxiv.org/abs/2612.41689",
@@ -2298,6 +2320,17 @@
     "description": "Release 0.181.0-alpha.9",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-23T14:16:41+00:00"
+  },
+  {
+    "id": "ee9adc78911f03b180266f1e",
+    "title": "Kzggzk/sleep-is-all-you-need",
+    "url": "https://github.com/Kzggzk/sleep-is-all-you-need",
+    "source": "GitHub AI Discovery",
+    "kind": "project",
+    "published_at": "2026-12-23T11:26:09+00:00",
+    "stars_at_discovery": 17,
+    "description": "Sleep Is All You Need 睡一觉就够了 — KZG 的大睡理论全书开源：AI 时代的睡眠经济学、想象力主权与生物资本重估。Full open-source book by KZG.",
+    "first_seen_at": "2026-12-29T18:20:16+00:00"
   },
   {
     "id": "1e63d5ebba06203f25bfa754",

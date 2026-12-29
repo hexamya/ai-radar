@@ -2,10 +2,14 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1553**
+Archive size: **1556**
 
 ## Lab announcements
 
+- 2026-12-29 · **Google AI** · [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026>)
+  - Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.
+- 2026-12-29 · **Google AI** · [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026>)
+  - Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals
 - 2026-12-28 · **Google AI** · [6 ways to stick to your 2027 resolutions with Search](<https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027>)
   - Animation with varying color backgrounds and "2027". Instead of the 0 there are different products, one at a time, and a Google search bar over each product
 - 2026-12-27 · **Google DeepMind** · [Dedicated cryptanalysis safeguards for Gemini](<https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini>)
@@ -42,10 +46,6 @@ Archive size: **1553**
   - Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
 - 2026-12-18 · **OpenAI** · [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)
   - OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
-- 2026-12-18 · **OpenAI** · [How we built Intelligent UI in ChatGPT](<https://openai.com/index/how-we-built-intelligent-ui>)
-  - Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.
-- 2026-12-18 · **OpenAI** · [Introducing GPT-Live-1.2 with full-duplex video](<https://openai.com/index/introducing-gpt-live-1-2>)
-  - GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.
 
 ## Software releases
 
