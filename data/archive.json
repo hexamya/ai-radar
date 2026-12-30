@@ -1387,6 +1387,17 @@
     "first_seen_at": "2026-12-30T03:45:11+00:00"
   },
   {
+    "id": "c196855ce95c3b64409cab43",
+    "title": "ZackO2o/XyzCode",
+    "url": "https://github.com/ZackO2o/XyzCode",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T12:49:31+00:00",
+    "stars_at_discovery": 57,
+    "description": "One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node) — Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s Undo, 6-level thinking effort, 27 professions & desktop digital egg radar.",
+    "first_seen_at": "2026-12-30T18:28:53+00:00"
+  },
+  {
     "id": "cf9494b597a39fd6ec1a991f",
     "title": "0.181.0-alpha.23",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.23",

@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1613**
+Archive size: **1614**
 
 ## Lab announcements
 
@@ -110,6 +110,8 @@ Archive size: **1613**
   - What is PyRIT?
 - 2026-12-26 · **GitHub LLM Discovery** · [LingJingMaster/CS329Z\_CN](<https://github.com/LingJingMaster/CS329Z_CN>)
   - 斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读
+- 2026-12-26 · **GitHub LLM Discovery** · [ZackO2o/XyzCode](<https://github.com/ZackO2o/XyzCode>)
+  - One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node) — Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s Undo, 6-level thinking effort, 27 professions & desktop digital egg radar.
 - 2026-12-26 · **GitHub LLM Discovery** · [alesha-pro/Tundra](<https://github.com/alesha-pro/Tundra>)
   - Ampere-first LLM inference engine.
 - 2026-12-26 · **GitHub LLM Discovery** · [PRoX2011/PRoX-AI](<https://github.com/PRoX2011/PRoX-AI>)
@@ -130,8 +132,6 @@ Archive size: **1613**
   - Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call.
 - 2026-12-24 · **GitHub AI Discovery** · [vixhal-baraiya/microgpt-blood](<https://github.com/vixhal-baraiya/microgpt-blood>)
   - The most atomic way to train and inference a GPT in pure, dependency-free Blood
-- 2026-12-24 · **GitHub LLM Discovery** · [simeronAI/marlin](<https://github.com/simeronAI/marlin>)
-  - Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)
 
 ## Research papers (sample)
 
