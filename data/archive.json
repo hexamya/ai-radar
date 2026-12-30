@@ -1,5 +1,27 @@
 [
   {
+    "id": "7158d24ecf2346125ef04b9b",
+    "title": "v0.41.0-rc1",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-30T01:05:36+00:00",
+    "description": "docs: update desktop development and app connection instructions",
+    "image_url": "https://avatars.githubusercontent.com/u/251292?s=60&v=4",
+    "first_seen_at": "2026-12-30T03:45:11+00:00"
+  },
+  {
+    "id": "ae6873b731875bac82b453bb",
+    "title": "v0.41.0-rc0",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-29T23:45:53+00:00",
+    "description": "app: replace the duplicate macOS executable with a small Squirrel lau…",
+    "image_url": "https://avatars.githubusercontent.com/u/251292?s=60&v=4",
+    "first_seen_at": "2026-12-30T03:45:11+00:00"
+  },
+  {
     "id": "e69ef195ac7c92080dfb1493",
     "title": "The latest AI news we announced in December 2026",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
@@ -616,6 +638,17 @@
     "first_seen_at": "2026-12-28T10:03:24+00:00"
   },
   {
+    "id": "55234fa45f300c4e3d15dc53",
+    "title": "ohernandezdev/pdfblood",
+    "url": "https://github.com/ohernandezdev/pdfblood",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-27T21:13:00+00:00",
+    "stars_at_discovery": 54,
+    "description": "Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program. Written in Blood.",
+    "first_seen_at": "2026-12-30T03:45:11+00:00"
+  },
+  {
     "id": "4325d4e9d4ae5224ac5f327a",
     "title": "rust-v0.181.0-alpha.32",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.32",
@@ -780,6 +813,17 @@
     "stars_at_discovery": 207,
     "description": "What is PyRIT?",
     "first_seen_at": "2026-12-28T10:03:24+00:00"
+  },
+  {
+    "id": "0ef563da6271e3e16694fad4",
+    "title": "LingJingMaster/CS329Z_CN",
+    "url": "https://github.com/LingJingMaster/CS329Z_CN",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T15:11:19+00:00",
+    "stars_at_discovery": 69,
+    "description": "斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读",
+    "first_seen_at": "2026-12-30T03:45:11+00:00"
   },
   {
     "id": "cf9494b597a39fd6ec1a991f",

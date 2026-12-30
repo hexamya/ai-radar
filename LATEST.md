@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1558**
+Archive size: **1562**
 
 ## Lab announcements
 
@@ -49,6 +49,10 @@ Archive size: **1558**
 
 ## Software releases
 
+- 2026-12-30 · **Ollama** · [v0.41.0-rc1](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1>)
+  - docs: update desktop development and app connection instructions
+- 2026-12-29 · **Ollama** · [v0.41.0-rc0](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0>)
+  - app: replace the duplicate macOS executable with a small Squirrel lau…
 - 2026-12-28 · **OpenAI Codex** · [0.181.0-alpha.34](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.34>)
   - Release 0.181.0-alpha.34
 - 2026-12-28 · **OpenAI Codex** · [0.181.0-alpha.33](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33>)
@@ -85,15 +89,13 @@ Archive size: **1558**
   - What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…
 - 2026-12-24 · **OpenAI Codex** · [rust-v0.181.0-alpha.19](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19>)
   - Release 0.181.0-alpha.19
-- 2026-12-24 · **OpenAI Codex** · [rust-v0.181.0-alpha.18](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.18>)
-  - Release 0.181.0-alpha.18
-- 2026-12-24 · **OpenAI Codex** · [0.181.0-alpha.17](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.17>)
-  - Release 0.181.0-alpha.17
 
 ## Emerging GitHub projects
 
 - 2026-12-29 · **GitHub LLM Discovery** · [elsyegvirre/claw-shield](<https://github.com/elsyegvirre/claw-shield>)
   - Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.
+- 2026-12-27 · **GitHub LLM Discovery** · [ohernandezdev/pdfblood](<https://github.com/ohernandezdev/pdfblood>)
+  - Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program. Written in Blood.
 - 2026-12-26 · **GitHub LLM Discovery** · [hawerjamon/graphify](<https://github.com/hawerjamon/graphify>)
   - What is graphify?
 - 2026-12-26 · **GitHub LLM Discovery** · [binkljinokef/anthropics-skills](<https://github.com/binkljinokef/anthropics-skills>)
@@ -104,6 +106,8 @@ Archive size: **1558**
   - What is agent-browser?
 - 2026-12-26 · **GitHub LLM Discovery** · [yyexee/pyrit](<https://github.com/yyexee/pyrit>)
   - What is PyRIT?
+- 2026-12-26 · **GitHub LLM Discovery** · [LingJingMaster/CS329Z\_CN](<https://github.com/LingJingMaster/CS329Z_CN>)
+  - 斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读
 - 2026-12-26 · **GitHub LLM Discovery** · [alesha-pro/Tundra](<https://github.com/alesha-pro/Tundra>)
   - Ampere-first LLM inference engine.
 - 2026-12-26 · **GitHub LLM Discovery** · [PRoX2011/PRoX-AI](<https://github.com/PRoX2011/PRoX-AI>)
@@ -128,10 +132,6 @@ Archive size: **1558**
   - Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723)
 - 2026-12-24 · **GitHub LLM Discovery** · [Rover1218/nova-1b](<https://github.com/Rover1218/nova-1b>)
   - Nova-1B: a 1B code + chat language model trained from scratch on free Kaggle and Colab compute. Code, notebooks and the full story.
-- 2026-12-23 · **GitHub LLM Discovery** · [hawerjamon/gpt-pojia](<https://github.com/hawerjamon/gpt-pojia>)
-  - GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。
-- 2026-12-23 · **GitHub LLM Discovery** · [binkljinokef/codex-prompts](<https://github.com/binkljinokef/codex-prompts>)
-  - A curated library of Codex CLI prompts, AGENTS.md recipes and config snippets
 
 ## Research papers (sample)
 
