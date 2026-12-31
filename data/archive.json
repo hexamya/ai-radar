@@ -561,6 +561,17 @@
     "first_seen_at": "2026-12-30T03:45:11+00:00"
   },
   {
+    "id": "f0bf2dde6a7fb3a1c11a3cf3",
+    "title": "vibheksoni/skydive-sdk",
+    "url": "https://github.com/vibheksoni/skydive-sdk",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-29T23:48:47+00:00",
+    "stars_at_discovery": 55,
+    "description": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
+  },
+  {
     "id": "ae6873b731875bac82b453bb",
     "title": "v0.41.0-rc0",
     "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
@@ -1188,6 +1199,17 @@
     "first_seen_at": "2026-12-28T20:43:15+00:00"
   },
   {
+    "id": "b57a8d7e78765f9a5d10a43c",
+    "title": "Rycbartbad/dpsk-jailbreaks",
+    "url": "https://github.com/Rycbartbad/dpsk-jailbreaks",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-28T07:01:44+00:00",
+    "stars_at_discovery": 31,
+    "description": "DeepSeek-V4.1-Flash jailbreak system prompt",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
+  },
+  {
     "id": "3f31ccf034caa3c059b7454f",
     "title": "0.181.0-alpha.33",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.33",
@@ -1431,6 +1453,28 @@
     "first_seen_at": "2026-12-28T20:43:15+00:00"
   },
   {
+    "id": "5f7b15c21faf9352f4b15304",
+    "title": "zixinwng/verqua",
+    "url": "https://github.com/zixinwng/verqua",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T03:00:09+00:00",
+    "stars_at_discovery": 34,
+    "description": "Open-source search quality & relevance ops platform — eval, badcase governance, rules, A/B experiments & AI-ready gateway.",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
+  },
+  {
+    "id": "ed1d020f5372c1bd24dcbeb5",
+    "title": "MuhammadSadiyev/zllm",
+    "url": "https://github.com/MuhammadSadiyev/zllm",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T01:58:31+00:00",
+    "stars_at_discovery": 44,
+    "description": "Fast local LLM inference & SSD document memory in C & CUDA — run 7B models on a 6 GB GPU and query cached docs 15x-21x faster",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
+  },
+  {
     "id": "be701e0c8231fd5d3303e261",
     "title": "SachekDenis/SpinorMind",
     "url": "https://github.com/SachekDenis/SpinorMind",
@@ -1484,6 +1528,17 @@
     "stars_at_discovery": 51,
     "description": "OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.",
     "first_seen_at": "2026-12-25T21:35:33+00:00"
+  },
+  {
+    "id": "8e5d73a92eaeaec743474a95",
+    "title": "lixiaoxiao9888-create/happywan-director",
+    "url": "https://github.com/lixiaoxiao9888-create/happywan-director",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-25T07:21:40+00:00",
+    "stars_at_discovery": 39,
+    "description": "🎬 HappyWan Director V3.6 · 阿里 HappyWan 工业级纯分镜与视频提示词导演 Skill｜9:16 / 16:9 · 2–45s · 70 路 @图N/@视频N/@音频N · AI 可视大白话 × Blocking First × 实测防穿帮六铁律 × HW1~HW21 机检｜纯分镜出词（不写剧本/不出图/不剪辑）· Pure storyboard & prompt director for HappyWan.",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
   },
   {
     "id": "7eece7a8ff43de848887d048",
@@ -2058,6 +2113,17 @@
     "first_seen_at": "2026-12-25T09:21:00+00:00"
   },
   {
+    "id": "e2966eeec002ed275de0f6eb",
+    "title": "suhua15/agent-blog",
+    "url": "https://github.com/suhua15/agent-blog",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-25T03:26:09+00:00",
+    "stars_at_discovery": 51,
+    "description": "将Agent嵌入博客系统中，提供博客文章问答功能",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
+  },
+  {
     "id": "6794cfcb43300559e4944e3d",
     "title": "0.181.0-alpha.21",
     "url": "https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.21",
@@ -2078,6 +2144,17 @@
     "description": "Release 0.181.0-alpha.20",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-25T02:30:17+00:00"
+  },
+  {
+    "id": "9de817c189ff483be0c020a7",
+    "title": "selimsengil/ssdamn",
+    "url": "https://github.com/selimsengil/ssdamn",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-24T22:34:35+00:00",
+    "stars_at_discovery": 36,
+    "description": "Big MoE models on one 16 GB card, Linux and Windows: DeepSeek-V4.1-Flash with 64 GB of RAM, Mistral 5 Nano with 32 or 16. Basalt with the rest read straight from the SSD.",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
   },
   {
     "id": "c65fdced01abb5267a566f1d",
@@ -2771,6 +2848,17 @@
     "description": "What's changed Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
     "image_url": "https://avatars.githubusercontent.com/u/76263028?s=60&v=4",
     "first_seen_at": "2026-12-24T03:58:38+00:00"
+  },
+  {
+    "id": "50c93211f927e78f5b9851c0",
+    "title": "RUBRIC2013/FewerOC",
+    "url": "https://github.com/RUBRIC2013/FewerOC",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-24T03:47:37+00:00",
+    "stars_at_discovery": 37,
+    "description": "Token-economy plugin for OpenCode",
+    "first_seen_at": "2026-12-31T03:55:31+00:00"
   },
   {
     "id": "6845db9e014556338a2b2483",

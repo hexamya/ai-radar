@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1614**
+Archive size: **1622**
 
 ## Lab announcements
 
@@ -92,10 +92,14 @@ Archive size: **1614**
 
 ## Emerging GitHub projects
 
+- 2026-12-29 · **GitHub LLM Discovery** · [vibheksoni/skydive-sdk](<https://github.com/vibheksoni/skydive-sdk>)
+  - Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.
 - 2026-12-29 · **GitHub LLM Discovery** · [elsyegvirre/claw-shield](<https://github.com/elsyegvirre/claw-shield>)
   - Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.
 - 2026-12-29 · **GitHub LLM Discovery** · [Aero-by-AI/demiurge](<https://github.com/Aero-by-AI/demiurge>)
   - Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against random pieces. A debugger for the inside of a model, in C++, no GPU needed.
+- 2026-12-28 · **GitHub LLM Discovery** · [Rycbartbad/dpsk-jailbreaks](<https://github.com/Rycbartbad/dpsk-jailbreaks>)
+  - DeepSeek-V4.1-Flash jailbreak system prompt
 - 2026-12-27 · **GitHub LLM Discovery** · [ohernandezdev/pdfblood](<https://github.com/ohernandezdev/pdfblood>)
   - Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program. Written in Blood.
 - 2026-12-26 · **GitHub LLM Discovery** · [hawerjamon/graphify](<https://github.com/hawerjamon/graphify>)
@@ -116,6 +120,10 @@ Archive size: **1614**
   - Ampere-first LLM inference engine.
 - 2026-12-26 · **GitHub LLM Discovery** · [PRoX2011/PRoX-AI](<https://github.com/PRoX2011/PRoX-AI>)
   - Training and inference codebase for small LLMs trained from scratch
+- 2026-12-26 · **GitHub LLM Discovery** · [zixinwng/verqua](<https://github.com/zixinwng/verqua>)
+  - Open-source search quality & relevance ops platform — eval, badcase governance, rules, A/B experiments & AI-ready gateway.
+- 2026-12-26 · **GitHub LLM Discovery** · [MuhammadSadiyev/zllm](<https://github.com/MuhammadSadiyev/zllm>)
+  - Fast local LLM inference & SSD document memory in C & CUDA — run 7B models on a 6 GB GPU and query cached docs 15x-21x faster
 - 2026-12-25 · **GitHub LLM Discovery** · [SachekDenis/SpinorMind](<https://github.com/SachekDenis/SpinorMind>)
   - Spinor Fields Are All Attention Needed: Unified field-theoretic LLM architecture, 5 formal theorems, and live 1,038,504-token (1M) 35B MoE inference in 5.6 GB laptop RAM / \>1,000 tok/s RTX 4080
 - 2026-12-25 · **GitHub LLM Discovery** · [farrashaykar/AnywhereMCP](<https://github.com/farrashaykar/AnywhereMCP>)
@@ -124,14 +132,6 @@ Archive size: **1614**
   - Connect AI assistants to ClickUp and call API operations through a local MCP server.
 - 2026-12-25 · **GitHub LLM Discovery** · [Heman10x-NGU/llama.blood](<https://github.com/Heman10x-NGU/llama.blood>)
   - Native LLM inference engine in Blood + Apple Metal for up to 16 concurrent local agents sharing one prompt (491 KB, zero C++, zero network access)
-- 2026-12-25 · **GitHub LLM Discovery** · [wellmade-play/deepseek-jailbreak-proxy](<https://github.com/wellmade-play/deepseek-jailbreak-proxy>)
-  - OpenAI-compatible local proxy with refusal detection and retry pipeline. Tested on DeepSeek V4.1 Flash 1214 Ultra-fast.
-- 2026-12-25 · **GitHub LLM Discovery** · [AYproject/XIAO-Robot-Lab](<https://github.com/AYproject/XIAO-Robot-Lab>)
-  - Lightweight embodied AI for a spare Android phone. Meet Spark, a desk pet that can see and talk. Add an ESP32 robot body for motion and an optional LLM for planning.
-- 2026-12-24 · **GitHub LLM Discovery** · [fonoster/answr](<https://github.com/fonoster/answr>)
-  - Ahead-of-Time compiler and runtime for Voice AI agents. The LLM and the voice do their work before the call.
-- 2026-12-24 · **GitHub AI Discovery** · [vixhal-baraiya/microgpt-blood](<https://github.com/vixhal-baraiya/microgpt-blood>)
-  - The most atomic way to train and inference a GPT in pure, dependency-free Blood
 
 ## Research papers (sample)
 
