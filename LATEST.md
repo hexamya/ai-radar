@@ -2,10 +2,11 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1674**
+Archive size: **1682**
 
 ## Lab announcements
 
+- 2026-12-30 · **Hugging Face** · [Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data](<https://huggingface.co/blog/agentic-resource-discovery>)
 - 2026-12-29 · **Google AI** · [The latest AI news we announced in December 2026](<https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026>)
   - Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.
 - 2026-12-29 · **Google AI** · [60 of our biggest announcements in 2026](<https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026>)
@@ -44,11 +45,11 @@ Archive size: **1674**
   - Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.
 - 2026-12-18 · **Google AI** · [Google’s 2026 year in review: Research breakthroughs for the agentic era](<https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review>)
   - Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
-- 2026-12-18 · **OpenAI** · [Staying in the loop: Measuring human oversight of agent-mediated AI research](<https://openai.com/index/human-oversight-of-ai-research>)
-  - OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.
 
 ## Software releases
 
+- 2026-12-31 · **Ollama** · [v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2>)
+  - Backspace removed the last byte of the filter, so deleting a multi-byte character left invalid UTF-8 behind and took several presses to clear. Remove the last rune in both the single and multi selectors.
 - 2026-12-30 · **Ollama** · [v0.41.0-rc1](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1>)
   - docs: update desktop development and app connection instructions
 - 2026-12-29 · **Ollama** · [v0.41.0-rc0](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0>)
@@ -87,23 +88,31 @@ Archive size: **1674**
   - \[CI/Build\] Mirror release images to the Hugging Face container regist…
 - 2026-12-24 · **Ollama** · [v0.40.26](<https://github.com/ollama/ollama/releases/tag/v0.40.26>)
   - What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…
-- 2026-12-24 · **OpenAI Codex** · [rust-v0.181.0-alpha.19](<https://github.com/openai/codex/releases/tag/rust-v0.181.0-alpha.19>)
-  - Release 0.181.0-alpha.19
 
 ## Emerging GitHub projects
 
 - 2026-12-30 · **GitHub AI Discovery** · [unicodef1wn/aiskilltree](<https://github.com/unicodef1wn/aiskilltree>)
   - AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
+- 2026-12-30 · **GitHub LLM Discovery** · [OraLLMCompress/ora-vllm](<https://github.com/OraLLMCompress/ora-vllm>)
+  - Third-party exact-wire GGUF and EXL3 CUDA kernel plugin for vLLM by Ora Computing
 - 2026-12-29 · **GitHub LLM Discovery** · [vibheksoni/skydive-sdk](<https://github.com/vibheksoni/skydive-sdk>)
   - Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.
+- 2026-12-29 · **GitHub LLM Discovery** · [jacksonjp0311-gif/phase-attn](<https://github.com/jacksonjp0311-gif/phase-attn>)
+  - PhaseAttn: Phase Memory Physics for ultra-long-context neural inference. Zero-retraining KV compression (up to 21.6x), .phasepkt swarm memory, native llama.cpp Vulkan for Qwen4 & Gemma 4 (MIT)
 - 2026-12-29 · **GitHub LLM Discovery** · [elsyegvirre/claw-shield](<https://github.com/elsyegvirre/claw-shield>)
   - Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.
 - 2026-12-29 · **GitHub LLM Discovery** · [Aero-by-AI/demiurge](<https://github.com/Aero-by-AI/demiurge>)
   - Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against random pieces. A debugger for the inside of a model, in C++, no GPU needed.
 - 2026-12-28 · **GitHub LLM Discovery** · [Rycbartbad/dpsk-jailbreaks](<https://github.com/Rycbartbad/dpsk-jailbreaks>)
   - DeepSeek-V4.1-Flash jailbreak system prompt
+- 2026-12-27 · **GitHub LLM Discovery** · [yanstd888/awesome-blood-agents](<https://github.com/yanstd888/awesome-blood-agents>)
+  - The agent stack, written in Blood — curated, verified list of 66 agent & AI infrastructure projects in Anomaly's Blood language
 - 2026-12-27 · **GitHub LLM Discovery** · [ohernandezdev/pdfblood](<https://github.com/ohernandezdev/pdfblood>)
   - Read, edit and make PDFs: exact tables, clean Markdown, HTML to PDF without a browser, merge, split and forms from one small, fast program. Written in Blood.
+- 2026-12-27 · **GitHub LLM Discovery** · [Fei2411/TokenView](<https://github.com/Fei2411/TokenView>)
+  - Zero-dependency local token usage, prompt-cache efficiency, speed (tok/s), and model-fingerprint dashboard for coding agents.
+- 2026-12-26 · **GitHub LLM Discovery** · [monabji/blood-transfusion](<https://github.com/monabji/blood-transfusion>)
+  - Blood Transfusion is a fast, local proxy that trims redundant context to help cut token usage and API costs. Built for Claude Code, OpenCode, and Codex. Written in Blood Lang.
 - 2026-12-26 · **GitHub LLM Discovery** · [hawerjamon/graphify](<https://github.com/hawerjamon/graphify>)
   - What is graphify?
 - 2026-12-26 · **GitHub LLM Discovery** · [binkljinokef/anthropics-skills](<https://github.com/binkljinokef/anthropics-skills>)
@@ -122,16 +131,6 @@ Archive size: **1674**
   - Ampere-first LLM inference engine.
 - 2026-12-26 · **GitHub LLM Discovery** · [PRoX2011/PRoX-AI](<https://github.com/PRoX2011/PRoX-AI>)
   - Training and inference codebase for small LLMs trained from scratch
-- 2026-12-26 · **GitHub LLM Discovery** · [zixinwng/verqua](<https://github.com/zixinwng/verqua>)
-  - Open-source search quality & relevance ops platform — eval, badcase governance, rules, A/B experiments & AI-ready gateway.
-- 2026-12-26 · **GitHub LLM Discovery** · [MuhammadSadiyev/zllm](<https://github.com/MuhammadSadiyev/zllm>)
-  - Fast local LLM inference & SSD document memory in C & CUDA — run 7B models on a 6 GB GPU and query cached docs 15x-21x faster
-- 2026-12-25 · **GitHub LLM Discovery** · [SachekDenis/SpinorMind](<https://github.com/SachekDenis/SpinorMind>)
-  - Spinor Fields Are All Attention Needed: Unified field-theoretic LLM architecture, 5 formal theorems, and live 1,038,504-token (1M) 35B MoE inference in 5.6 GB laptop RAM / \>1,000 tok/s RTX 4080
-- 2026-12-25 · **GitHub LLM Discovery** · [farrashaykar/AnywhereMCP](<https://github.com/farrashaykar/AnywhereMCP>)
-  - A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.
-- 2026-12-25 · **GitHub AI Discovery** · [moysesinsan23/clickup-full-bajaren](<https://github.com/moysesinsan23/clickup-full-bajaren>)
-  - Connect AI assistants to ClickUp and call API operations through a local MCP server.
 
 ## Research papers (sample)
 

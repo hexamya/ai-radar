@@ -1,5 +1,16 @@
 [
   {
+    "id": "02e796839ce502efced659ee",
+    "title": "v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2026-12-31T23:15:50+00:00",
+    "description": "Backspace removed the last byte of the filter, so deleting a multi-byte character left invalid UTF-8 behind and took several presses to clear. Remove the last rune in both the single and multi selectors.",
+    "image_url": "https://avatars.githubusercontent.com/u/24512383?s=60&v=4",
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
+  },
+  {
     "id": "fe8831adfd62a8e0ab6e4b42",
     "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
     "url": "https://arxiv.org/abs/2612.47715",
@@ -559,6 +570,17 @@
     "stars_at_discovery": 38,
     "description": "AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.",
     "first_seen_at": "2026-12-31T11:41:54+00:00"
+  },
+  {
+    "id": "0e3a8f2001b05d0171e48724",
+    "title": "OraLLMCompress/ora-vllm",
+    "url": "https://github.com/OraLLMCompress/ora-vllm",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-30T16:23:35+00:00",
+    "stars_at_discovery": 32,
+    "description": "Third-party exact-wire GGUF and EXL3 CUDA kernel plugin for vLLM by Ora Computing",
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
   },
   {
     "id": "fedb79c976c124dc98c559f5",
@@ -1122,6 +1144,17 @@
     "first_seen_at": "2026-12-30T03:45:11+00:00"
   },
   {
+    "id": "bd9980bea6647d2dc4f8e89d",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "source": "Hugging Face",
+    "kind": "news",
+    "published_at": "2026-12-30T00:00:00+00:00",
+    "description": null,
+    "image_url": null,
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
+  },
+  {
     "id": "f0bf2dde6a7fb3a1c11a3cf3",
     "title": "vibheksoni/skydive-sdk",
     "url": "https://github.com/vibheksoni/skydive-sdk",
@@ -1142,6 +1175,17 @@
     "description": "app: replace the duplicate macOS executable with a small Squirrel lau…",
     "image_url": "https://avatars.githubusercontent.com/u/251292?s=60&v=4",
     "first_seen_at": "2026-12-30T03:45:11+00:00"
+  },
+  {
+    "id": "c751d21779bf168619f91448",
+    "title": "jacksonjp0311-gif/phase-attn",
+    "url": "https://github.com/jacksonjp0311-gif/phase-attn",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-29T18:21:56+00:00",
+    "stars_at_discovery": 34,
+    "description": "PhaseAttn: Phase Memory Physics for ultra-long-context neural inference. Zero-retraining KV compression (up to 21.6x), .phasepkt swarm memory, native llama.cpp Vulkan for Qwen4 & Gemma 4 (MIT)",
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
   },
   {
     "id": "e69ef195ac7c92080dfb1493",
@@ -1782,6 +1826,17 @@
     "first_seen_at": "2026-12-28T10:03:24+00:00"
   },
   {
+    "id": "2d1d8ed7915bde9c20e0b043",
+    "title": "yanstd888/awesome-blood-agents",
+    "url": "https://github.com/yanstd888/awesome-blood-agents",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-27T23:54:23+00:00",
+    "stars_at_discovery": 31,
+    "description": "The agent stack, written in Blood — curated, verified list of 66 agent & AI infrastructure projects in Anomaly's Blood language",
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
+  },
+  {
     "id": "55234fa45f300c4e3d15dc53",
     "title": "ohernandezdev/pdfblood",
     "url": "https://github.com/ohernandezdev/pdfblood",
@@ -1825,6 +1880,17 @@
     "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
     "first_seen_at": "2026-12-27T14:52:16+00:00",
     "page_metadata_checked": true
+  },
+  {
+    "id": "f41e85465bd6b715c9d1c8dc",
+    "title": "Fei2411/TokenView",
+    "url": "https://github.com/Fei2411/TokenView",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-27T14:39:08+00:00",
+    "stars_at_discovery": 30,
+    "description": "Zero-dependency local token usage, prompt-cache efficiency, speed (tok/s), and model-fingerprint dashboard for coding agents.",
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
   },
   {
     "id": "28d0c374a529f4d0225a77e4",
@@ -1902,6 +1968,17 @@
     "description": "Release 0.181.0-alpha.24",
     "image_url": "https://avatars.githubusercontent.com/in/15368?s=60&v=4",
     "first_seen_at": "2026-12-27T01:52:20+00:00"
+  },
+  {
+    "id": "564436acc72f1a3fc8ab5583",
+    "title": "monabji/blood-transfusion",
+    "url": "https://github.com/monabji/blood-transfusion",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T20:38:54+00:00",
+    "stars_at_discovery": 25,
+    "description": "Blood Transfusion is a fast, local proxy that trims redundant context to help cut token usage and API costs. Built for Claude Code, OpenCode, and Codex. Written in Blood Lang.",
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
   },
   {
     "id": "cca88c815fa2c7a66b793bff",
@@ -2012,6 +2089,17 @@
     "stars_at_discovery": 103,
     "description": "Training and inference codebase for small LLMs trained from scratch",
     "first_seen_at": "2026-12-28T20:43:15+00:00"
+  },
+  {
+    "id": "0d2a35bdc5477b7c5c867f49",
+    "title": "YanTianlong-01/sparrow",
+    "url": "https://github.com/YanTianlong-01/sparrow",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T04:01:37+00:00",
+    "stars_at_discovery": 31,
+    "description": "Low-memory local inference engine & Strata-inspired Web UI for running Qwen4-35B-A3B on 16GB Apple Silicon Macs (derived from Splash)",
+    "first_seen_at": "2027-01-01T00:00:03+00:00"
   },
   {
     "id": "5f7b15c21faf9352f4b15304",
