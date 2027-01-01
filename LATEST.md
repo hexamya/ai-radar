@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1733**
+Archive size: **1735**
 
 ## Lab announcements
 
@@ -48,6 +48,8 @@ Archive size: **1733**
 
 ## Software releases
 
+- 2027-01-01 · **Ollama** · [v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3>)
+  - Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.
 - 2026-12-31 · **Ollama** · [v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2>)
   - Backspace removed the last byte of the filter, so deleting a multi-byte character left invalid UTF-8 behind and took several presses to clear. Remove the last rune in both the single and multi selectors.
 - 2026-12-30 · **Ollama** · [v0.41.0-rc1](<https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1>)
@@ -86,11 +88,11 @@ Archive size: **1733**
   - Release 0.181.0-alpha.20
 - 2026-12-24 · **vLLM** · [v0.36.0](<https://github.com/vllm-project/vllm/releases/tag/v0.36.0>)
   - \[CI/Build\] Mirror release images to the Hugging Face container regist…
-- 2026-12-24 · **Ollama** · [v0.40.26](<https://github.com/ollama/ollama/releases/tag/v0.40.26>)
-  - What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca in #20728 openai: accept blank tool call arguments by @milennalim in #20595 docs: clarify cloud model authentication by @ParthSareen in #20763 nemochonk: address review follow-ups by @jaingaurav in #20663 integration: reuse setupVisionModel for text and OCR tests by @jaingaurav in #20726 mlxrunner: reject CUDA startup…
 
 ## Emerging GitHub projects
 
+- 2027-01-01 · **GitHub LLM Discovery** · [7shdcd77cb-ship-it/awesome-free-ai-apis](<https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis>)
+  - 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack
 - 2026-12-30 · **GitHub AI Discovery** · [unicodef1wn/aiskilltree](<https://github.com/unicodef1wn/aiskilltree>)
   - AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
 - 2026-12-30 · **GitHub LLM Discovery** · [OraLLMCompress/ora-vllm](<https://github.com/OraLLMCompress/ora-vllm>)
@@ -129,8 +131,6 @@ Archive size: **1733**
   - 斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读
 - 2026-12-26 · **GitHub LLM Discovery** · [ZackO2o/XyzCode](<https://github.com/ZackO2o/XyzCode>)
   - One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node) — Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s Undo, 6-level thinking effort, 27 professions & desktop digital egg radar.
-- 2026-12-26 · **GitHub LLM Discovery** · [alesha-pro/Tundra](<https://github.com/alesha-pro/Tundra>)
-  - Ampere-first LLM inference engine.
 
 ## Research papers (sample)
 

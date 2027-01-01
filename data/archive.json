@@ -1,5 +1,27 @@
 [
   {
+    "id": "b986add1664ebc08da6c37e1",
+    "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+    "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+    "source": "Ollama",
+    "kind": "release",
+    "published_at": "2027-01-01T10:59:28+00:00",
+    "description": "Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.",
+    "image_url": "https://avatars.githubusercontent.com/u/251292?s=60&v=4",
+    "first_seen_at": "2027-01-01T13:55:05+00:00"
+  },
+  {
+    "id": "602fb15310ec72ceb1e8388a",
+    "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2027-01-01T09:25:23+00:00",
+    "stars_at_discovery": 355,
+    "description": "3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack",
+    "first_seen_at": "2027-01-01T13:55:05+00:00"
+  },
+  {
     "id": "fd7f5c48fdb72ebe0229809e",
     "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
     "url": "https://arxiv.org/abs/2612.49431",
