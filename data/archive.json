@@ -11,6 +11,17 @@
     "first_seen_at": "2027-01-01T13:55:05+00:00"
   },
   {
+    "id": "c9d5f2c8160a214000340e57",
+    "title": "wellmade-play/kimi-jailbreak-proxy",
+    "url": "https://github.com/wellmade-play/kimi-jailbreak-proxy",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2027-01-01T09:59:44+00:00",
+    "stars_at_discovery": 44,
+    "description": "Jailbreak proxy for Kimi K3.1 Pro / Kimi K3.2 Flash — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.",
+    "first_seen_at": "2027-01-01T21:03:04+00:00"
+  },
+  {
     "id": "602fb15310ec72ceb1e8388a",
     "title": "7shdcd77cb-ship-it/awesome-free-ai-apis",
     "url": "https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis",
@@ -570,6 +581,17 @@
     "description": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward…",
     "image_url": null,
     "first_seen_at": "2027-01-01T05:37:34+00:00"
+  },
+  {
+    "id": "fd7746cb0b4cd81f29aeb3d9",
+    "title": "wenfengwang/paddock",
+    "url": "https://github.com/wenfengwang/paddock",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2027-01-01T01:43:15+00:00",
+    "stars_at_discovery": 133,
+    "description": "#1 open-source platform for building self-improving, always-on agents at scale.",
+    "first_seen_at": "2027-01-01T21:03:04+00:00"
   },
   {
     "id": "02e796839ce502efced659ee",
@@ -1758,6 +1780,17 @@
     "description": "app: replace the duplicate macOS executable with a small Squirrel lau…",
     "image_url": "https://avatars.githubusercontent.com/u/251292?s=60&v=4",
     "first_seen_at": "2026-12-30T03:45:11+00:00"
+  },
+  {
+    "id": "bfa6a49187fcebaa1daa2297",
+    "title": "iamNCJ/MatDuet",
+    "url": "https://github.com/iamNCJ/MatDuet",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-29T21:13:58+00:00",
+    "stars_at_discovery": 73,
+    "description": "Official Code Release for [ICLR 2027] MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "first_seen_at": "2027-01-01T21:03:04+00:00"
   },
   {
     "id": "c751d21779bf168619f91448",

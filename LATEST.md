@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1735**
+Archive size: **1738**
 
 ## Lab announcements
 
@@ -91,8 +91,12 @@ Archive size: **1735**
 
 ## Emerging GitHub projects
 
+- 2027-01-01 · **GitHub LLM Discovery** · [wellmade-play/kimi-jailbreak-proxy](<https://github.com/wellmade-play/kimi-jailbreak-proxy>)
+  - Jailbreak proxy for Kimi K3.1 Pro / Kimi K3.2 Flash — OpenAI-compatible local proxy with refusal detection, retry pipeline, and opencode support.
 - 2027-01-01 · **GitHub LLM Discovery** · [7shdcd77cb-ship-it/awesome-free-ai-apis](<https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis>)
   - 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack
+- 2027-01-01 · **GitHub LLM Discovery** · [wenfengwang/paddock](<https://github.com/wenfengwang/paddock>)
+  - #1 open-source platform for building self-improving, always-on agents at scale.
 - 2026-12-30 · **GitHub AI Discovery** · [unicodef1wn/aiskilltree](<https://github.com/unicodef1wn/aiskilltree>)
   - AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
 - 2026-12-30 · **GitHub LLM Discovery** · [OraLLMCompress/ora-vllm](<https://github.com/OraLLMCompress/ora-vllm>)
@@ -101,6 +105,8 @@ Archive size: **1735**
   - A self-hosted, AI-native collaboration platform for people and AI agents. Group chat, shared knowledge, image generation, and agent-powered app building. Built with React, Node.js and Electron, with optional MySQL storage.
 - 2026-12-29 · **GitHub LLM Discovery** · [vibheksoni/skydive-sdk](<https://github.com/vibheksoni/skydive-sdk>)
   - Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.
+- 2026-12-29 · **GitHub LLM Discovery** · [iamNCJ/MatDuet](<https://github.com/iamNCJ/MatDuet>)
+  - Official Code Release for \[ICLR 2027\] MatDuet: Agentic Procedural Material Extraction from Generative Video Models
 - 2026-12-29 · **GitHub LLM Discovery** · [jacksonjp0311-gif/phase-attn](<https://github.com/jacksonjp0311-gif/phase-attn>)
   - PhaseAttn: Phase Memory Physics for ultra-long-context neural inference. Zero-retraining KV compression (up to 21.6x), .phasepkt swarm memory, native llama.cpp Vulkan for Qwen4 & Gemma 4 (MIT)
 - 2026-12-29 · **GitHub LLM Discovery** · [elsyegvirre/claw-shield](<https://github.com/elsyegvirre/claw-shield>)
@@ -125,12 +131,6 @@ Archive size: **1735**
   - What is this archive?
 - 2026-12-26 · **GitHub LLM Discovery** · [zeeekh35k/agent-browser](<https://github.com/zeeekh35k/agent-browser>)
   - What is agent-browser?
-- 2026-12-26 · **GitHub LLM Discovery** · [yyexee/pyrit](<https://github.com/yyexee/pyrit>)
-  - What is PyRIT?
-- 2026-12-26 · **GitHub LLM Discovery** · [LingJingMaster/CS329Z\_CN](<https://github.com/LingJingMaster/CS329Z_CN>)
-  - 斯坦福Stanford CS329Z: Engineering AI Agents 中文学习资料与教程：涵盖全19讲深度中文讲义，中英双语PDF，57 篇原课程阅读清单与导读
-- 2026-12-26 · **GitHub LLM Discovery** · [ZackO2o/XyzCode](<https://github.com/ZackO2o/XyzCode>)
-  - One 9.5 MB Pure-Rust native AI Focus Workbench (zero Electron/Node) — Always-on Steward, L2 Approval Cockpit w/ inline Worktree Diff & 15s Undo, 6-level thinking effort, 27 professions & desktop digital egg radar.
 
 ## Research papers (sample)
 
