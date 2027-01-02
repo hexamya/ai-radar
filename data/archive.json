@@ -605,6 +605,17 @@
     "first_seen_at": "2027-01-01T00:00:03+00:00"
   },
   {
+    "id": "0db142749b89dc7dcb27fd94",
+    "title": "operativegascalm/ai-agent-tool-calling",
+    "url": "https://github.com/operativegascalm/ai-agent-tool-calling",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-31T19:05:40+00:00",
+    "stars_at_discovery": 36,
+    "description": "Deterministic Tool Use & Function Calling across Claude, OpenAI & Gemini — production Agent Skills (ai, claude, openai, gemini, llm) with zero-dependency Node.js workspace baseline diagnostics.",
+    "first_seen_at": "2027-01-02T08:36:20+00:00"
+  },
+  {
     "id": "fe8831adfd62a8e0ab6e4b42",
     "title": "Quantisation Preserves Accuracy, Not Resistance to Pressure: A Four-Check Audit of Quantised Language Models",
     "url": "https://arxiv.org/abs/2612.47715",

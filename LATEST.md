@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1741**
+Archive size: **1742**
 
 ## Lab announcements
 
@@ -97,6 +97,8 @@ Archive size: **1741**
   - 3,992+ live truth-audited free AI, Photo/Video Gen, Parsing/SERP, AI Coworkers, Sandboxes, Dev Tools & Grants across 9 departments with daily auto-validator — by @AlStack
 - 2027-01-01 · **GitHub LLM Discovery** · [wenfengwang/paddock](<https://github.com/wenfengwang/paddock>)
   - #1 open-source platform for building self-improving, always-on agents at scale.
+- 2026-12-31 · **GitHub LLM Discovery** · [operativegascalm/ai-agent-tool-calling](<https://github.com/operativegascalm/ai-agent-tool-calling>)
+  - Deterministic Tool Use & Function Calling across Claude, OpenAI & Gemini — production Agent Skills (ai, claude, openai, gemini, llm) with zero-dependency Node.js workspace baseline diagnostics.
 - 2026-12-30 · **GitHub AI Discovery** · [unicodef1wn/aiskilltree](<https://github.com/unicodef1wn/aiskilltree>)
   - AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.
 - 2026-12-30 · **GitHub LLM Discovery** · [OraLLMCompress/ora-vllm](<https://github.com/OraLLMCompress/ora-vllm>)
@@ -129,8 +131,6 @@ Archive size: **1741**
   - Blood Transfusion is a fast, local proxy that trims redundant context to help cut token usage and API costs. Built for Claude Code, OpenCode, and Codex. Written in Blood Lang.
 - 2026-12-26 · **GitHub LLM Discovery** · [hawerjamon/graphify](<https://github.com/hawerjamon/graphify>)
   - What is graphify?
-- 2026-12-26 · **GitHub LLM Discovery** · [binkljinokef/anthropics-skills](<https://github.com/binkljinokef/anthropics-skills>)
-  - What are Agent Skills?
 
 ## Research papers (sample)
 
