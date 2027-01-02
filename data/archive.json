@@ -1804,6 +1804,17 @@
     "first_seen_at": "2027-01-01T00:00:03+00:00"
   },
   {
+    "id": "fe572eb8a60b9ef53ff9e7a5",
+    "title": "psiquis/open-autonomous-waf",
+    "url": "https://github.com/psiquis/open-autonomous-waf",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-29T15:44:30+00:00",
+    "stars_at_discovery": 32,
+    "description": "Open-source Autonomous WAF: WAF rules from your own logs, for any WAF and SIEM, with a human in the loop",
+    "first_seen_at": "2027-01-02T01:54:16+00:00"
+  },
+  {
     "id": "e69ef195ac7c92080dfb1493",
     "title": "The latest AI news we announced in December 2026",
     "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
@@ -2442,6 +2453,17 @@
     "first_seen_at": "2026-12-28T10:03:24+00:00"
   },
   {
+    "id": "d077001818109a449fbd4904",
+    "title": "jwmoss/awesome-strix-halo",
+    "url": "https://github.com/jwmoss/awesome-strix-halo",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-28T03:59:07+00:00",
+    "stars_at_discovery": 25,
+    "description": "A curated list of awesome LLM inference engines, tools, guides, and resources for AMD Strix Halo (Ryzen AI Max+ 395, gfx1151)",
+    "first_seen_at": "2027-01-02T01:54:16+00:00"
+  },
+  {
     "id": "2d1d8ed7915bde9c20e0b043",
     "title": "yanstd888/awesome-blood-agents",
     "url": "https://github.com/yanstd888/awesome-blood-agents",
@@ -2705,6 +2727,17 @@
     "stars_at_discovery": 103,
     "description": "Training and inference codebase for small LLMs trained from scratch",
     "first_seen_at": "2026-12-28T20:43:15+00:00"
+  },
+  {
+    "id": "bb97a8a96268f95536f23015",
+    "title": "OatruDev/muse-hard-lessons-skills",
+    "url": "https://github.com/OatruDev/muse-hard-lessons-skills",
+    "source": "GitHub LLM Discovery",
+    "kind": "project",
+    "published_at": "2026-12-26T05:28:02+00:00",
+    "stars_at_discovery": 28,
+    "description": "Battle-tested Muse skills born from real agent failures: tool-claim audits, credit guardrails, coupon eligibility, honest email sweeps, cross-model checks, scoped trip planning and a compact inter-assistant protocol. Eleven copy-paste SKILL.md files — no code, no installers, no auto-install.",
+    "first_seen_at": "2027-01-02T01:54:16+00:00"
   },
   {
     "id": "0d2a35bdc5477b7c5c867f49",

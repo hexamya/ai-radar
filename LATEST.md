@@ -2,7 +2,7 @@
 
 Source-linked metadata; dates are publication dates when available.
 
-Archive size: **1738**
+Archive size: **1741**
 
 ## Lab announcements
 
@@ -109,12 +109,16 @@ Archive size: **1738**
   - Official Code Release for \[ICLR 2027\] MatDuet: Agentic Procedural Material Extraction from Generative Video Models
 - 2026-12-29 · **GitHub LLM Discovery** · [jacksonjp0311-gif/phase-attn](<https://github.com/jacksonjp0311-gif/phase-attn>)
   - PhaseAttn: Phase Memory Physics for ultra-long-context neural inference. Zero-retraining KV compression (up to 21.6x), .phasepkt swarm memory, native llama.cpp Vulkan for Qwen4 & Gemma 4 (MIT)
+- 2026-12-29 · **GitHub LLM Discovery** · [psiquis/open-autonomous-waf](<https://github.com/psiquis/open-autonomous-waf>)
+  - Open-source Autonomous WAF: WAF rules from your own logs, for any WAF and SIEM, with a human in the loop
 - 2026-12-29 · **GitHub LLM Discovery** · [elsyegvirre/claw-shield](<https://github.com/elsyegvirre/claw-shield>)
   - Zero-trust firewall & sandbox for local AI agents. Stop your AI from deleting prod or leaking .env files.
 - 2026-12-29 · **GitHub LLM Discovery** · [Aero-by-AI/demiurge](<https://github.com/Aero-by-AI/demiurge>)
   - Give your AI agent the tools to open up another AI. Through MCP, it asks why a running Qwen4 35B preferred one word, pulls out the attention heads and experts it suspects, reruns the decision and checks itself against random pieces. A debugger for the inside of a model, in C++, no GPU needed.
 - 2026-12-28 · **GitHub LLM Discovery** · [Rycbartbad/dpsk-jailbreaks](<https://github.com/Rycbartbad/dpsk-jailbreaks>)
   - DeepSeek-V4.1-Flash jailbreak system prompt
+- 2026-12-28 · **GitHub LLM Discovery** · [jwmoss/awesome-strix-halo](<https://github.com/jwmoss/awesome-strix-halo>)
+  - A curated list of awesome LLM inference engines, tools, guides, and resources for AMD Strix Halo (Ryzen AI Max+ 395, gfx1151)
 - 2026-12-27 · **GitHub LLM Discovery** · [yanstd888/awesome-blood-agents](<https://github.com/yanstd888/awesome-blood-agents>)
   - The agent stack, written in Blood — curated, verified list of 66 agent & AI infrastructure projects in Anomaly's Blood language
 - 2026-12-27 · **GitHub LLM Discovery** · [ohernandezdev/pdfblood](<https://github.com/ohernandezdev/pdfblood>)
@@ -127,10 +131,6 @@ Archive size: **1738**
   - What is graphify?
 - 2026-12-26 · **GitHub LLM Discovery** · [binkljinokef/anthropics-skills](<https://github.com/binkljinokef/anthropics-skills>)
   - What are Agent Skills?
-- 2026-12-26 · **GitHub LLM Discovery** · [joranemla/system-prompts-ai-tools](<https://github.com/joranemla/system-prompts-ai-tools>)
-  - What is this archive?
-- 2026-12-26 · **GitHub LLM Discovery** · [zeeekh35k/agent-browser](<https://github.com/zeeekh35k/agent-browser>)
-  - What is agent-browser?
 
 ## Research papers (sample)
 
